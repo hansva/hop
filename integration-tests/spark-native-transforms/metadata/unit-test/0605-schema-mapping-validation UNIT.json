@@ -1,0 +1,78 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "OrderId",
+          "data_set_field": "OrderId"
+        },
+        {
+          "transform_field": "CustomerId",
+          "data_set_field": "CustomerId"
+        },
+        {
+          "transform_field": "ProductId",
+          "data_set_field": "ProductId"
+        },
+        {
+          "transform_field": "OrderDate",
+          "data_set_field": "OrderDate"
+        },
+        {
+          "transform_field": "Status",
+          "data_set_field": "Status"
+        },
+        {
+          "transform_field": "Quantity",
+          "data_set_field": "Quantity"
+        },
+        {
+          "transform_field": "UnitPrice",
+          "data_set_field": "UnitPrice"
+        },
+        {
+          "transform_field": "Discount",
+          "data_set_field": "Discount"
+        },
+        {
+          "transform_field": "Country",
+          "data_set_field": "Country"
+        },
+        {
+          "transform_field": "Channel",
+          "data_set_field": "Channel"
+        },
+        {
+          "transform_field": "Comment",
+          "data_set_field": "Comment"
+        }
+      ],
+      "field_order": [
+        "OrderId",
+        "CustomerId",
+        "ProductId",
+        "OrderDate",
+        "Status",
+        "Quantity",
+        "UnitPrice",
+        "Discount",
+        "Country",
+        "Channel",
+        "Comment"
+      ],
+      "data_set_name": "0605-schema-mapping-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0605-schema-mapping-validation UNIT",
+  "description": "Schema mapping: rename and retype the order fields to a schema definition (benchmark B605): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0605-schema-mapping-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

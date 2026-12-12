@@ -1,0 +1,96 @@
+{
+  "description": "orders.csv as a data set (written by the setup pipeline)",
+  "base_filename": "orders.csv",
+  "folder_name": "${DATA_DIR}/datasets",
+  "dataset_fields": [
+    {
+      "field_name": "order_id",
+      "field_type": 5,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "customer_id",
+      "field_type": 5,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "product_id",
+      "field_type": 5,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "order_date",
+      "field_type": 3,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "yyyy-MM-dd",
+      "field_comment": ""
+    },
+    {
+      "field_name": "status",
+      "field_type": 2,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "quantity",
+      "field_type": 5,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "unit_price",
+      "field_type": 1,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "discount",
+      "field_type": 1,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "country",
+      "field_type": 2,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "channel",
+      "field_type": 2,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    },
+    {
+      "field_name": "comment",
+      "field_type": 2,
+      "field_length": -1,
+      "field_precision": -1,
+      "field_format": "",
+      "field_comment": ""
+    }
+  ],
+  "name": "orders-dataset"
+}

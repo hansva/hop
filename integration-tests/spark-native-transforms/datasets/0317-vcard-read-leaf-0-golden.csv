@@ -1,0 +1,101 @@
+customer_id,last_name,last_name_1,first_name,email,segment,city
+1,Garcia,,Quinn,quinn.garcia1@example.com,consumer,Toronto
+10,Garcia,,Daan,daan.garcia10@example.com,enterprise,Ghent
+100,Dubois,,Sam,sam.dubois100@example.com,consumer,London
+11,Smith,,Pieter,pieter.smith11@example.com,public sector,Brussels
+12,Claes,,Quinn,quinn.claes12@example.com,small business,Vienna
+13,Martin,,Sam,sam.martin13@example.com,public sector,Toronto
+14,Smith,,Iris,iris.smith14@example.com,public sector,Vienna
+15,Wouters,,Bram,bram.wouters15@example.com,consumer,Brussels
+16,Mertens,,Anna,anna.mertens16@example.com,consumer,Vienna
+17,Peeters,,Iris,iris.peeters17@example.com,small business,Ghent
+18,Martin,,Iris,iris.martin18@example.com,consumer,Zurich
+19,Mertens,,Greta,greta.mertens19@example.com,small business,Leuven
+2,Dubois,,Kato,kato.dubois2@example.com,enterprise,London
+20,Willems,,Olga,olga.willems20@example.com,consumer,Brussels
+21,Jacobs,,Anna,anna.jacobs21@example.com,public sector,Oslo
+22,Martin,,Emma,emma.martin22@example.com,public sector,Dublin
+23,Willems,,Quinn,quinn.willems23@example.com,public sector,Dublin
+24,Wouters,,Rosa,rosa.wouters24@example.com,public sector,Leuven
+25,Willems,,Pieter,pieter.willems25@example.com,consumer,Oslo
+26,Wouters,,Tess,tess.wouters26@example.com,small business,Vienna
+27,Smith,,Hugo,hugo.smith27@example.com,consumer,Madrid
+28,Peeters,,Daan,daan.peeters28@example.com,small business,Brussels
+29,Martin,,Kato,kato.martin29@example.com,enterprise,Paris
+3,Martin,,Noah,noah.martin3@example.com,small business,Vienna
+30,De Smet,,Hugo,hugo.desmet30@example.com,small business,Madrid
+31,Claes,,Daan,daan.claes31@example.com,enterprise,Lisbon
+32,Wouters,,Finn,finn.wouters32@example.com,small business,Brussels
+33,Janssens,,Daan,daan.janssens33@example.com,enterprise,Lisbon
+34,Jacobs,,Bram,bram.jacobs34@example.com,small business,Leuven
+35,Martin,,Lars,lars.martin35@example.com,small business,Toronto
+36,Jacobs,,Jules,jules.jacobs36@example.com,consumer,Paris
+37,Lambert,,Jules,jules.lambert37@example.com,enterprise,Berlin
+38,Mertens,,Noah,noah.mertens38@example.com,consumer,London
+39,Willems,,Daan,daan.willems39@example.com,public sector,Antwerp
+4,Goossens,,Daan,daan.goossens4@example.com,small business,Rome
+40,Jacobs,,Mila,mila.jacobs40@example.com,public sector,Leuven
+41,Garcia,,Iris,iris.garcia41@example.com,enterprise,Zurich
+42,Jacobs,,Sam,sam.jacobs42@example.com,public sector,Vienna
+43,Dubois,,Quinn,quinn.dubois43@example.com,consumer,Oslo
+44,Jacobs,,Noah,noah.jacobs44@example.com,public sector,Rome
+45,Muller,,Pieter,pieter.muller45@example.com,small business,Dublin
+46,Jacobs,,Olga,olga.jacobs46@example.com,public sector,Lisbon
+47,Smith,,Kato,kato.smith47@example.com,consumer,Paris
+48,Peeters,,Jules,jules.peeters48@example.com,enterprise,Berlin
+49,Garcia,,Quinn,quinn.garcia49@example.com,public sector,Leuven
+5,Goossens,,Noah,noah.goossens5@example.com,small business,Lisbon
+50,Maes,,Iris,iris.maes50@example.com,enterprise,Antwerp
+51,Peeters,,Finn,finn.peeters51@example.com,consumer,Madrid
+52,Wouters,,Pieter,pieter.wouters52@example.com,small business,Rome
+53,Dubois,,Finn,finn.dubois53@example.com,public sector,Madrid
+54,Martin,,Olga,olga.martin54@example.com,public sector,Rome
+55,Goossens,,Greta,greta.goossens55@example.com,enterprise,Dublin
+56,Jacobs,,Anna,anna.jacobs56@example.com,consumer,Amsterdam
+57,Maes,,Finn,finn.maes57@example.com,small business,Paris
+58,Dubois,,Finn,finn.dubois58@example.com,public sector,Amsterdam
+59,Jacobs,,Pieter,pieter.jacobs59@example.com,consumer,Leuven
+6,Garcia,,Noah,noah.garcia6@example.com,enterprise,Lisbon
+60,Janssens,,Emma,emma.janssens60@example.com,enterprise,Oslo
+61,Willems,,Iris,iris.willems61@example.com,enterprise,Dublin
+62,Mertens,,Finn,finn.mertens62@example.com,consumer,Lisbon
+63,Garcia,,Jules,jules.garcia63@example.com,consumer,Madrid
+64,De Smet,,Hugo,hugo.desmet64@example.com,small business,Antwerp
+65,Garcia,,Rosa,rosa.garcia65@example.com,enterprise,London
+66,Wouters,,Quinn,quinn.wouters66@example.com,enterprise,Paris
+67,Mertens,,Hugo,hugo.mertens67@example.com,consumer,Lisbon
+68,Peeters,,Bram,bram.peeters68@example.com,enterprise,Oslo
+69,Goossens,,Bram,bram.goossens69@example.com,consumer,Zurich
+7,De Smet,,Iris,iris.desmet7@example.com,enterprise,Rome
+70,Garcia,,Greta,greta.garcia70@example.com,public sector,Dublin
+71,Goossens,,Daan,daan.goossens71@example.com,small business,Brussels
+72,Claes,,Chloe,chloe.claes72@example.com,enterprise,Dublin
+73,Dubois,,Bram,bram.dubois73@example.com,small business,Madrid
+74,Willems,,Tess,tess.willems74@example.com,public sector,Lisbon
+75,Peeters,,Kato,kato.peeters75@example.com,public sector,Berlin
+76,Wouters,,Olga,olga.wouters76@example.com,consumer,Lisbon
+77,Maes,,Rosa,rosa.maes77@example.com,consumer,Amsterdam
+78,Martin,,Emma,emma.martin78@example.com,enterprise,Vienna
+79,Dubois,,Jules,jules.dubois79@example.com,consumer,Lisbon
+8,Wouters,,Lars,lars.wouters8@example.com,small business,Ghent
+80,De Smet,,Tess,tess.desmet80@example.com,consumer,Lisbon
+81,Claes,,Rosa,rosa.claes81@example.com,enterprise,Paris
+82,Peeters,,Lars,lars.peeters82@example.com,small business,Rome
+83,Lambert,,Jules,jules.lambert83@example.com,enterprise,Amsterdam
+84,Janssens,,Sam,sam.janssens84@example.com,enterprise,Rome
+85,Maes,,Anna,anna.maes85@example.com,small business,Dublin
+86,Jacobs,,Greta,greta.jacobs86@example.com,enterprise,Madrid
+87,Martin,,Tess,tess.martin87@example.com,consumer,Vienna
+88,Lambert,,Jules,jules.lambert88@example.com,consumer,Amsterdam
+89,Dubois,,Rosa,rosa.dubois89@example.com,consumer,Berlin
+9,De Smet,,Olga,olga.desmet9@example.com,public sector,Zurich
+90,Muller,,Rosa,rosa.muller90@example.com,small business,Dublin
+91,Lambert,,Anna,anna.lambert91@example.com,small business,Zurich
+92,Smith,,Rosa,rosa.smith92@example.com,small business,Rome
+93,Claes,,Pieter,pieter.claes93@example.com,consumer,Amsterdam
+94,Claes,,Tess,tess.claes94@example.com,enterprise,Berlin
+95,Martin,,Bram,bram.martin95@example.com,consumer,Dublin
+96,Mertens,,Bram,bram.mertens96@example.com,public sector,Lisbon
+97,Muller,,Hugo,hugo.muller97@example.com,enterprise,Zurich
+98,Peeters,,Bram,bram.peeters98@example.com,enterprise,Berlin
+99,Smith,,Sam,sam.smith99@example.com,consumer,London

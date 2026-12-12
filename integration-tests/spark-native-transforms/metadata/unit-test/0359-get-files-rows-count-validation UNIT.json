@@ -1,0 +1,33 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "rows_count",
+          "data_set_field": "rows_count"
+        },
+        {
+          "transform_field": "files_count",
+          "data_set_field": "files_count"
+        }
+      ],
+      "field_order": [
+        "rows_count",
+        "files_count"
+      ],
+      "data_set_name": "0359-get-files-rows-count-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0359-get-files-rows-count-validation UNIT",
+  "description": "Get files rows count: count the lines of 100,000 small files (rows = files) (benchmark B359): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0359-get-files-rows-count-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

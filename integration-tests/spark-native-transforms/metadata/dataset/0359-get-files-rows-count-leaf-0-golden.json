@@ -1,0 +1,24 @@
+{
+  "base_filename": "0359-get-files-rows-count-leaf-0-golden.csv",
+  "name": "0359-get-files-rows-count-leaf-0-golden",
+  "description": "Golden rows of leaf 'discard' of 0359-get-files-rows-count on the local engine (1 rows)",
+  "dataset_fields": [
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "rows_count",
+      "field_format": ""
+    },
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "files_count",
+      "field_format": ""
+    }
+  ],
+  "folder_name": ""
+}

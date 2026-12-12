@@ -1,0 +1,17 @@
+{
+  "description": "",
+  "piiClassification": "Direct identifier",
+  "valueSource": "SYNTHETIC",
+  "token": "UUID",
+  "prefix": "",
+  "suffix": "",
+  "sequenceStart": "1",
+  "storage": "NONE",
+  "trimKey": false,
+  "ignoreCase": false,
+  "connection": "",
+  "schemaName": "",
+  "tableName": "",
+  "hashSecret": "",
+  "name": "values-email"
+}

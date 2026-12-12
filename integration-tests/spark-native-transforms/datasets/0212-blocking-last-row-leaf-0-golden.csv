@@ -1,0 +1,2 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment
+900008,7,,2021-03-14,,3,3.14,,Poland,marketplace,missing product status discount

@@ -1,0 +1,99 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "signup_date",
+          "data_set_field": "signup_date"
+        },
+        {
+          "transform_field": "tags",
+          "data_set_field": "tags"
+        },
+        {
+          "transform_field": "credit_limit",
+          "data_set_field": "credit_limit"
+        },
+        {
+          "transform_field": "email_valid",
+          "data_set_field": "email_valid"
+        },
+        {
+          "transform_field": "mail_first",
+          "data_set_field": "mail_first"
+        },
+        {
+          "transform_field": "mail_last",
+          "data_set_field": "mail_last"
+        },
+        {
+          "transform_field": "mail_domain",
+          "data_set_field": "mail_domain"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "country",
+        "city",
+        "segment",
+        "signup_date",
+        "tags",
+        "credit_limit",
+        "email_valid",
+        "mail_first",
+        "mail_last",
+        "mail_domain"
+      ],
+      "data_set_name": "0255-regex-eval-error-hop-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    },
+    {
+      "field_mappings": [],
+      "field_order": [],
+      "data_set_name": "0255-regex-eval-error-hop-leaf-1-golden",
+      "transform_name": "verify leaf 1"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0255-regex-eval-error-hop-validation UNIT",
+  "description": "Regex evaluation: split customer e-mail into 3 capture groups, with an error hop (benchmark B255-error-hop): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0255-regex-eval-error-hop-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

@@ -1,0 +1,28 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "id",
+          "data_set_field": "id"
+        }
+      ],
+      "field_order": [
+        "id"
+      ],
+      "data_set_name": "0365-fake-data-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0365-fake-data-validation UNIT",
+  "description": "Fake data: name, address, city and e-mail per row (locale en) (benchmark B365): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0365-fake-data-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

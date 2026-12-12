@@ -1,0 +1,33 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "order_id",
+          "data_set_field": "order_id"
+        },
+        {
+          "transform_field": "comment",
+          "data_set_field": "comment"
+        }
+      ],
+      "field_order": [
+        "order_id",
+        "comment"
+      ],
+      "data_set_name": "0315-properties-read-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0315-properties-read-validation UNIT",
+  "description": "Property input: read a properties file with 1M keys (benchmark B315): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0315-properties-read-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

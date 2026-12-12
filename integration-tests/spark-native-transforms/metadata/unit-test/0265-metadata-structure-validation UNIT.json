@@ -1,0 +1,68 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "Position",
+          "data_set_field": "Position"
+        },
+        {
+          "transform_field": "Fieldname",
+          "data_set_field": "Fieldname"
+        },
+        {
+          "transform_field": "Comments",
+          "data_set_field": "Comments"
+        },
+        {
+          "transform_field": "Type",
+          "data_set_field": "Type"
+        },
+        {
+          "transform_field": "Length",
+          "data_set_field": "Length"
+        },
+        {
+          "transform_field": "Precision",
+          "data_set_field": "Precision"
+        },
+        {
+          "transform_field": "FormatMask",
+          "data_set_field": "FormatMask"
+        },
+        {
+          "transform_field": "Origin",
+          "data_set_field": "Origin"
+        },
+        {
+          "transform_field": "RowCount",
+          "data_set_field": "RowCount"
+        }
+      ],
+      "field_order": [
+        "Position",
+        "Fieldname",
+        "Comments",
+        "Type",
+        "Length",
+        "Precision",
+        "FormatMask",
+        "Origin",
+        "RowCount"
+      ],
+      "data_set_name": "0265-metadata-structure-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0265-metadata-structure-validation UNIT",
+  "description": "Metadata structure of stream: read every row, emit the field list and row count (benchmark B265): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0265-metadata-structure-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

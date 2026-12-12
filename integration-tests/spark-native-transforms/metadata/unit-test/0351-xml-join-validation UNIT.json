@@ -1,0 +1,33 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "doc",
+          "data_set_field": "doc"
+        },
+        {
+          "transform_field": "orders_xml",
+          "data_set_field": "orders_xml"
+        }
+      ],
+      "field_order": [
+        "doc",
+        "orders_xml"
+      ],
+      "data_set_name": "0351-xml-join-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0351-xml-join-validation UNIT",
+  "description": "XML join: append 50,000 <order> fragments to one <orders> document (benchmark B351): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0351-xml-join-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

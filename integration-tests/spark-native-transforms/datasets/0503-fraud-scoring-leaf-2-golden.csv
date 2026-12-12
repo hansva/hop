@@ -1,0 +1,9 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment,segment,credit_limit,customer_country,gross,credit_share,risk,risk_band,review_reason
+105,63,19,2020-06-26,DELIVERED,3,821.96,0.1,Poland,store,enim lorem minim magna lorem do,consumer,1000.0,Norway,2465.88,2.46588,2,high,order above the credit limit
+110,98,36,2022-07-03,CANCELLED,7,661.46,0.1,Portugal,store,ad adipiscing adipiscing,enterprise,500.0,Brazil,4630.22,9.26044,2,high,order above the credit limit
+15,98,49,2021-06-01,SHIPPED,1,851.42,0.05,Netherlands,phone,magna incididunt consectetur amet amet eiusmod,enterprise,500.0,Brazil,851.42,1.70284,2,high,order above the credit limit
+151,22,42,2021-10-08,CANCELLED,17,434.28,0.0,France,store,et dolor dolor,public sector,2800.0,Brazil,7382.76,2.6367,2,high,order above the credit limit
+180,6,20,2020-10-19,RETURNED,10,528.05,0.05,Netherlands,store,minim ipsum dolor minim eiusmod dolore incididunt,enterprise,1400.0,Italy,5280.5,3.7717857143,2,high,order above the credit limit
+64,76,3,2023-04-04,SHIPPED,12,851.41,0.0,Denmark,store,eiusmod lorem ipsum sed do sed et do,consumer,9900.0,Switzerland,10216.92,1.0320121212,2,high,order above the credit limit
+78,98,47,2024-11-29,RETURNED,1,586.09,0.0,Sweden,partner,ad dolor dolor ad,enterprise,500.0,Brazil,586.09,1.17218,2,high,order above the credit limit
+900004,3,3,2099-12-31,CANCELLED,2147483647,99999999.99,1.0,,phone,  leading and trailing,small business,25900.0,France,214748364678525152.0,8291442651680.508,2,high,order above the credit limit

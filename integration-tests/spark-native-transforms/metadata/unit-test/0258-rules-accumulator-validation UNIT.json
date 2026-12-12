@@ -1,0 +1,33 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "large_order_id",
+          "data_set_field": "large_order_id"
+        },
+        {
+          "transform_field": "large_quantity",
+          "data_set_field": "large_quantity"
+        }
+      ],
+      "field_order": [
+        "large_order_id",
+        "large_quantity"
+      ],
+      "data_set_name": "0258-rules-accumulator-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0258-rules-accumulator-validation UNIT",
+  "description": "Rules accumulator (Drools): one session over all rows, emit the large orders (benchmark B258): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0258-rules-accumulator-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

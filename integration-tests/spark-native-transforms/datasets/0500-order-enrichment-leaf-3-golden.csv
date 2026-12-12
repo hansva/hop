@@ -1,0 +1,35 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment,category,list_price,net_amount,price_index,size_class,status_code,price_band,source,batch_id,load_date,country_short,comment_short
+10,89,10,2024-10-31,NEW,1,239.88,0.0,Canada,partner,adipiscing elit eiusmod tempor,music,543.01,239.88,0.4417598203,small,N,average,benchmark,42,2026-01-01,Can,adipiscing
+101,54,2,2021-01-20,DELIVERED,12,829.26,0.0,Portugal,partner,quis minim do,electronics,417.43,9951.12,1.9865845771,large,D,pricey,benchmark,42,2026-01-01,Por,quis minim
+106,16,29,2024-02-13,NEW,11,693.28,0.0,Sweden,partner,amet et amet enim,toys,755.99,7626.08,0.9170491673,large,N,pricey,benchmark,42,2026-01-01,Swe,amet et am
+107,96,9,2022-05-15,SHIPPED,15,478.01,0.0,Denmark,partner,ut ipsum elit tempor,garden,429.06,7170.15,1.1140866079,large,S,pricey,benchmark,42,2026-01-01,Den,ut ipsum e
+113,17,48,2022-05-07,DELIVERED,13,420.9,0.05,Portugal,partner,adipiscing labore magna aliqua sed,kitchen,825.36,5198.115,0.5099592905,large,D,pricey,benchmark,42,2026-01-01,Por,adipiscing
+118,85,19,2020-05-14,NEW,6,372.59,0.0,Switzerland,partner,labore consectetur ipsum dolor elit labore,sports,603.08,2235.54,0.6178118989,small,N,pricey,benchmark,42,2026-01-01,Swi,labore con
+120,100,9,2024-03-01,DELIVERED,14,727.47,0.0,Belgium,partner,minim sed ad sit nostrud,garden,429.06,10184.58,1.6954971333,large,D,pricey,benchmark,42,2026-01-01,Bel,minim sed
+123,6,18,2025-02-22,DELIVERED,11,67.51,0.0,Switzerland,partner,exercitation minim minim,sports,990.73,742.61,0.0681416733,large,D,average,benchmark,42,2026-01-01,Swi,exercitati
+129,17,22,2024-12-18,SHIPPED,11,411.85,0.1,Denmark,partner,eiusmod sit sit,electronics,104.7,4077.315,3.9336198663,large,S,pricey,benchmark,42,2026-01-01,Den,eiusmod si
+130,70,17,2022-10-04,RETURNED,15,379.09,0.1,Italy,partner,magna sed tempor do et sed ut labore,electronics,810.9,5117.715,0.4674929091,large,R,pricey,benchmark,42,2026-01-01,Ita,magna sed
+146,71,48,2021-01-04,NEW,20,431.78,0.0,Belgium,partner,consectetur do ut sit,kitchen,825.36,8635.6,0.5231414171,large,N,pricey,benchmark,42,2026-01-01,Bel,consectetu
+155,20,29,2024-10-20,SHIPPED,3,768.71,0.05,Ireland,partner,labore magna adipiscing dolore ut tempor,toys,755.99,2190.8235,1.0168256194,small,S,pricey,benchmark,42,2026-01-01,Ire,labore mag
+158,84,37,2023-04-25,RETURNED,7,983.12,0.0,Denmark,partner,do nostrud veniam veniam adipiscing,kitchen,12.48,6881.84,78.7756410256,small,R,pricey,benchmark,42,2026-01-01,Den,do nostrud
+164,80,21,2024-05-05,NEW,15,772.32,0.0,Poland,partner,lorem incididunt magna sed tempor dolor,beauty,423.46,11584.8,1.8238322392,large,N,pricey,benchmark,42,2026-01-01,Pol,lorem inci
+168,16,25,2021-09-15,SHIPPED,16,565.09,0.0,Poland,partner,eiusmod minim veniam dolor et sed veniam,sports,468.28,9041.44,1.2067352866,large,S,pricey,benchmark,42,2026-01-01,Pol,eiusmod mi
+176,55,3,2024-07-03,RETURNED,10,643.49,0.1,Italy,partner,dolor enim nostrud sit sit sit sed,sports,651.95,5791.41,0.9870235448,small,R,pricey,benchmark,42,2026-01-01,Ita,dolor enim
+177,8,38,2020-10-07,RETURNED,20,72.12,0.0,United States,partner,et tempor nostrud ut elit,fashion,988.88,1442.4,0.0729309926,large,R,average,benchmark,42,2026-01-01,Uni,et tempor
+186,57,48,2023-06-26,RETURNED,2,897.34,0.15,Germany,partner,amet nostrud magna sit minim,kitchen,825.36,1525.478,1.0872104294,small,R,pricey,benchmark,42,2026-01-01,Ger,amet nostr
+188,22,28,2023-08-31,RETURNED,9,22.73,0.15,Germany,partner,adipiscing consectetur tempor,fashion,296.45,173.8845,0.0766739754,small,R,cheap,benchmark,42,2026-01-01,Ger,adipiscing
+19,69,17,2022-12-19,NEW,19,583.36,0.15,Canada,partner,ipsum amet labore,electronics,810.9,9421.264,0.7193981995,large,N,pricey,benchmark,42,2026-01-01,Can,ipsum amet
+197,18,28,2021-04-23,DELIVERED,10,128.69,0.15,Sweden,partner,ut et sit sit tempor minim tempor,fashion,296.45,1093.865,0.4341035588,small,D,average,benchmark,42,2026-01-01,Swe,ut et sit
+20,26,20,2025-05-16,DELIVERED,9,268.77,0.15,Austria,partner,dolore lorem elit sed ut,garden,108.33,2056.0905,2.4810301855,small,D,pricey,benchmark,42,2026-01-01,Aus,dolore lor
+200,40,27,2021-02-10,DELIVERED,19,189.62,0.0,United States,partner,lorem dolor labore dolor nostrud,sports,975.93,3602.78,0.1942967221,large,D,average,benchmark,42,2026-01-01,Uni,lorem dolo
+31,64,8,2023-05-09,NEW,9,40.54,0.0,Brazil,partner,nostrud sed veniam ad do tempor,office,55.15,364.86,0.7350861287,small,N,cheap,benchmark,42,2026-01-01,Bra,nostrud se
+38,92,22,2021-06-29,NEW,9,771.17,0.0,Sweden,partner,et quis incididunt nostrud ipsum,electronics,104.7,6940.53,7.3655205349,small,N,pricey,benchmark,42,2026-01-01,Swe,et quis in
+51,19,35,2020-01-10,SHIPPED,10,403.27,0.05,Belgium,partner,lorem ut do ut,fashion,576.1,3831.065,0.7,small,S,pricey,benchmark,42,2026-01-01,Bel,lorem ut d
+57,16,40,2023-06-05,NEW,18,544.93,0.0,Canada,partner,do sed enim nostrud amet tempor sed,kitchen,576.04,9808.74,0.9459933338,large,N,pricey,benchmark,42,2026-01-01,Can,do sed eni
+6,86,30,2022-08-24,SHIPPED,16,294.69,0.0,Australia,partner,magna ut elit elit tempor veniam,beauty,563.95,4715.04,0.522546325,large,S,pricey,benchmark,42,2026-01-01,Aus,magna ut e
+70,51,30,2024-11-16,SHIPPED,13,702.25,0.15,Norway,partner,tempor lorem ipsum sit enim tempor dolor,beauty,563.95,7759.8625,1.2452345066,large,S,pricey,benchmark,42,2026-01-01,Nor,tempor lor
+72,43,26,2022-01-29,DELIVERED,18,879.87,0.0,Belgium,partner,aliqua ipsum minim sit dolore,fashion,114.48,15837.66,7.6857966457,large,D,pricey,benchmark,42,2026-01-01,Bel,aliqua ips
+78,98,47,2024-11-29,RETURNED,1,586.09,0.0,Sweden,partner,ad dolor dolor ad,office,326.4,586.09,1.7956188725,small,R,pricey,benchmark,42,2026-01-01,Swe,ad dolor d
+82,23,25,2025-04-02,RETURNED,8,536.32,0.0,Austria,partner,adipiscing sit sit,sports,468.28,4290.56,1.1452976851,small,R,pricey,benchmark,42,2026-01-01,Aus,adipiscing
+90,5,21,2020-12-28,RETURNED,3,682.62,0.05,Netherlands,partner,labore elit amet adipiscing,beauty,423.46,1945.467,1.6120058565,small,R,pricey,benchmark,42,2026-01-01,Net,labore eli
+94,39,7,2021-06-25,RETURNED,7,966.94,0.05,France,partner,lorem eiusmod adipiscing,kitchen,240.48,6430.151,4.0208749168,small,R,pricey,benchmark,42,2026-01-01,Fra,lorem eius

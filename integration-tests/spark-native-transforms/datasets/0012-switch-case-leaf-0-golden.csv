@@ -1,0 +1,41 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment
+10,89,10,2024-10-31,NEW,1,239.88,0.0,Canada,partner,adipiscing elit eiusmod tempor
+106,16,29,2024-02-13,NEW,11,693.28,0.0,Sweden,partner,amet et amet enim
+111,96,18,2021-12-21,NEW,11,582.13,0.0,United Kingdom,web,consectetur ad aliqua exercitation incididunt labore
+118,85,19,2020-05-14,NEW,6,372.59,0.0,Switzerland,partner,labore consectetur ipsum dolor elit labore
+121,87,35,2024-07-30,NEW,9,629.84,0.1,France,phone,magna ut enim
+128,13,28,2025-03-14,NEW,18,349.68,0.1,Norway,marketplace,dolore quis nostrud enim
+132,75,20,2020-07-22,NEW,17,324.55,0.15,United States,web,elit do ipsum ut dolor magna ad adipiscing
+135,42,30,2020-07-21,NEW,11,412.01,0.05,Ireland,store,ipsum dolor dolore
+138,76,25,2022-04-05,NEW,19,623.72,0.1,Belgium,marketplace,labore dolor lorem minim elit
+14,18,31,2020-07-25,NEW,8,346.22,0.1,Poland,web,incididunt enim ut consectetur nostrud
+146,71,48,2021-01-04,NEW,20,431.78,0.0,Belgium,partner,consectetur do ut sit
+147,95,17,2023-04-14,NEW,16,466.87,0.0,Japan,store,do lorem ad amet
+154,4,12,2021-12-08,NEW,15,508.27,0.05,Portugal,store,incididunt elit consectetur ut eiusmod sit
+156,95,9,2021-08-31,NEW,20,40.61,0.0,Switzerland,marketplace,ut minim amet dolor ad elit nostrud elit
+160,63,20,2022-05-06,NEW,8,839.17,0.0,Spain,marketplace,labore lorem tempor veniam
+164,80,21,2024-05-05,NEW,15,772.32,0.0,Poland,partner,lorem incididunt magna sed tempor dolor
+166,76,42,2020-04-27,NEW,14,382.06,0.0,Italy,web,labore nostrud dolor exercitation incididunt minim
+171,82,3,2024-05-15,NEW,11,101.47,0.0,Spain,phone,ipsum ut dolore eiusmod
+174,71,37,2023-02-26,NEW,5,442.45,0.15,Poland,web,veniam amet eiusmod magna sed
+19,69,17,2022-12-19,NEW,19,583.36,0.15,Canada,partner,ipsum amet labore
+198,33,22,2021-01-06,NEW,12,734.56,0.15,Spain,marketplace,ipsum ipsum dolore do ut consectetur sit sed
+199,28,17,2023-06-07,NEW,3,752.09,0.1,Austria,marketplace,aliqua et labore eiusmod ad
+2,87,31,2020-09-02,NEW,5,663.93,0.0,United States,phone,consectetur veniam elit
+24,68,19,2023-08-03,NEW,3,691.34,0.05,Ireland,web,magna ipsum elit elit labore elit magna labore
+25,36,26,2021-09-08,NEW,17,261.61,0.1,France,store,adipiscing amet veniam tempor adipiscing tempor
+30,33,38,2024-07-13,NEW,12,782.6,0.0,United Kingdom,phone,elit nostrud enim labore sed ut
+31,64,8,2023-05-09,NEW,9,40.54,0.0,Brazil,partner,nostrud sed veniam ad do tempor
+35,45,18,2021-06-30,NEW,2,472.63,0.0,Canada,phone,consectetur eiusmod nostrud lorem sit nostrud
+37,63,12,2023-10-28,NEW,19,541.1,0.0,Brazil,marketplace,sit ad exercitation lorem labore magna
+38,92,22,2021-06-29,NEW,9,771.17,0.0,Sweden,partner,et quis incididunt nostrud ipsum
+43,57,42,2021-08-20,NEW,5,646.19,0.0,United Kingdom,phone,exercitation et sed veniam sit tempor nostrud consectetur
+45,71,4,2020-08-16,NEW,6,759.07,0.1,Germany,phone,eiusmod ipsum sit ipsum consectetur dolor consectetur
+54,20,21,2021-03-01,NEW,18,261.36,0.1,Germany,phone,exercitation aliqua do do aliqua aliqua exercitation elit
+57,16,40,2023-06-05,NEW,18,544.93,0.0,Canada,partner,do sed enim nostrud amet tempor sed
+7,28,34,2022-02-22,NEW,10,80.23,0.1,Spain,web,lorem quis lorem quis magna ut
+79,20,20,2024-03-03,NEW,8,789.5,0.0,Japan,web,adipiscing do labore veniam incididunt nostrud
+87,23,11,2020-10-01,NEW,2,420.91,0.1,Spain,phone,eiusmod tempor consectetur
+900002,1,1,2020-01-01,NEW,0,0.0,0.0,Netherlands,web,
+900007,6,6,2024-06-15,NEW,7,1.005,0.333,Netherlands,web,duplicate of 900002 apart from id
+95,78,48,2021-12-18,NEW,5,562.25,0.05,Belgium,web,ad exercitation do adipiscing elit exercitation consectetur et

@@ -1,0 +1,38 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "label",
+          "data_set_field": "label"
+        },
+        {
+          "transform_field": "amount",
+          "data_set_field": "amount"
+        },
+        {
+          "transform_field": "qty",
+          "data_set_field": "qty"
+        }
+      ],
+      "field_order": [
+        "label",
+        "amount",
+        "qty"
+      ],
+      "data_set_name": "0001-generate-rows-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0001-generate-rows-validation UNIT",
+  "description": "Generate 10M rows with 3 constant fields (benchmark B01): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0001-generate-rows-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

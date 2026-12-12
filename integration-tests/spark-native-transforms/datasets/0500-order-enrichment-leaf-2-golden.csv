@@ -1,0 +1,32 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment,category,list_price,net_amount,price_index,size_class,status_code,price_band,source,batch_id,load_date
+1,54,9,2020-02-28,RETURNED,13,497.69,0.0,Portugal,store,et lorem et consectetur amet aliqua nostrud,garden,429.06,6469.97,1.1599543187,large,R,pricey,benchmark,42,2026-01-01
+105,63,19,2020-06-26,DELIVERED,3,821.96,0.1,Poland,store,enim lorem minim magna lorem do,sports,603.08,2219.292,1.3629369238,small,D,pricey,benchmark,42,2026-01-01
+108,83,32,2022-03-02,RETURNED,18,721.35,0.0,Ireland,store,dolore elit consectetur tempor incididunt exercitation,electronics,834.8,12984.3,0.8640991854,large,R,pricey,benchmark,42,2026-01-01
+109,50,1,2023-11-06,SHIPPED,12,633.4,0.15,Netherlands,store,eiusmod elit ad minim veniam,fashion,366.92,6460.68,1.7262618554,large,S,pricey,benchmark,42,2026-01-01
+115,20,11,2023-03-12,SHIPPED,13,477.03,0.1,Denmark,store,nostrud tempor exercitation sed,garden,180.04,5581.251,2.6495778716,large,S,pricey,benchmark,42,2026-01-01
+117,33,8,2020-06-02,RETURNED,6,965.85,0.05,Canada,store,adipiscing eiusmod enim do,office,55.15,5505.345,17.5131459655,small,R,pricey,benchmark,42,2026-01-01
+12,24,44,2023-11-05,RETURNED,5,181.91,0.15,Germany,store,aliqua tempor sit,kitchen,875.92,773.1175,0.2076787835,small,R,average,benchmark,42,2026-01-01
+122,23,24,2025-03-20,SHIPPED,18,960.39,0.0,Austria,store,sit lorem labore nostrud do,toys,35.83,17287.02,26.8040747977,large,S,pricey,benchmark,42,2026-01-01
+124,36,27,2024-11-03,SHIPPED,19,264.87,0.15,Austria,store,do et et adipiscing aliqua dolore amet,sports,975.93,4277.6505,0.2714026621,large,S,pricey,benchmark,42,2026-01-01
+13,4,48,2022-06-16,SHIPPED,9,536.19,0.0,Brazil,store,magna aliqua labore incididunt,kitchen,825.36,4825.71,0.6496437918,small,S,pricey,benchmark,42,2026-01-01
+135,42,30,2020-07-21,NEW,11,412.01,0.05,Ireland,store,ipsum dolor dolore,beauty,563.95,4305.5045,0.730578952,large,N,pricey,benchmark,42,2026-01-01
+139,51,32,2020-12-24,SHIPPED,13,272.5,0.1,France,store,labore ipsum enim adipiscing tempor,electronics,834.8,3188.25,0.3264254911,large,S,pricey,benchmark,42,2026-01-01
+142,74,43,2025-01-20,RETURNED,14,746.43,0.1,Ireland,store,dolor et sed et,beauty,583.89,9405.018,1.2783743513,large,R,pricey,benchmark,42,2026-01-01
+147,95,17,2023-04-14,NEW,16,466.87,0.0,Japan,store,do lorem ad amet,electronics,810.9,7469.92,0.5757430016,large,N,pricey,benchmark,42,2026-01-01
+149,92,42,2025-02-02,SHIPPED,8,619.8,0.15,United States,store,ipsum veniam lorem,books,186.57,4214.64,3.3220775044,small,S,pricey,benchmark,42,2026-01-01
+150,96,18,2023-04-23,DELIVERED,14,573.44,0.0,Germany,store,quis nostrud lorem nostrud,sports,990.73,8028.16,0.5788055272,large,D,pricey,benchmark,42,2026-01-01
+154,4,12,2021-12-08,NEW,15,508.27,0.05,Portugal,store,incididunt elit consectetur ut eiusmod sit,toys,309.04,7242.8475,1.6446738286,large,N,pricey,benchmark,42,2026-01-01
+159,19,30,2023-02-08,RETURNED,2,30.71,0.0,Spain,store,veniam ad lorem labore,beauty,563.95,61.42,0.0544551822,small,R,cheap,benchmark,42,2026-01-01
+167,84,13,2021-01-20,DELIVERED,6,896.26,0.0,Australia,store,adipiscing ad magna,toys,712.65,5377.56,1.2576440048,small,D,pricey,benchmark,42,2026-01-01
+180,6,20,2020-10-19,RETURNED,10,528.05,0.05,Netherlands,store,minim ipsum dolor minim eiusmod dolore incididunt,garden,108.33,5016.475,4.8744576756,small,R,pricey,benchmark,42,2026-01-01
+184,14,36,2020-03-25,SHIPPED,10,721.27,0.05,Canada,store,ad do elit elit labore lorem et dolore,music,304.04,6852.065,2.3722865412,small,S,pricey,benchmark,42,2026-01-01
+195,81,31,2022-07-29,DELIVERED,20,931.85,0.15,Belgium,store,ipsum aliqua sit quis,kitchen,899.09,15841.45,1.0364368417,large,D,pricey,benchmark,42,2026-01-01
+196,54,34,2024-10-14,RETURNED,3,508.83,0.0,Australia,store,quis ut et adipiscing,books,810.82,1526.49,0.6275498878,small,R,pricey,benchmark,42,2026-01-01
+23,96,25,2020-08-30,SHIPPED,9,688.18,0.0,Japan,store,sit consectetur sed,sports,468.28,6193.62,1.4695908431,small,S,pricey,benchmark,42,2026-01-01
+25,36,26,2021-09-08,NEW,17,261.61,0.1,France,store,adipiscing amet veniam tempor adipiscing tempor,fashion,114.48,4002.633,2.2852026555,large,N,pricey,benchmark,42,2026-01-01
+26,44,1,2023-04-15,DELIVERED,7,241.81,0.05,Ireland,store,aliqua eiusmod sit elit magna,fashion,366.92,1608.0365,0.6590264908,small,D,average,benchmark,42,2026-01-01
+40,35,8,2021-05-29,SHIPPED,4,546.08,0.05,United States,store,veniam sit labore veniam incididunt eiusmod ut lorem,office,55.15,2075.104,9.9017225748,small,S,pricey,benchmark,42,2026-01-01
+64,76,3,2023-04-04,SHIPPED,12,851.41,0.0,Denmark,store,eiusmod lorem ipsum sed do sed et do,sports,651.95,10216.92,1.3059437073,large,S,pricey,benchmark,42,2026-01-01
+8,77,43,2023-03-28,SHIPPED,9,922.1,0.05,Ireland,store,tempor elit consectetur exercitation ut exercitation,beauty,583.89,7883.955,1.579235815,small,S,pricey,benchmark,42,2026-01-01
+91,44,26,2020-08-19,RETURNED,7,891.53,0.0,Austria,store,enim labore labore labore incididunt amet,fashion,114.48,6240.71,7.7876484976,small,R,pricey,benchmark,42,2026-01-01
+96,59,20,2022-05-15,DELIVERED,19,988.26,0.05,Canada,store,nostrud exercitation exercitation sed et,garden,108.33,17838.093,9.1226806979,large,D,pricey,benchmark,42,2026-01-01

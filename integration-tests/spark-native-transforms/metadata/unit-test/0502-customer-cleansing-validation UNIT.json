@@ -1,0 +1,515 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "signup_date",
+          "data_set_field": "signup_date"
+        },
+        {
+          "transform_field": "tags",
+          "data_set_field": "tags"
+        },
+        {
+          "transform_field": "credit_limit",
+          "data_set_field": "credit_limit"
+        },
+        {
+          "transform_field": "country_code",
+          "data_set_field": "country_code"
+        },
+        {
+          "transform_field": "full_name",
+          "data_set_field": "full_name"
+        },
+        {
+          "transform_field": "email_valid",
+          "data_set_field": "email_valid"
+        },
+        {
+          "transform_field": "mail_first",
+          "data_set_field": "mail_first"
+        },
+        {
+          "transform_field": "mail_last",
+          "data_set_field": "mail_last"
+        },
+        {
+          "transform_field": "mail_domain",
+          "data_set_field": "mail_domain"
+        },
+        {
+          "transform_field": "segment_code",
+          "data_set_field": "segment_code"
+        },
+        {
+          "transform_field": "credit_band",
+          "data_set_field": "credit_band"
+        },
+        {
+          "transform_field": "account_team",
+          "data_set_field": "account_team"
+        },
+        {
+          "transform_field": "review_date",
+          "data_set_field": "review_date"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "country",
+        "city",
+        "segment",
+        "signup_date",
+        "tags",
+        "credit_limit",
+        "country_code",
+        "full_name",
+        "email_valid",
+        "mail_first",
+        "mail_last",
+        "mail_domain",
+        "segment_code",
+        "credit_band",
+        "account_team",
+        "review_date"
+      ],
+      "data_set_name": "0502-customer-cleansing-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    },
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "signup_date",
+          "data_set_field": "signup_date"
+        },
+        {
+          "transform_field": "tags",
+          "data_set_field": "tags"
+        },
+        {
+          "transform_field": "credit_limit",
+          "data_set_field": "credit_limit"
+        },
+        {
+          "transform_field": "country_code",
+          "data_set_field": "country_code"
+        },
+        {
+          "transform_field": "full_name",
+          "data_set_field": "full_name"
+        },
+        {
+          "transform_field": "email_valid",
+          "data_set_field": "email_valid"
+        },
+        {
+          "transform_field": "mail_first",
+          "data_set_field": "mail_first"
+        },
+        {
+          "transform_field": "mail_last",
+          "data_set_field": "mail_last"
+        },
+        {
+          "transform_field": "mail_domain",
+          "data_set_field": "mail_domain"
+        },
+        {
+          "transform_field": "segment_code",
+          "data_set_field": "segment_code"
+        },
+        {
+          "transform_field": "credit_band",
+          "data_set_field": "credit_band"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "country",
+        "city",
+        "segment",
+        "signup_date",
+        "tags",
+        "credit_limit",
+        "country_code",
+        "full_name",
+        "email_valid",
+        "mail_first",
+        "mail_last",
+        "mail_domain",
+        "segment_code",
+        "credit_band"
+      ],
+      "data_set_name": "0502-customer-cleansing-leaf-1-golden",
+      "transform_name": "verify leaf 1"
+    },
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "signup_date",
+          "data_set_field": "signup_date"
+        },
+        {
+          "transform_field": "tags",
+          "data_set_field": "tags"
+        },
+        {
+          "transform_field": "credit_limit",
+          "data_set_field": "credit_limit"
+        },
+        {
+          "transform_field": "country_code",
+          "data_set_field": "country_code"
+        },
+        {
+          "transform_field": "full_name",
+          "data_set_field": "full_name"
+        },
+        {
+          "transform_field": "email_valid",
+          "data_set_field": "email_valid"
+        },
+        {
+          "transform_field": "mail_first",
+          "data_set_field": "mail_first"
+        },
+        {
+          "transform_field": "mail_last",
+          "data_set_field": "mail_last"
+        },
+        {
+          "transform_field": "mail_domain",
+          "data_set_field": "mail_domain"
+        },
+        {
+          "transform_field": "segment_code",
+          "data_set_field": "segment_code"
+        },
+        {
+          "transform_field": "credit_band",
+          "data_set_field": "credit_band"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "country",
+        "city",
+        "segment",
+        "signup_date",
+        "tags",
+        "credit_limit",
+        "country_code",
+        "full_name",
+        "email_valid",
+        "mail_first",
+        "mail_last",
+        "mail_domain",
+        "segment_code",
+        "credit_band"
+      ],
+      "data_set_name": "0502-customer-cleansing-leaf-2-golden",
+      "transform_name": "verify leaf 2"
+    },
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "signup_date",
+          "data_set_field": "signup_date"
+        },
+        {
+          "transform_field": "tags",
+          "data_set_field": "tags"
+        },
+        {
+          "transform_field": "credit_limit",
+          "data_set_field": "credit_limit"
+        },
+        {
+          "transform_field": "country_code",
+          "data_set_field": "country_code"
+        },
+        {
+          "transform_field": "full_name",
+          "data_set_field": "full_name"
+        },
+        {
+          "transform_field": "email_valid",
+          "data_set_field": "email_valid"
+        },
+        {
+          "transform_field": "mail_first",
+          "data_set_field": "mail_first"
+        },
+        {
+          "transform_field": "mail_last",
+          "data_set_field": "mail_last"
+        },
+        {
+          "transform_field": "mail_domain",
+          "data_set_field": "mail_domain"
+        },
+        {
+          "transform_field": "segment_code",
+          "data_set_field": "segment_code"
+        },
+        {
+          "transform_field": "credit_band",
+          "data_set_field": "credit_band"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "country",
+        "city",
+        "segment",
+        "signup_date",
+        "tags",
+        "credit_limit",
+        "country_code",
+        "full_name",
+        "email_valid",
+        "mail_first",
+        "mail_last",
+        "mail_domain",
+        "segment_code",
+        "credit_band"
+      ],
+      "data_set_name": "0502-customer-cleansing-leaf-3-golden",
+      "transform_name": "verify leaf 3"
+    },
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "signup_date",
+          "data_set_field": "signup_date"
+        },
+        {
+          "transform_field": "tags",
+          "data_set_field": "tags"
+        },
+        {
+          "transform_field": "credit_limit",
+          "data_set_field": "credit_limit"
+        },
+        {
+          "transform_field": "country_code",
+          "data_set_field": "country_code"
+        },
+        {
+          "transform_field": "full_name",
+          "data_set_field": "full_name"
+        },
+        {
+          "transform_field": "email_valid",
+          "data_set_field": "email_valid"
+        },
+        {
+          "transform_field": "mail_first",
+          "data_set_field": "mail_first"
+        },
+        {
+          "transform_field": "mail_last",
+          "data_set_field": "mail_last"
+        },
+        {
+          "transform_field": "mail_domain",
+          "data_set_field": "mail_domain"
+        },
+        {
+          "transform_field": "segment_code",
+          "data_set_field": "segment_code"
+        },
+        {
+          "transform_field": "credit_band",
+          "data_set_field": "credit_band"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "country",
+        "city",
+        "segment",
+        "signup_date",
+        "tags",
+        "credit_limit",
+        "country_code",
+        "full_name",
+        "email_valid",
+        "mail_first",
+        "mail_last",
+        "mail_domain",
+        "segment_code",
+        "credit_band"
+      ],
+      "data_set_name": "0502-customer-cleansing-leaf-4-golden",
+      "transform_name": "verify leaf 4"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0502-customer-cleansing-validation UNIT",
+  "description": "Customer cleansing (customers.csv read 4 times: 2M rows): fill gaps, normalise names and e-mail (String operations x2), build the full name (Concat fields x2), split the e-mail (Regex x2), code the segment, band the credit limit, drop customers without credit and route by segment (benchmark B502): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0502-customer-cleansing-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

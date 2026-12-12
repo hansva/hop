@@ -1,0 +1,88 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "filename",
+          "data_set_field": "filename"
+        },
+        {
+          "transform_field": "short_filename",
+          "data_set_field": "short_filename"
+        },
+        {
+          "transform_field": "path",
+          "data_set_field": "path"
+        },
+        {
+          "transform_field": "type",
+          "data_set_field": "type"
+        },
+        {
+          "transform_field": "exists",
+          "data_set_field": "exists"
+        },
+        {
+          "transform_field": "ishidden",
+          "data_set_field": "ishidden"
+        },
+        {
+          "transform_field": "isreadable",
+          "data_set_field": "isreadable"
+        },
+        {
+          "transform_field": "iswriteable",
+          "data_set_field": "iswriteable"
+        },
+        {
+          "transform_field": "size",
+          "data_set_field": "size"
+        },
+        {
+          "transform_field": "extension",
+          "data_set_field": "extension"
+        },
+        {
+          "transform_field": "uri",
+          "data_set_field": "uri"
+        },
+        {
+          "transform_field": "rooturi",
+          "data_set_field": "rooturi"
+        },
+        {
+          "transform_field": "locked",
+          "data_set_field": "locked"
+        }
+      ],
+      "field_order": [
+        "filename",
+        "short_filename",
+        "path",
+        "type",
+        "exists",
+        "ishidden",
+        "isreadable",
+        "iswriteable",
+        "size",
+        "extension",
+        "uri",
+        "rooturi",
+        "locked"
+      ],
+      "data_set_name": "0613-file-locked-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0613-file-locked-validation UNIT",
+  "description": "Check if file is locked: 100,000 small CSV files (benchmark B613): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0613-file-locked-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

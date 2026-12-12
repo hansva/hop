@@ -1,0 +1,21 @@
+order_id;customer_id;product_id;order_date;status;quantity;unit_price;discount;country;channel;comment
+41;70;45;2021-01-25;DELIVERED;1;388.34;0.0;United Kingdom;marketplace;eiusmod minim et exercitation dolore eiusmod magna
+42;29;9;2020-03-28;DELIVERED;20;957.9;0.0;France;web;sed sed consectetur labore
+43;57;42;2021-08-20;NEW;5;646.19;0.0;United Kingdom;phone;exercitation et sed veniam sit tempor nostrud consectetur
+44;44;43;2023-04-23;CANCELLED;1;356.31;0.05;Sweden;marketplace;et lorem tempor sit nostrud et
+45;71;4;2020-08-16;NEW;6;759.07;0.1;Germany;phone;eiusmod ipsum sit ipsum consectetur dolor consectetur
+46;61;21;2020-07-07;SHIPPED;11;866.89;0.0;Norway;phone;exercitation labore exercitation quis enim sit
+47;37;3;2020-03-05;DELIVERED;10;864.53;0.0;Brazil;marketplace;sed do quis ipsum et incididunt veniam enim
+48;41;45;2024-03-19;SHIPPED;7;447.53;0.1;Sweden;marketplace;labore magna dolor sed enim tempor labore
+49;51;37;2024-03-13;CANCELLED;13;868.59;0.0;Australia;phone;dolor lorem enim sit aliqua exercitation elit ad
+50;83;34;2020-05-23;CANCELLED;4;56.43;0.1;Belgium;partner;amet lorem nostrud
+51;19;35;2020-01-10;SHIPPED;10;403.27;0.05;Belgium;partner;lorem ut do ut
+52;85;31;2024-12-26;DELIVERED;10;672.68;0.0;Ireland;marketplace;magna elit lorem elit aliqua tempor ipsum ut
+53;59;16;2023-07-01;SHIPPED;16;52.01;0.15;Ireland;marketplace;magna veniam ipsum amet
+54;20;21;2021-03-01;NEW;18;261.36;0.1;Germany;phone;exercitation aliqua do do aliqua aliqua exercitation elit
+55;29;1;2020-06-17;SHIPPED;20;237.13;0.0;Ireland;web;dolor sit quis eiusmod lorem
+56;96;3;2021-01-12;CANCELLED;11;120.74;0.0;Netherlands;marketplace;do enim lorem dolor elit incididunt dolore
+57;16;40;2023-06-05;NEW;18;544.93;0.0;Canada;partner;do sed enim nostrud amet tempor sed
+58;22;19;2023-09-18;DELIVERED;10;201.16;0.05;Italy;phone;labore exercitation do adipiscing enim
+59;86;26;2024-08-04;CANCELLED;4;712.86;0.1;Australia;partner;enim exercitation labore
+60;99;35;2022-10-25;CANCELLED;17;803.31;0.05;Ireland;store;minim adipiscing veniam quis ipsum enim consectetur enim

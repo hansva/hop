@@ -1,0 +1,48 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "id",
+          "data_set_field": "id"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "status",
+          "data_set_field": "status"
+        },
+        {
+          "transform_field": "amount",
+          "data_set_field": "amount"
+        },
+        {
+          "transform_field": "day",
+          "data_set_field": "day"
+        }
+      ],
+      "field_order": [
+        "id",
+        "country",
+        "status",
+        "amount",
+        "day"
+      ],
+      "data_set_name": "0364-data-grid-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0364-data-grid-validation UNIT",
+  "description": "Data grid: 100,000 rows x 5 typed columns (own duration) (benchmark B364): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0364-data-grid-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

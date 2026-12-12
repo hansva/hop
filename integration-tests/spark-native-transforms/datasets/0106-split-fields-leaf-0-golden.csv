@@ -1,0 +1,209 @@
+order_id,customer_id,product_id,order_year,order_month,order_day,status,quantity,unit_price,discount,country,channel,comment
+1,54,9,2020,2,28,RETURNED,13,497.69,0.0,Portugal,store,et lorem et consectetur amet aliqua nostrud
+10,89,10,2024,10,31,NEW,1,239.88,0.0,Canada,partner,adipiscing elit eiusmod tempor
+100,51,34,2024,6,10,RETURNED,16,566.29,0.15,Italy,phone,dolore ut quis ut
+101,54,2,2021,1,20,DELIVERED,12,829.26,0.0,Portugal,partner,quis minim do
+102,75,36,2020,10,21,SHIPPED,14,437.38,0.05,Australia,marketplace,lorem tempor quis nostrud sed
+103,76,29,2021,12,25,RETURNED,1,60.34,0.0,Poland,phone,ipsum dolor eiusmod
+104,48,4,2021,7,18,RETURNED,7,71.8,0.1,Ireland,marketplace,ut incididunt dolore
+105,63,19,2020,6,26,DELIVERED,3,821.96,0.1,Poland,store,enim lorem minim magna lorem do
+106,16,29,2024,2,13,NEW,11,693.28,0.0,Sweden,partner,amet et amet enim
+107,96,9,2022,5,15,SHIPPED,15,478.01,0.0,Denmark,partner,ut ipsum elit tempor
+108,83,32,2022,3,2,RETURNED,18,721.35,0.0,Ireland,store,dolore elit consectetur tempor incididunt exercitation
+109,50,1,2023,11,6,SHIPPED,12,633.4,0.15,Netherlands,store,eiusmod elit ad minim veniam
+11,19,21,2020,7,27,SHIPPED,15,600.61,0.1,Belgium,phone,elit veniam tempor sit minim
+110,98,36,2022,7,3,CANCELLED,7,661.46,0.1,Portugal,store,ad adipiscing adipiscing
+111,96,18,2021,12,21,NEW,11,582.13,0.0,United Kingdom,web,consectetur ad aliqua exercitation incididunt labore
+112,42,22,2020,12,2,SHIPPED,8,165.31,0.0,Netherlands,web,enim ipsum amet sed amet ipsum minim
+113,17,48,2022,5,7,DELIVERED,13,420.9,0.05,Portugal,partner,adipiscing labore magna aliqua sed
+114,83,39,2020,3,31,CANCELLED,4,980.4,0.0,Belgium,phone,tempor dolore veniam incididunt
+115,20,11,2023,3,12,SHIPPED,13,477.03,0.1,Denmark,store,nostrud tempor exercitation sed
+116,17,37,2023,10,31,SHIPPED,4,653.38,0.0,Portugal,marketplace,tempor ut labore enim dolore consectetur sit
+117,33,8,2020,6,2,RETURNED,6,965.85,0.05,Canada,store,adipiscing eiusmod enim do
+118,85,19,2020,5,14,NEW,6,372.59,0.0,Switzerland,partner,labore consectetur ipsum dolor elit labore
+119,51,4,2024,6,27,DELIVERED,1,373.59,0.1,Sweden,web,consectetur consectetur elit
+12,24,44,2023,11,5,RETURNED,5,181.91,0.15,Germany,store,aliqua tempor sit
+120,100,9,2024,3,1,DELIVERED,14,727.47,0.0,Belgium,partner,minim sed ad sit nostrud
+121,87,35,2024,7,30,NEW,9,629.84,0.1,France,phone,magna ut enim
+122,23,24,2025,3,20,SHIPPED,18,960.39,0.0,Austria,store,sit lorem labore nostrud do
+123,6,18,2025,2,22,DELIVERED,11,67.51,0.0,Switzerland,partner,exercitation minim minim
+124,36,27,2024,11,3,SHIPPED,19,264.87,0.15,Austria,store,do et et adipiscing aliqua dolore amet
+125,4,35,2023,6,3,DELIVERED,5,942.49,0.05,Canada,phone,do ad labore lorem quis ipsum labore
+126,60,17,2023,6,14,CANCELLED,18,578.2,0.05,Brazil,partner,adipiscing elit sed
+127,24,48,2022,11,4,RETURNED,14,656.76,0.05,Sweden,phone,do dolor consectetur dolore amet sit elit et
+128,13,28,2025,3,14,NEW,18,349.68,0.1,Norway,marketplace,dolore quis nostrud enim
+129,17,22,2024,12,18,SHIPPED,11,411.85,0.1,Denmark,partner,eiusmod sit sit
+13,4,48,2022,6,16,SHIPPED,9,536.19,0.0,Brazil,store,magna aliqua labore incididunt
+130,70,17,2022,10,4,RETURNED,15,379.09,0.1,Italy,partner,magna sed tempor do et sed ut labore
+131,43,5,2022,6,15,CANCELLED,6,720.78,0.0,Belgium,web,elit amet labore amet
+132,75,20,2020,7,22,NEW,17,324.55,0.15,United States,web,elit do ipsum ut dolor magna ad adipiscing
+133,40,1,2021,4,11,RETURNED,5,539.04,0.1,Japan,phone,consectetur ipsum incididunt minim
+134,49,33,2023,5,3,CANCELLED,2,539.12,0.1,Denmark,phone,nostrud lorem amet ipsum
+135,42,30,2020,7,21,NEW,11,412.01,0.05,Ireland,store,ipsum dolor dolore
+136,32,4,2025,1,15,RETURNED,10,259.49,0.0,Switzerland,web,aliqua labore dolore
+137,34,1,2020,3,10,CANCELLED,17,127.32,0.15,Australia,store,eiusmod exercitation veniam
+138,76,25,2022,4,5,NEW,19,623.72,0.1,Belgium,marketplace,labore dolor lorem minim elit
+139,51,32,2020,12,24,SHIPPED,13,272.5,0.1,France,store,labore ipsum enim adipiscing tempor
+14,18,31,2020,7,25,NEW,8,346.22,0.1,Poland,web,incididunt enim ut consectetur nostrud
+140,15,46,2022,5,17,CANCELLED,2,446.78,0.0,Brazil,web,magna consectetur eiusmod elit lorem aliqua do
+141,20,9,2022,10,6,CANCELLED,10,250.59,0.0,Poland,web,ipsum quis adipiscing enim
+142,74,43,2025,1,20,RETURNED,14,746.43,0.1,Ireland,store,dolor et sed et
+143,28,34,2021,6,3,CANCELLED,1,82.55,0.0,Portugal,marketplace,adipiscing aliqua ad
+144,62,1,2022,1,23,RETURNED,20,26.29,0.05,France,marketplace,ut veniam dolore
+145,49,33,2025,2,7,CANCELLED,6,3.1,0.0,Ireland,phone,tempor ipsum ut
+146,71,48,2021,1,4,NEW,20,431.78,0.0,Belgium,partner,consectetur do ut sit
+147,95,17,2023,4,14,NEW,16,466.87,0.0,Japan,store,do lorem ad amet
+148,8,21,2023,1,23,CANCELLED,10,787.0,0.0,Portugal,phone,minim magna ut labore magna exercitation sed
+149,92,42,2025,2,2,SHIPPED,8,619.8,0.15,United States,store,ipsum veniam lorem
+15,98,49,2021,6,1,SHIPPED,1,851.42,0.05,Netherlands,phone,magna incididunt consectetur amet amet eiusmod
+150,96,18,2023,4,23,DELIVERED,14,573.44,0.0,Germany,store,quis nostrud lorem nostrud
+151,22,42,2021,10,8,CANCELLED,17,434.28,0.0,France,store,et dolor dolor
+152,51,6,2023,2,28,DELIVERED,4,905.83,0.0,Portugal,phone,veniam amet tempor
+153,71,18,2021,12,6,DELIVERED,6,330.47,0.15,Poland,marketplace,tempor et aliqua minim
+154,4,12,2021,12,8,NEW,15,508.27,0.05,Portugal,store,incididunt elit consectetur ut eiusmod sit
+155,20,29,2024,10,20,SHIPPED,3,768.71,0.05,Ireland,partner,labore magna adipiscing dolore ut tempor
+156,95,9,2021,8,31,NEW,20,40.61,0.0,Switzerland,marketplace,ut minim amet dolor ad elit nostrud elit
+157,59,43,2022,5,13,DELIVERED,5,807.31,0.05,Netherlands,web,labore sit magna consectetur eiusmod elit elit
+158,84,37,2023,4,25,RETURNED,7,983.12,0.0,Denmark,partner,do nostrud veniam veniam adipiscing
+159,19,30,2023,2,8,RETURNED,2,30.71,0.0,Spain,store,veniam ad lorem labore
+16,56,44,2021,3,26,SHIPPED,12,648.06,0.0,Sweden,marketplace,exercitation elit nostrud adipiscing quis sed minim do
+160,63,20,2022,5,6,NEW,8,839.17,0.0,Spain,marketplace,labore lorem tempor veniam
+161,47,43,2024,10,25,RETURNED,20,268.75,0.1,Spain,web,eiusmod sed sit lorem quis ipsum amet labore
+162,77,47,2021,7,20,SHIPPED,9,462.78,0.1,Austria,marketplace,elit enim sit sit aliqua
+163,75,12,2021,5,28,SHIPPED,7,284.43,0.15,Switzerland,web,labore et magna amet consectetur lorem
+164,80,21,2024,5,5,NEW,15,772.32,0.0,Poland,partner,lorem incididunt magna sed tempor dolor
+165,54,27,2021,12,22,DELIVERED,2,384.73,0.1,Germany,web,sit adipiscing minim ad incididunt aliqua exercitation exercitation
+166,76,42,2020,4,27,NEW,14,382.06,0.0,Italy,web,labore nostrud dolor exercitation incididunt minim
+167,84,13,2021,1,20,DELIVERED,6,896.26,0.0,Australia,store,adipiscing ad magna
+168,16,25,2021,9,15,SHIPPED,16,565.09,0.0,Poland,partner,eiusmod minim veniam dolor et sed veniam
+169,92,14,2021,8,6,CANCELLED,14,110.4,0.1,Austria,web,dolore exercitation do
+17,8,48,2020,12,28,CANCELLED,3,602.8,0.05,United Kingdom,phone,dolor amet ad
+170,73,48,2022,9,20,DELIVERED,13,123.28,0.0,Japan,phone,et quis quis elit amet ut
+171,82,3,2024,5,15,NEW,11,101.47,0.0,Spain,phone,ipsum ut dolore eiusmod
+172,43,34,2020,3,12,CANCELLED,16,871.21,0.0,Ireland,marketplace,elit amet nostrud eiusmod tempor et labore eiusmod
+173,6,11,2023,7,6,DELIVERED,15,878.2,0.0,Belgium,web,do consectetur dolor enim
+174,71,37,2023,2,26,NEW,5,442.45,0.15,Poland,web,veniam amet eiusmod magna sed
+175,23,34,2022,2,10,SHIPPED,17,803.71,0.15,Denmark,marketplace,ut ad dolore eiusmod magna
+176,55,3,2024,7,3,RETURNED,10,643.49,0.1,Italy,partner,dolor enim nostrud sit sit sit sed
+177,8,38,2020,10,7,RETURNED,20,72.12,0.0,United States,partner,et tempor nostrud ut elit
+178,36,46,2023,4,4,CANCELLED,9,182.01,0.05,Germany,partner,et et et sed exercitation consectetur veniam enim
+179,17,22,2025,6,16,CANCELLED,13,603.86,0.05,Australia,web,ut incididunt adipiscing adipiscing
+18,14,16,2021,4,8,SHIPPED,20,8.11,0.0,Japan,marketplace,lorem ut incididunt amet minim ad
+180,6,20,2020,10,19,RETURNED,10,528.05,0.05,Netherlands,store,minim ipsum dolor minim eiusmod dolore incididunt
+181,5,44,2025,5,26,SHIPPED,16,623.99,0.0,Australia,web,eiusmod labore do
+182,1,39,2021,10,20,DELIVERED,14,639.45,0.1,Poland,web,quis eiusmod magna sed dolore
+183,48,50,2020,4,24,DELIVERED,18,389.21,0.15,Ireland,phone,nostrud labore aliqua do quis ut nostrud
+184,14,36,2020,3,25,SHIPPED,10,721.27,0.05,Canada,store,ad do elit elit labore lorem et dolore
+185,65,17,2020,10,31,SHIPPED,6,342.67,0.0,Australia,phone,nostrud nostrud minim amet eiusmod do
+186,57,48,2023,6,26,RETURNED,2,897.34,0.15,Germany,partner,amet nostrud magna sit minim
+187,53,4,2020,1,16,CANCELLED,13,560.88,0.05,Austria,marketplace,labore nostrud magna eiusmod ad tempor
+188,22,28,2023,8,31,RETURNED,9,22.73,0.15,Germany,partner,adipiscing consectetur tempor
+189,90,22,2024,1,22,RETURNED,1,257.69,0.0,France,phone,lorem ad magna veniam minim magna sed ipsum
+19,69,17,2022,12,19,NEW,19,583.36,0.15,Canada,partner,ipsum amet labore
+190,35,39,2021,12,23,SHIPPED,19,6.66,0.0,Belgium,web,enim lorem aliqua et incididunt labore
+191,95,2,2024,10,18,DELIVERED,9,810.79,0.05,Germany,web,ipsum nostrud dolore exercitation eiusmod ad et
+192,20,23,2020,6,5,SHIPPED,4,668.55,0.15,France,web,lorem ipsum tempor labore dolor minim lorem
+193,83,9,2022,10,30,CANCELLED,18,640.75,0.0,Brazil,web,sed ut aliqua labore ad veniam quis
+194,26,33,2024,8,3,DELIVERED,14,233.66,0.0,Sweden,web,tempor quis et minim magna et
+195,81,31,2022,7,29,DELIVERED,20,931.85,0.15,Belgium,store,ipsum aliqua sit quis
+196,54,34,2024,10,14,RETURNED,3,508.83,0.0,Australia,store,quis ut et adipiscing
+197,18,28,2021,4,23,DELIVERED,10,128.69,0.15,Sweden,partner,ut et sit sit tempor minim tempor
+198,33,22,2021,1,6,NEW,12,734.56,0.15,Spain,marketplace,ipsum ipsum dolore do ut consectetur sit sed
+199,28,17,2023,6,7,NEW,3,752.09,0.1,Austria,marketplace,aliqua et labore eiusmod ad
+2,87,31,2020,9,2,NEW,5,663.93,0.0,United States,phone,consectetur veniam elit
+20,26,20,2025,5,16,DELIVERED,9,268.77,0.15,Austria,partner,dolore lorem elit sed ut
+200,40,27,2021,2,10,DELIVERED,19,189.62,0.0,United States,partner,lorem dolor labore dolor nostrud
+21,84,8,2023,3,31,CANCELLED,15,30.82,0.0,Belgium,phone,elit tempor labore labore ipsum
+22,41,32,2022,2,2,CANCELLED,11,182.31,0.0,Germany,phone,do labore lorem lorem sed aliqua dolor
+23,96,25,2020,8,30,SHIPPED,9,688.18,0.0,Japan,store,sit consectetur sed
+24,68,19,2023,8,3,NEW,3,691.34,0.05,Ireland,web,magna ipsum elit elit labore elit magna labore
+25,36,26,2021,9,8,NEW,17,261.61,0.1,France,store,adipiscing amet veniam tempor adipiscing tempor
+26,44,1,2023,4,15,DELIVERED,7,241.81,0.05,Ireland,store,aliqua eiusmod sit elit magna
+27,2,29,2020,6,24,CANCELLED,4,14.1,0.1,Denmark,partner,magna exercitation lorem labore elit
+28,44,23,2024,8,9,DELIVERED,14,307.91,0.05,France,marketplace,do labore et et
+29,41,47,2024,8,5,CANCELLED,15,101.19,0.15,Sweden,web,consectetur minim minim et ut ad quis dolore
+3,89,37,2023,9,30,SHIPPED,15,81.0,0.0,Norway,web,consectetur dolore eiusmod minim tempor
+30,33,38,2024,7,13,NEW,12,782.6,0.0,United Kingdom,phone,elit nostrud enim labore sed ut
+31,64,8,2023,5,9,NEW,9,40.54,0.0,Brazil,partner,nostrud sed veniam ad do tempor
+32,67,31,2024,8,7,SHIPPED,18,581.82,0.15,France,web,minim exercitation lorem dolor veniam enim
+33,5,32,2023,12,11,SHIPPED,12,300.14,0.0,Austria,web,ipsum consectetur tempor ut
+34,34,34,2021,10,9,RETURNED,3,367.45,0.05,Italy,marketplace,ipsum veniam sit amet enim tempor
+35,45,18,2021,6,30,NEW,2,472.63,0.0,Canada,phone,consectetur eiusmod nostrud lorem sit nostrud
+36,53,16,2024,2,20,SHIPPED,15,335.76,0.0,Ireland,web,enim dolor nostrud ad
+37,63,12,2023,10,28,NEW,19,541.1,0.0,Brazil,marketplace,sit ad exercitation lorem labore magna
+38,92,22,2021,6,29,NEW,9,771.17,0.0,Sweden,partner,et quis incididunt nostrud ipsum
+39,84,30,2022,1,11,RETURNED,17,888.31,0.0,Japan,web,lorem lorem ipsum
+4,78,26,2022,4,6,DELIVERED,10,220.88,0.0,Australia,marketplace,sed labore dolor exercitation quis et
+40,35,8,2021,5,29,SHIPPED,4,546.08,0.05,United States,store,veniam sit labore veniam incididunt eiusmod ut lorem
+41,70,45,2021,1,25,DELIVERED,1,388.34,0.0,United Kingdom,marketplace,eiusmod minim et exercitation dolore eiusmod magna
+42,29,9,2020,3,28,DELIVERED,20,957.9,0.0,France,web,sed sed consectetur labore
+43,57,42,2021,8,20,NEW,5,646.19,0.0,United Kingdom,phone,exercitation et sed veniam sit tempor nostrud consectetur
+44,44,43,2023,4,23,CANCELLED,1,356.31,0.05,Sweden,marketplace,et lorem tempor sit nostrud et
+45,71,4,2020,8,16,NEW,6,759.07,0.1,Germany,phone,eiusmod ipsum sit ipsum consectetur dolor consectetur
+46,61,21,2020,7,7,SHIPPED,11,866.89,0.0,Norway,phone,exercitation labore exercitation quis enim sit
+47,37,3,2020,3,5,DELIVERED,10,864.53,0.0,Brazil,marketplace,sed do quis ipsum et incididunt veniam enim
+48,41,45,2024,3,19,SHIPPED,7,447.53,0.1,Sweden,marketplace,labore magna dolor sed enim tempor labore
+49,51,37,2024,3,13,CANCELLED,13,868.59,0.0,Australia,phone,dolor lorem enim sit aliqua exercitation elit ad
+5,33,11,2025,6,21,RETURNED,6,370.15,0.05,Portugal,web,quis incididunt ut
+50,83,34,2020,5,23,CANCELLED,4,56.43,0.1,Belgium,partner,amet lorem nostrud
+51,19,35,2020,1,10,SHIPPED,10,403.27,0.05,Belgium,partner,lorem ut do ut
+52,85,31,2024,12,26,DELIVERED,10,672.68,0.0,Ireland,marketplace,magna elit lorem elit aliqua tempor ipsum ut
+53,59,16,2023,7,1,SHIPPED,16,52.01,0.15,Ireland,marketplace,magna veniam ipsum amet
+54,20,21,2021,3,1,NEW,18,261.36,0.1,Germany,phone,exercitation aliqua do do aliqua aliqua exercitation elit
+55,29,1,2020,6,17,SHIPPED,20,237.13,0.0,Ireland,web,dolor sit quis eiusmod lorem
+56,96,3,2021,1,12,CANCELLED,11,120.74,0.0,Netherlands,marketplace,do enim lorem dolor elit incididunt dolore
+57,16,40,2023,6,5,NEW,18,544.93,0.0,Canada,partner,do sed enim nostrud amet tempor sed
+58,22,19,2023,9,18,DELIVERED,10,201.16,0.05,Italy,phone,labore exercitation do adipiscing enim
+59,86,26,2024,8,4,CANCELLED,4,712.86,0.1,Australia,partner,enim exercitation labore
+6,86,30,2022,8,24,SHIPPED,16,294.69,0.0,Australia,partner,magna ut elit elit tempor veniam
+60,99,35,2022,10,25,CANCELLED,17,803.31,0.05,Ireland,store,minim adipiscing veniam quis ipsum enim consectetur enim
+61,73,33,2020,10,9,SHIPPED,2,19.33,0.0,Belgium,marketplace,consectetur tempor et sed magna elit
+62,83,8,2021,2,26,RETURNED,3,540.92,0.05,Belgium,marketplace,eiusmod consectetur ut dolore elit
+63,100,7,2020,11,3,SHIPPED,17,435.8,0.15,United States,phone,elit consectetur quis incididunt
+64,76,3,2023,4,4,SHIPPED,12,851.41,0.0,Denmark,store,eiusmod lorem ipsum sed do sed et do
+65,76,42,2021,5,20,RETURNED,11,512.16,0.15,Australia,web,enim quis eiusmod sed
+66,58,23,2022,10,20,RETURNED,16,903.54,0.05,Australia,web,dolore lorem sit dolore tempor aliqua
+67,47,36,2024,5,22,SHIPPED,9,791.14,0.05,Canada,phone,magna consectetur do
+68,43,9,2023,5,9,SHIPPED,5,239.79,0.1,Belgium,web,ut veniam ipsum ad sed
+69,10,50,2023,11,1,DELIVERED,9,426.26,0.15,Switzerland,marketplace,dolore dolor veniam
+7,28,34,2022,2,22,NEW,10,80.23,0.1,Spain,web,lorem quis lorem quis magna ut
+70,51,30,2024,11,16,SHIPPED,13,702.25,0.15,Norway,partner,tempor lorem ipsum sit enim tempor dolor
+71,10,48,2024,9,3,CANCELLED,6,946.63,0.05,Spain,web,sed sed enim dolore dolor exercitation adipiscing sed
+72,43,26,2022,1,29,DELIVERED,18,879.87,0.0,Belgium,partner,aliqua ipsum minim sit dolore
+73,62,35,2025,4,17,RETURNED,14,214.5,0.15,Germany,web,ut ut elit elit incididunt ut ad aliqua
+74,52,46,2022,9,2,RETURNED,1,693.81,0.0,Australia,web,elit incididunt ipsum et
+75,23,20,2022,9,13,CANCELLED,19,180.9,0.0,Sweden,web,minim consectetur ut magna
+76,51,41,2020,4,10,CANCELLED,11,905.21,0.0,France,marketplace,nostrud quis veniam dolore ipsum labore ad amet
+77,20,35,2022,6,7,RETURNED,18,560.9,0.0,Belgium,web,aliqua tempor sit dolor minim sed
+78,98,47,2024,11,29,RETURNED,1,586.09,0.0,Sweden,partner,ad dolor dolor ad
+79,20,20,2024,3,3,NEW,8,789.5,0.0,Japan,web,adipiscing do labore veniam incididunt nostrud
+8,77,43,2023,3,28,SHIPPED,9,922.1,0.05,Ireland,store,tempor elit consectetur exercitation ut exercitation
+80,23,25,2022,11,23,CANCELLED,5,643.46,0.0,Canada,store,ad magna ut incididunt quis sit
+81,3,38,2024,12,5,DELIVERED,15,845.85,0.0,Austria,phone,sed ut incididunt
+82,23,25,2025,4,2,RETURNED,8,536.32,0.0,Austria,partner,adipiscing sit sit
+83,73,45,2023,10,13,DELIVERED,7,615.55,0.0,France,marketplace,enim quis enim labore lorem adipiscing sit minim
+84,23,14,2021,4,5,SHIPPED,17,54.72,0.0,United States,marketplace,aliqua magna et minim ad
+85,54,14,2024,10,19,CANCELLED,17,178.34,0.0,Portugal,partner,veniam ad amet
+86,59,13,2023,7,26,CANCELLED,19,819.32,0.15,Ireland,store,amet ut eiusmod
+87,23,11,2020,10,1,NEW,2,420.91,0.1,Spain,phone,eiusmod tempor consectetur
+88,49,1,2020,1,11,SHIPPED,8,586.51,0.05,Canada,marketplace,labore ut eiusmod dolor ipsum sit aliqua
+89,64,18,2022,8,20,SHIPPED,4,209.66,0.15,France,marketplace,et amet do exercitation ipsum
+9,65,1,2022,10,31,CANCELLED,4,636.01,0.1,Italy,partner,minim do sit magna magna
+90,5,21,2020,12,28,RETURNED,3,682.62,0.05,Netherlands,partner,labore elit amet adipiscing
+900001,,,,,,,,,,,,
+900002,1,1,2020,1,1,NEW,0,0.0,0.0,Netherlands,web,
+900003,2,2,1970,1,1,SHIPPED,-3,-12.5,-0.1,België,store,ünïcödé çømment ✓
+900004,3,3,2099,12,31,CANCELLED,2147483647,99999999.99,1.0,,phone,  leading and trailing
+900005,4,4,2000,2,29,RETURNED,1,0.01,0.5,United States,,x
+900006,5,5,2024,6,15,new,7,1.005,0.333,netherlands,WEB,mixed CASE status
+900007,6,6,2024,6,15,NEW,7,1.005,0.333,Netherlands,web,duplicate of 900002 apart from id
+900008,7,,2021,3,14,,3,3.14,,Poland,marketplace,missing product status discount
+91,44,26,2020,8,19,RETURNED,7,891.53,0.0,Austria,store,enim labore labore labore incididunt amet
+92,83,41,2023,9,2,DELIVERED,12,12.08,0.15,Norway,web,dolore ut adipiscing aliqua eiusmod nostrud consectetur
+93,15,19,2021,5,22,CANCELLED,20,912.34,0.0,Brazil,phone,ad dolore minim tempor
+94,39,7,2021,6,25,RETURNED,7,966.94,0.05,France,partner,lorem eiusmod adipiscing
+95,78,48,2021,12,18,NEW,5,562.25,0.05,Belgium,web,ad exercitation do adipiscing elit exercitation consectetur et
+96,59,20,2022,5,15,DELIVERED,19,988.26,0.05,Canada,store,nostrud exercitation exercitation sed et
+97,46,1,2024,8,29,CANCELLED,6,195.68,0.0,Belgium,web,tempor exercitation tempor magna sed ut elit
+98,52,19,2020,7,4,SHIPPED,16,201.42,0.0,Ireland,phone,sit aliqua amet quis adipiscing minim
+99,84,8,2021,11,8,DELIVERED,9,557.15,0.05,Belgium,marketplace,labore quis tempor magna

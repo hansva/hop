@@ -1,0 +1,28 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment,category,list_price,net_amount,price_index,size_class,status_code,price_band,source,batch_id,load_date
+100,51,34,2024-06-10,RETURNED,16,566.29,0.15,Italy,phone,dolore ut quis ut,books,810.82,7701.544,0.6984164179,large,R,pricey,benchmark,42,2026-01-01
+103,76,29,2021-12-25,RETURNED,1,60.34,0.0,Poland,phone,ipsum dolor eiusmod,toys,755.99,60.34,0.0798158706,small,R,average,benchmark,42,2026-01-01
+11,19,21,2020-07-27,SHIPPED,15,600.61,0.1,Belgium,phone,elit veniam tempor sit minim,beauty,423.46,8108.235,1.4183393945,large,S,pricey,benchmark,42,2026-01-01
+121,87,35,2024-07-30,NEW,9,629.84,0.1,France,phone,magna ut enim,fashion,576.1,5101.704,1.0932824162,small,N,pricey,benchmark,42,2026-01-01
+125,4,35,2023-06-03,DELIVERED,5,942.49,0.05,Canada,phone,do ad labore lorem quis ipsum labore,fashion,576.1,4476.8275,1.6359833362,small,D,pricey,benchmark,42,2026-01-01
+127,24,48,2022-11-04,RETURNED,14,656.76,0.05,Sweden,phone,do dolor consectetur dolore amet sit elit et,kitchen,825.36,8734.908,0.7957255016,large,R,pricey,benchmark,42,2026-01-01
+133,40,1,2021-04-11,RETURNED,5,539.04,0.1,Japan,phone,consectetur ipsum incididunt minim,fashion,366.92,2425.68,1.4690940805,small,R,pricey,benchmark,42,2026-01-01
+15,98,49,2021-06-01,SHIPPED,1,851.42,0.05,Netherlands,phone,magna incididunt consectetur amet amet eiusmod,office,506.97,808.849,1.679428763,small,S,pricey,benchmark,42,2026-01-01
+152,51,6,2023-02-28,DELIVERED,4,905.83,0.0,Portugal,phone,veniam amet tempor,sports,454.86,3623.32,1.991447918,small,D,pricey,benchmark,42,2026-01-01
+170,73,48,2022-09-20,DELIVERED,13,123.28,0.0,Japan,phone,et quis quis elit amet ut,kitchen,825.36,1602.64,0.1493651255,large,D,average,benchmark,42,2026-01-01
+171,82,3,2024-05-15,NEW,11,101.47,0.0,Spain,phone,ipsum ut dolore eiusmod,sports,651.95,1116.17,0.15564077,large,N,average,benchmark,42,2026-01-01
+183,48,50,2020-04-24,DELIVERED,18,389.21,0.15,Ireland,phone,nostrud labore aliqua do quis ut nostrud,kitchen,993.26,5954.913,0.3918510763,large,D,pricey,benchmark,42,2026-01-01
+185,65,17,2020-10-31,SHIPPED,6,342.67,0.0,Australia,phone,nostrud nostrud minim amet eiusmod do,electronics,810.9,2056.02,0.4225798495,small,S,pricey,benchmark,42,2026-01-01
+189,90,22,2024-01-22,RETURNED,1,257.69,0.0,France,phone,lorem ad magna veniam minim magna sed ipsum,electronics,104.7,257.69,2.4612225406,small,R,pricey,benchmark,42,2026-01-01
+2,87,31,2020-09-02,NEW,5,663.93,0.0,United States,phone,consectetur veniam elit,kitchen,899.09,3319.65,0.7384466516,small,N,pricey,benchmark,42,2026-01-01
+30,33,38,2024-07-13,NEW,12,782.6,0.0,United Kingdom,phone,elit nostrud enim labore sed ut,fashion,988.88,9391.2,0.7914003721,large,N,pricey,benchmark,42,2026-01-01
+35,45,18,2021-06-30,NEW,2,472.63,0.0,Canada,phone,consectetur eiusmod nostrud lorem sit nostrud,sports,990.73,945.26,0.4770522746,small,N,pricey,benchmark,42,2026-01-01
+43,57,42,2021-08-20,NEW,5,646.19,0.0,United Kingdom,phone,exercitation et sed veniam sit tempor nostrud consectetur,books,186.57,3230.95,3.4635257544,small,N,pricey,benchmark,42,2026-01-01
+45,71,4,2020-08-16,NEW,6,759.07,0.1,Germany,phone,eiusmod ipsum sit ipsum consectetur dolor consectetur,electronics,581.96,4098.978,1.3043336312,small,N,pricey,benchmark,42,2026-01-01
+46,61,21,2020-07-07,SHIPPED,11,866.89,0.0,Norway,phone,exercitation labore exercitation quis enim sit,beauty,423.46,9535.79,2.0471591177,large,S,pricey,benchmark,42,2026-01-01
+54,20,21,2021-03-01,NEW,18,261.36,0.1,Germany,phone,exercitation aliqua do do aliqua aliqua exercitation elit,beauty,423.46,4234.032,0.6172011524,large,N,pricey,benchmark,42,2026-01-01
+58,22,19,2023-09-18,DELIVERED,10,201.16,0.05,Italy,phone,labore exercitation do adipiscing enim,sports,603.08,1911.02,0.3335544206,small,D,average,benchmark,42,2026-01-01
+63,100,7,2020-11-03,SHIPPED,17,435.8,0.15,United States,phone,elit consectetur quis incididunt,kitchen,240.48,6297.31,1.8122089155,large,S,pricey,benchmark,42,2026-01-01
+67,47,36,2024-05-22,SHIPPED,9,791.14,0.05,Canada,phone,magna consectetur do,music,304.04,6764.247,2.60209183,small,S,pricey,benchmark,42,2026-01-01
+81,3,38,2024-12-05,DELIVERED,15,845.85,0.0,Austria,phone,sed ut incididunt,fashion,988.88,12687.75,0.8553616212,large,D,pricey,benchmark,42,2026-01-01
+87,23,11,2020-10-01,NEW,2,420.91,0.1,Spain,phone,eiusmod tempor consectetur,garden,180.04,757.638,2.3378693624,small,N,pricey,benchmark,42,2026-01-01
+98,52,19,2020-07-04,SHIPPED,16,201.42,0.0,Ireland,phone,sit aliqua amet quis adipiscing minim,sports,603.08,3222.72,0.3339855409,large,S,average,benchmark,42,2026-01-01

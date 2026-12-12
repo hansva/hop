@@ -1,0 +1,16 @@
+{
+  "base_filename": "0367-system-info-leaf-0-golden.csv",
+  "name": "0367-system-info-leaf-0-golden",
+  "description": "Golden rows of leaf 'discard' of 0367-system-info on the local engine (200 rows), without host, now, pid, today",
+  "dataset_fields": [
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "id",
+      "field_format": ""
+    }
+  ],
+  "folder_name": ""
+}

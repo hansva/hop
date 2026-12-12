@@ -1,0 +1,94 @@
+country,channel,orders,customers,products
+,,1,0,0
+,phone,1,1,1
+Australia,marketplace,2,2,2
+Australia,partner,2,1,2
+Australia,phone,2,2,2
+Australia,store,3,3,3
+Australia,web,5,5,5
+Austria,marketplace,3,3,3
+Austria,partner,2,2,2
+Austria,phone,1,1,1
+Austria,store,3,3,3
+Austria,web,2,2,2
+Belgium,marketplace,4,4,3
+Belgium,partner,5,5,5
+Belgium,phone,3,3,3
+Belgium,store,1,1,1
+Belgium,web,7,6,7
+België,store,1,1,1
+Brazil,marketplace,2,2,2
+Brazil,partner,2,2,2
+Brazil,phone,1,1,1
+Brazil,store,1,1,1
+Brazil,web,2,2,2
+Canada,marketplace,1,1,1
+Canada,partner,3,3,3
+Canada,phone,3,3,3
+Canada,store,4,4,4
+Denmark,marketplace,1,1,1
+Denmark,partner,4,4,4
+Denmark,phone,1,1,1
+Denmark,store,2,2,2
+France,marketplace,5,5,5
+France,partner,1,1,1
+France,phone,2,2,2
+France,store,3,3,3
+France,web,3,3,3
+Germany,partner,3,3,3
+Germany,phone,3,3,3
+Germany,store,2,2,2
+Germany,web,3,3,3
+Ireland,marketplace,4,4,4
+Ireland,partner,1,1,1
+Ireland,phone,3,3,3
+Ireland,store,7,7,6
+Ireland,web,3,3,3
+Italy,marketplace,1,1,1
+Italy,partner,3,3,3
+Italy,phone,2,2,2
+Italy,web,1,1,1
+Japan,marketplace,1,1,1
+Japan,phone,2,2,2
+Japan,store,2,2,2
+Japan,web,2,2,2
+Netherlands,marketplace,1,1,1
+Netherlands,partner,1,1,1
+Netherlands,phone,1,1,1
+Netherlands,store,2,2,2
+Netherlands,web,4,4,4
+Norway,marketplace,1,1,1
+Norway,partner,1,1,1
+Norway,phone,1,1,1
+Norway,web,2,2,2
+Poland,marketplace,2,2,1
+Poland,partner,2,2,2
+Poland,phone,1,1,1
+Poland,store,1,1,1
+Poland,web,4,4,4
+Portugal,marketplace,2,2,2
+Portugal,partner,3,2,3
+Portugal,phone,2,2,2
+Portugal,store,3,3,3
+Portugal,web,1,1,1
+Spain,marketplace,2,2,2
+Spain,phone,2,2,2
+Spain,store,1,1,1
+Spain,web,3,3,3
+Sweden,marketplace,3,3,3
+Sweden,partner,4,4,4
+Sweden,phone,1,1,1
+Sweden,web,4,4,4
+Switzerland,marketplace,2,2,2
+Switzerland,partner,2,2,2
+Switzerland,web,2,2,2
+United Kingdom,marketplace,1,1,1
+United Kingdom,phone,3,3,3
+United Kingdom,web,1,1,1
+United States,,1,1,1
+United States,marketplace,1,1,1
+United States,partner,2,2,2
+United States,phone,2,2,2
+United States,store,2,2,2
+United States,web,1,1,1
+netherlands,WEB,1,1,1

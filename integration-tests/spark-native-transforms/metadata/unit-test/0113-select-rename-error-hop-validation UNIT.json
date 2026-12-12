@@ -1,0 +1,59 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "id",
+          "data_set_field": "id"
+        },
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "ordered_on",
+          "data_set_field": "ordered_on"
+        },
+        {
+          "transform_field": "status",
+          "data_set_field": "status"
+        },
+        {
+          "transform_field": "price",
+          "data_set_field": "price"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        }
+      ],
+      "field_order": [
+        "id",
+        "customer_id",
+        "ordered_on",
+        "status",
+        "price",
+        "country"
+      ],
+      "data_set_name": "0113-select-rename-error-hop-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    },
+    {
+      "field_mappings": [],
+      "field_order": [],
+      "data_set_name": "0113-select-rename-error-hop-leaf-1-golden",
+      "transform_name": "verify leaf 1"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0113-select-rename-error-hop-validation UNIT",
+  "description": "Select values: keep 6 of 11 fields, rename 3, with an error hop (benchmark B113-error-hop): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0113-select-rename-error-hop-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

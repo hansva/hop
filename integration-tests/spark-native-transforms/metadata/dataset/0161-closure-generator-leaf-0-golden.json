@@ -1,0 +1,32 @@
+{
+  "base_filename": "0161-closure-generator-leaf-0-golden.csv",
+  "name": "0161-closure-generator-leaf-0-golden",
+  "description": "Golden rows of leaf 'discard' of 0161-closure-generator on the local engine (192 rows)",
+  "dataset_fields": [
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "parent_id",
+      "field_format": ""
+    },
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "customer_id",
+      "field_format": ""
+    },
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "distance",
+      "field_format": ""
+    }
+  ],
+  "folder_name": ""
+}

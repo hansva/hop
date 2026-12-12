@@ -1,0 +1,83 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "filename",
+          "data_set_field": "filename"
+        },
+        {
+          "transform_field": "short_filename",
+          "data_set_field": "short_filename"
+        },
+        {
+          "transform_field": "path",
+          "data_set_field": "path"
+        },
+        {
+          "transform_field": "type",
+          "data_set_field": "type"
+        },
+        {
+          "transform_field": "exists",
+          "data_set_field": "exists"
+        },
+        {
+          "transform_field": "ishidden",
+          "data_set_field": "ishidden"
+        },
+        {
+          "transform_field": "isreadable",
+          "data_set_field": "isreadable"
+        },
+        {
+          "transform_field": "iswriteable",
+          "data_set_field": "iswriteable"
+        },
+        {
+          "transform_field": "size",
+          "data_set_field": "size"
+        },
+        {
+          "transform_field": "extension",
+          "data_set_field": "extension"
+        },
+        {
+          "transform_field": "uri",
+          "data_set_field": "uri"
+        },
+        {
+          "transform_field": "rooturi",
+          "data_set_field": "rooturi"
+        }
+      ],
+      "field_order": [
+        "filename",
+        "short_filename",
+        "path",
+        "type",
+        "exists",
+        "ishidden",
+        "isreadable",
+        "iswriteable",
+        "size",
+        "extension",
+        "uri",
+        "rooturi"
+      ],
+      "data_set_name": "0358-get-file-names-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0358-get-file-names-validation UNIT",
+  "description": "Get file names: list a folder of 100,000 files by regex (benchmark B358): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0358-get-file-names-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

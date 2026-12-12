@@ -1,0 +1,42 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment
+102,75,36,2020-10-21,SHIPPED,14,437.38,0.05,Australia,marketplace,lorem tempor quis nostrud sed
+107,96,9,2022-05-15,SHIPPED,15,478.01,0.0,Denmark,partner,ut ipsum elit tempor
+109,50,1,2023-11-06,SHIPPED,12,633.4,0.15,Netherlands,store,eiusmod elit ad minim veniam
+11,19,21,2020-07-27,SHIPPED,15,600.61,0.1,Belgium,phone,elit veniam tempor sit minim
+112,42,22,2020-12-02,SHIPPED,8,165.31,0.0,Netherlands,web,enim ipsum amet sed amet ipsum minim
+115,20,11,2023-03-12,SHIPPED,13,477.03,0.1,Denmark,store,nostrud tempor exercitation sed
+122,23,24,2025-03-20,SHIPPED,18,960.39,0.0,Austria,store,sit lorem labore nostrud do
+124,36,27,2024-11-03,SHIPPED,19,264.87,0.15,Austria,store,do et et adipiscing aliqua dolore amet
+129,17,22,2024-12-18,SHIPPED,11,411.85,0.1,Denmark,partner,eiusmod sit sit
+13,4,48,2022-06-16,SHIPPED,9,536.19,0.0,Brazil,store,magna aliqua labore incididunt
+139,51,32,2020-12-24,SHIPPED,13,272.5,0.1,France,store,labore ipsum enim adipiscing tempor
+149,92,42,2025-02-02,SHIPPED,8,619.8,0.15,United States,store,ipsum veniam lorem
+16,56,44,2021-03-26,SHIPPED,12,648.06,0.0,Sweden,marketplace,exercitation elit nostrud adipiscing quis sed minim do
+162,77,47,2021-07-20,SHIPPED,9,462.78,0.1,Austria,marketplace,elit enim sit sit aliqua
+163,75,12,2021-05-28,SHIPPED,7,284.43,0.15,Switzerland,web,labore et magna amet consectetur lorem
+168,16,25,2021-09-15,SHIPPED,16,565.09,0.0,Poland,partner,eiusmod minim veniam dolor et sed veniam
+175,23,34,2022-02-10,SHIPPED,17,803.71,0.15,Denmark,marketplace,ut ad dolore eiusmod magna
+18,14,16,2021-04-08,SHIPPED,20,8.11,0.0,Japan,marketplace,lorem ut incididunt amet minim ad
+181,5,44,2025-05-26,SHIPPED,16,623.99,0.0,Australia,web,eiusmod labore do
+184,14,36,2020-03-25,SHIPPED,10,721.27,0.05,Canada,store,ad do elit elit labore lorem et dolore
+185,65,17,2020-10-31,SHIPPED,6,342.67,0.0,Australia,phone,nostrud nostrud minim amet eiusmod do
+190,35,39,2021-12-23,SHIPPED,19,6.66,0.0,Belgium,web,enim lorem aliqua et incididunt labore
+23,96,25,2020-08-30,SHIPPED,9,688.18,0.0,Japan,store,sit consectetur sed
+3,89,37,2023-09-30,SHIPPED,15,81.0,0.0,Norway,web,consectetur dolore eiusmod minim tempor
+32,67,31,2024-08-07,SHIPPED,18,581.82,0.15,France,web,minim exercitation lorem dolor veniam enim
+33,5,32,2023-12-11,SHIPPED,12,300.14,0.0,Austria,web,ipsum consectetur tempor ut
+36,53,16,2024-02-20,SHIPPED,15,335.76,0.0,Ireland,web,enim dolor nostrud ad
+46,61,21,2020-07-07,SHIPPED,11,866.89,0.0,Norway,phone,exercitation labore exercitation quis enim sit
+48,41,45,2024-03-19,SHIPPED,7,447.53,0.1,Sweden,marketplace,labore magna dolor sed enim tempor labore
+51,19,35,2020-01-10,SHIPPED,10,403.27,0.05,Belgium,partner,lorem ut do ut
+53,59,16,2023-07-01,SHIPPED,16,52.01,0.15,Ireland,marketplace,magna veniam ipsum amet
+55,29,1,2020-06-17,SHIPPED,20,237.13,0.0,Ireland,web,dolor sit quis eiusmod lorem
+6,86,30,2022-08-24,SHIPPED,16,294.69,0.0,Australia,partner,magna ut elit elit tempor veniam
+63,100,7,2020-11-03,SHIPPED,17,435.8,0.15,United States,phone,elit consectetur quis incididunt
+64,76,3,2023-04-04,SHIPPED,12,851.41,0.0,Denmark,store,eiusmod lorem ipsum sed do sed et do
+67,47,36,2024-05-22,SHIPPED,9,791.14,0.05,Canada,phone,magna consectetur do
+70,51,30,2024-11-16,SHIPPED,13,702.25,0.15,Norway,partner,tempor lorem ipsum sit enim tempor dolor
+8,77,43,2023-03-28,SHIPPED,9,922.1,0.05,Ireland,store,tempor elit consectetur exercitation ut exercitation
+84,23,14,2021-04-05,SHIPPED,17,54.72,0.0,United States,marketplace,aliqua magna et minim ad
+88,49,1,2020-01-11,SHIPPED,8,586.51,0.05,Canada,marketplace,labore ut eiusmod dolor ipsum sit aliqua
+98,52,19,2020-07-04,SHIPPED,16,201.42,0.0,Ireland,phone,sit aliqua amet quis adipiscing minim

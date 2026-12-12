@@ -1,0 +1,77 @@
+customer_id,first_name,last_name,email,country,city,segment,signup_date,tags,credit_limit,country_code,full_name,email_valid,mail_first,mail_last,mail_domain,segment_code,credit_band
+11,Pieter,Smith,pieter.smith11@example.com,Australia,Brussels,public sector,2018-02-06,premium,22800.0,AUSTRALIA,Pieter Smith,Y,pieter,smith,example.com,P,medium
+11,Pieter,Smith,pieter.smith11@example.com,Australia,Brussels,public sector,2018-02-06,premium,22800.0,AUSTRALIA,Pieter Smith,Y,pieter,smith,example.com,P,medium
+11,Pieter,Smith,pieter.smith11@example.com,Australia,Brussels,public sector,2018-02-06,premium,22800.0,AUSTRALIA,Pieter Smith,Y,pieter,smith,example.com,P,medium
+11,Pieter,Smith,pieter.smith11@example.com,Australia,Brussels,public sector,2018-02-06,premium,22800.0,AUSTRALIA,Pieter Smith,Y,pieter,smith,example.com,P,medium
+13,Sam,Martin,sam.martin13@example.com,Brazil,Toronto,public sector,2013-09-12,churn-risk,25600.0,BRAZIL,Sam Martin,Y,sam,martin,example.com,P,medium
+13,Sam,Martin,sam.martin13@example.com,Brazil,Toronto,public sector,2013-09-12,churn-risk,25600.0,BRAZIL,Sam Martin,Y,sam,martin,example.com,P,medium
+13,Sam,Martin,sam.martin13@example.com,Brazil,Toronto,public sector,2013-09-12,churn-risk,25600.0,BRAZIL,Sam Martin,Y,sam,martin,example.com,P,medium
+13,Sam,Martin,sam.martin13@example.com,Brazil,Toronto,public sector,2013-09-12,churn-risk,25600.0,BRAZIL,Sam Martin,Y,sam,martin,example.com,P,medium
+14,Iris,Smith,iris.smith14@example.com,Spain,Vienna,public sector,2017-12-05,newsletter,21100.0,SPAIN,Iris Smith,Y,iris,smith,example.com,P,medium
+14,Iris,Smith,iris.smith14@example.com,Spain,Vienna,public sector,2017-12-05,newsletter,21100.0,SPAIN,Iris Smith,Y,iris,smith,example.com,P,medium
+14,Iris,Smith,iris.smith14@example.com,Spain,Vienna,public sector,2017-12-05,newsletter,21100.0,SPAIN,Iris Smith,Y,iris,smith,example.com,P,medium
+14,Iris,Smith,iris.smith14@example.com,Spain,Vienna,public sector,2017-12-05,newsletter,21100.0,SPAIN,Iris Smith,Y,iris,smith,example.com,P,medium
+21,Anna,Jacobs,anna.jacobs21@example.com,Portugal,Oslo,public sector,2019-02-17,premium,20600.0,PORTUGAL,Anna Jacobs,Y,anna,jacobs,example.com,P,medium
+21,Anna,Jacobs,anna.jacobs21@example.com,Portugal,Oslo,public sector,2019-02-17,premium,20600.0,PORTUGAL,Anna Jacobs,Y,anna,jacobs,example.com,P,medium
+21,Anna,Jacobs,anna.jacobs21@example.com,Portugal,Oslo,public sector,2019-02-17,premium,20600.0,PORTUGAL,Anna Jacobs,Y,anna,jacobs,example.com,P,medium
+21,Anna,Jacobs,anna.jacobs21@example.com,Portugal,Oslo,public sector,2019-02-17,premium,20600.0,PORTUGAL,Anna Jacobs,Y,anna,jacobs,example.com,P,medium
+23,Quinn,Willems,quinn.willems23@example.com,Austria,Dublin,public sector,2017-02-01,returning,45300.0,AUSTRIA,Quinn Willems,Y,quinn,willems,example.com,P,medium
+23,Quinn,Willems,quinn.willems23@example.com,Austria,Dublin,public sector,2017-02-01,returning,45300.0,AUSTRIA,Quinn Willems,Y,quinn,willems,example.com,P,medium
+23,Quinn,Willems,quinn.willems23@example.com,Austria,Dublin,public sector,2017-02-01,returning,45300.0,AUSTRIA,Quinn Willems,Y,quinn,willems,example.com,P,medium
+23,Quinn,Willems,quinn.willems23@example.com,Austria,Dublin,public sector,2017-02-01,returning,45300.0,AUSTRIA,Quinn Willems,Y,quinn,willems,example.com,P,medium
+24,Rosa,Wouters,rosa.wouters24@example.com,United States,Leuven,public sector,2014-06-18,"vip,b2b",31100.0,UNITED STATES,Rosa Wouters,Y,rosa,wouters,example.com,P,medium
+24,Rosa,Wouters,rosa.wouters24@example.com,United States,Leuven,public sector,2014-06-18,"vip,b2b",31100.0,UNITED STATES,Rosa Wouters,Y,rosa,wouters,example.com,P,medium
+24,Rosa,Wouters,rosa.wouters24@example.com,United States,Leuven,public sector,2014-06-18,"vip,b2b",31100.0,UNITED STATES,Rosa Wouters,Y,rosa,wouters,example.com,P,medium
+24,Rosa,Wouters,rosa.wouters24@example.com,United States,Leuven,public sector,2014-06-18,"vip,b2b",31100.0,UNITED STATES,Rosa Wouters,Y,rosa,wouters,example.com,P,medium
+39,Daan,Willems,daan.willems39@example.com,Belgium,Antwerp,public sector,2013-11-16,"mobile,loyal",18200.0,BELGIUM,Daan Willems,Y,daan,willems,example.com,P,medium
+39,Daan,Willems,daan.willems39@example.com,Belgium,Antwerp,public sector,2013-11-16,"mobile,loyal",18200.0,BELGIUM,Daan Willems,Y,daan,willems,example.com,P,medium
+39,Daan,Willems,daan.willems39@example.com,Belgium,Antwerp,public sector,2013-11-16,"mobile,loyal",18200.0,BELGIUM,Daan Willems,Y,daan,willems,example.com,P,medium
+39,Daan,Willems,daan.willems39@example.com,Belgium,Antwerp,public sector,2013-11-16,"mobile,loyal",18200.0,BELGIUM,Daan Willems,Y,daan,willems,example.com,P,medium
+40,Mila,Jacobs,mila.jacobs40@example.com,Spain,Leuven,public sector,2016-05-04,"returning,premium,promo",43200.0,SPAIN,Mila Jacobs,Y,mila,jacobs,example.com,P,medium
+40,Mila,Jacobs,mila.jacobs40@example.com,Spain,Leuven,public sector,2016-05-04,"returning,premium,promo",43200.0,SPAIN,Mila Jacobs,Y,mila,jacobs,example.com,P,medium
+40,Mila,Jacobs,mila.jacobs40@example.com,Spain,Leuven,public sector,2016-05-04,"returning,premium,promo",43200.0,SPAIN,Mila Jacobs,Y,mila,jacobs,example.com,P,medium
+40,Mila,Jacobs,mila.jacobs40@example.com,Spain,Leuven,public sector,2016-05-04,"returning,premium,promo",43200.0,SPAIN,Mila Jacobs,Y,mila,jacobs,example.com,P,medium
+42,Sam,Jacobs,sam.jacobs42@example.com,Spain,Vienna,public sector,2015-09-12,"promo,premium",28800.0,SPAIN,Sam Jacobs,Y,sam,jacobs,example.com,P,medium
+42,Sam,Jacobs,sam.jacobs42@example.com,Spain,Vienna,public sector,2015-09-12,"promo,premium",28800.0,SPAIN,Sam Jacobs,Y,sam,jacobs,example.com,P,medium
+42,Sam,Jacobs,sam.jacobs42@example.com,Spain,Vienna,public sector,2015-09-12,"promo,premium",28800.0,SPAIN,Sam Jacobs,Y,sam,jacobs,example.com,P,medium
+42,Sam,Jacobs,sam.jacobs42@example.com,Spain,Vienna,public sector,2015-09-12,"promo,premium",28800.0,SPAIN,Sam Jacobs,Y,sam,jacobs,example.com,P,medium
+44,Noah,Jacobs,noah.jacobs44@example.com,Netherlands,Rome,public sector,2014-06-30,"eco,premium,newsletter,promo",46800.0,NETHERLANDS,Noah Jacobs,Y,noah,jacobs,example.com,P,medium
+44,Noah,Jacobs,noah.jacobs44@example.com,Netherlands,Rome,public sector,2014-06-30,"eco,premium,newsletter,promo",46800.0,NETHERLANDS,Noah Jacobs,Y,noah,jacobs,example.com,P,medium
+44,Noah,Jacobs,noah.jacobs44@example.com,Netherlands,Rome,public sector,2014-06-30,"eco,premium,newsletter,promo",46800.0,NETHERLANDS,Noah Jacobs,Y,noah,jacobs,example.com,P,medium
+44,Noah,Jacobs,noah.jacobs44@example.com,Netherlands,Rome,public sector,2014-06-30,"eco,premium,newsletter,promo",46800.0,NETHERLANDS,Noah Jacobs,Y,noah,jacobs,example.com,P,medium
+46,Olga,Jacobs,olga.jacobs46@example.com,United States,Lisbon,public sector,2019-05-30,churn-risk,14300.0,UNITED STATES,Olga Jacobs,Y,olga,jacobs,example.com,P,medium
+46,Olga,Jacobs,olga.jacobs46@example.com,United States,Lisbon,public sector,2019-05-30,churn-risk,14300.0,UNITED STATES,Olga Jacobs,Y,olga,jacobs,example.com,P,medium
+46,Olga,Jacobs,olga.jacobs46@example.com,United States,Lisbon,public sector,2019-05-30,churn-risk,14300.0,UNITED STATES,Olga Jacobs,Y,olga,jacobs,example.com,P,medium
+46,Olga,Jacobs,olga.jacobs46@example.com,United States,Lisbon,public sector,2019-05-30,churn-risk,14300.0,UNITED STATES,Olga Jacobs,Y,olga,jacobs,example.com,P,medium
+49,Quinn,Garcia,quinn.garcia49@example.com,Sweden,Leuven,public sector,2012-11-13,vip,41900.0,SWEDEN,Quinn Garcia,Y,quinn,garcia,example.com,P,medium
+49,Quinn,Garcia,quinn.garcia49@example.com,Sweden,Leuven,public sector,2012-11-13,vip,41900.0,SWEDEN,Quinn Garcia,Y,quinn,garcia,example.com,P,medium
+49,Quinn,Garcia,quinn.garcia49@example.com,Sweden,Leuven,public sector,2012-11-13,vip,41900.0,SWEDEN,Quinn Garcia,Y,quinn,garcia,example.com,P,medium
+49,Quinn,Garcia,quinn.garcia49@example.com,Sweden,Leuven,public sector,2012-11-13,vip,41900.0,SWEDEN,Quinn Garcia,Y,quinn,garcia,example.com,P,medium
+53,Finn,Dubois,finn.dubois53@example.com,France,Madrid,public sector,2014-06-07,"b2b,newsletter,loyal,vip,mobile",27200.0,FRANCE,Finn Dubois,Y,finn,dubois,example.com,P,medium
+53,Finn,Dubois,finn.dubois53@example.com,France,Madrid,public sector,2014-06-07,"b2b,newsletter,loyal,vip,mobile",27200.0,FRANCE,Finn Dubois,Y,finn,dubois,example.com,P,medium
+53,Finn,Dubois,finn.dubois53@example.com,France,Madrid,public sector,2014-06-07,"b2b,newsletter,loyal,vip,mobile",27200.0,FRANCE,Finn Dubois,Y,finn,dubois,example.com,P,medium
+53,Finn,Dubois,finn.dubois53@example.com,France,Madrid,public sector,2014-06-07,"b2b,newsletter,loyal,vip,mobile",27200.0,FRANCE,Finn Dubois,Y,finn,dubois,example.com,P,medium
+54,Olga,Martin,olga.martin54@example.com,Belgium,Rome,public sector,2015-01-06,"newsletter,returning,premium,vip,promo",45800.0,BELGIUM,Olga Martin,Y,olga,martin,example.com,P,medium
+54,Olga,Martin,olga.martin54@example.com,Belgium,Rome,public sector,2015-01-06,"newsletter,returning,premium,vip,promo",45800.0,BELGIUM,Olga Martin,Y,olga,martin,example.com,P,medium
+54,Olga,Martin,olga.martin54@example.com,Belgium,Rome,public sector,2015-01-06,"newsletter,returning,premium,vip,promo",45800.0,BELGIUM,Olga Martin,Y,olga,martin,example.com,P,medium
+54,Olga,Martin,olga.martin54@example.com,Belgium,Rome,public sector,2015-01-06,"newsletter,returning,premium,vip,promo",45800.0,BELGIUM,Olga Martin,Y,olga,martin,example.com,P,medium
+58,Finn,Dubois,finn.dubois58@example.com,Ireland,Amsterdam,public sector,2015-05-01,"eco,churn-risk",44700.0,IRELAND,Finn Dubois,Y,finn,dubois,example.com,P,medium
+58,Finn,Dubois,finn.dubois58@example.com,Ireland,Amsterdam,public sector,2015-05-01,"eco,churn-risk",44700.0,IRELAND,Finn Dubois,Y,finn,dubois,example.com,P,medium
+58,Finn,Dubois,finn.dubois58@example.com,Ireland,Amsterdam,public sector,2015-05-01,"eco,churn-risk",44700.0,IRELAND,Finn Dubois,Y,finn,dubois,example.com,P,medium
+58,Finn,Dubois,finn.dubois58@example.com,Ireland,Amsterdam,public sector,2015-05-01,"eco,churn-risk",44700.0,IRELAND,Finn Dubois,Y,finn,dubois,example.com,P,medium
+70,Greta,Garcia,greta.garcia70@example.com,Ireland,Dublin,public sector,2016-04-25,"premium,vip,loyal,promo",36200.0,IRELAND,Greta Garcia,Y,greta,garcia,example.com,P,medium
+70,Greta,Garcia,greta.garcia70@example.com,Ireland,Dublin,public sector,2016-04-25,"premium,vip,loyal,promo",36200.0,IRELAND,Greta Garcia,Y,greta,garcia,example.com,P,medium
+70,Greta,Garcia,greta.garcia70@example.com,Ireland,Dublin,public sector,2016-04-25,"premium,vip,loyal,promo",36200.0,IRELAND,Greta Garcia,Y,greta,garcia,example.com,P,medium
+70,Greta,Garcia,greta.garcia70@example.com,Ireland,Dublin,public sector,2016-04-25,"premium,vip,loyal,promo",36200.0,IRELAND,Greta Garcia,Y,greta,garcia,example.com,P,medium
+74,Tess,Willems,tess.willems74@example.com,Portugal,Lisbon,public sector,2014-07-24,b2b,27200.0,PORTUGAL,Tess Willems,Y,tess,willems,example.com,P,medium
+74,Tess,Willems,tess.willems74@example.com,Portugal,Lisbon,public sector,2014-07-24,b2b,27200.0,PORTUGAL,Tess Willems,Y,tess,willems,example.com,P,medium
+74,Tess,Willems,tess.willems74@example.com,Portugal,Lisbon,public sector,2014-07-24,b2b,27200.0,PORTUGAL,Tess Willems,Y,tess,willems,example.com,P,medium
+74,Tess,Willems,tess.willems74@example.com,Portugal,Lisbon,public sector,2014-07-24,b2b,27200.0,PORTUGAL,Tess Willems,Y,tess,willems,example.com,P,medium
+75,Kato,Peeters,kato.peeters75@example.com,United States,Berlin,public sector,2017-05-27,promo,13600.0,UNITED STATES,Kato Peeters,Y,kato,peeters,example.com,P,medium
+75,Kato,Peeters,kato.peeters75@example.com,United States,Berlin,public sector,2017-05-27,promo,13600.0,UNITED STATES,Kato Peeters,Y,kato,peeters,example.com,P,medium
+75,Kato,Peeters,kato.peeters75@example.com,United States,Berlin,public sector,2017-05-27,promo,13600.0,UNITED STATES,Kato Peeters,Y,kato,peeters,example.com,P,medium
+75,Kato,Peeters,kato.peeters75@example.com,United States,Berlin,public sector,2017-05-27,promo,13600.0,UNITED STATES,Kato Peeters,Y,kato,peeters,example.com,P,medium
+96,Bram,Mertens,bram.mertens96@example.com,Italy,Lisbon,public sector,2018-04-20,"mobile,loyal",21700.0,ITALY,Bram Mertens,Y,bram,mertens,example.com,P,medium
+96,Bram,Mertens,bram.mertens96@example.com,Italy,Lisbon,public sector,2018-04-20,"mobile,loyal",21700.0,ITALY,Bram Mertens,Y,bram,mertens,example.com,P,medium
+96,Bram,Mertens,bram.mertens96@example.com,Italy,Lisbon,public sector,2018-04-20,"mobile,loyal",21700.0,ITALY,Bram Mertens,Y,bram,mertens,example.com,P,medium
+96,Bram,Mertens,bram.mertens96@example.com,Italy,Lisbon,public sector,2018-04-20,"mobile,loyal",21700.0,ITALY,Bram Mertens,Y,bram,mertens,example.com,P,medium

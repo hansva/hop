@@ -1,0 +1,93 @@
+customer_id,first_name,last_name,email,country,city,segment,signup_date,tags,credit_limit,country_code,full_name,email_valid,mail_first,mail_last,mail_domain,segment_code,credit_band,account_team,review_date
+10,Daan,Garcia,daan.garcia10@example.com,Poland,Ghent,enterprise,2015-06-29,"mobile,churn-risk,eco",44400.0,POLAND,Daan Garcia,Y,daan,garcia,example.com,E,medium,key accounts,2026-12-31
+10,Daan,Garcia,daan.garcia10@example.com,Poland,Ghent,enterprise,2015-06-29,"mobile,churn-risk,eco",44400.0,POLAND,Daan Garcia,Y,daan,garcia,example.com,E,medium,key accounts,2026-12-31
+10,Daan,Garcia,daan.garcia10@example.com,Poland,Ghent,enterprise,2015-06-29,"mobile,churn-risk,eco",44400.0,POLAND,Daan Garcia,Y,daan,garcia,example.com,E,medium,key accounts,2026-12-31
+10,Daan,Garcia,daan.garcia10@example.com,Poland,Ghent,enterprise,2015-06-29,"mobile,churn-risk,eco",44400.0,POLAND,Daan Garcia,Y,daan,garcia,example.com,E,medium,key accounts,2026-12-31
+2,Kato,Dubois,kato.dubois2@example.com,Netherlands,London,enterprise,2016-03-26,loyal,42500.0,NETHERLANDS,Kato Dubois,Y,kato,dubois,example.com,E,medium,key accounts,2026-12-31
+2,Kato,Dubois,kato.dubois2@example.com,Netherlands,London,enterprise,2016-03-26,loyal,42500.0,NETHERLANDS,Kato Dubois,Y,kato,dubois,example.com,E,medium,key accounts,2026-12-31
+2,Kato,Dubois,kato.dubois2@example.com,Netherlands,London,enterprise,2016-03-26,loyal,42500.0,NETHERLANDS,Kato Dubois,Y,kato,dubois,example.com,E,medium,key accounts,2026-12-31
+2,Kato,Dubois,kato.dubois2@example.com,Netherlands,London,enterprise,2016-03-26,loyal,42500.0,NETHERLANDS,Kato Dubois,Y,kato,dubois,example.com,E,medium,key accounts,2026-12-31
+29,Kato,Martin,kato.martin29@example.com,Italy,Paris,enterprise,2018-05-24,"loyal,newsletter,eco",28600.0,ITALY,Kato Martin,Y,kato,martin,example.com,E,medium,key accounts,2026-12-31
+29,Kato,Martin,kato.martin29@example.com,Italy,Paris,enterprise,2018-05-24,"loyal,newsletter,eco",28600.0,ITALY,Kato Martin,Y,kato,martin,example.com,E,medium,key accounts,2026-12-31
+29,Kato,Martin,kato.martin29@example.com,Italy,Paris,enterprise,2018-05-24,"loyal,newsletter,eco",28600.0,ITALY,Kato Martin,Y,kato,martin,example.com,E,medium,key accounts,2026-12-31
+29,Kato,Martin,kato.martin29@example.com,Italy,Paris,enterprise,2018-05-24,"loyal,newsletter,eco",28600.0,ITALY,Kato Martin,Y,kato,martin,example.com,E,medium,key accounts,2026-12-31
+33,Daan,Janssens,daan.janssens33@example.com,Australia,Lisbon,enterprise,2016-01-28,"promo,b2b,loyal,vip",40400.0,AUSTRALIA,Daan Janssens,Y,daan,janssens,example.com,E,medium,key accounts,2026-12-31
+33,Daan,Janssens,daan.janssens33@example.com,Australia,Lisbon,enterprise,2016-01-28,"promo,b2b,loyal,vip",40400.0,AUSTRALIA,Daan Janssens,Y,daan,janssens,example.com,E,medium,key accounts,2026-12-31
+33,Daan,Janssens,daan.janssens33@example.com,Australia,Lisbon,enterprise,2016-01-28,"promo,b2b,loyal,vip",40400.0,AUSTRALIA,Daan Janssens,Y,daan,janssens,example.com,E,medium,key accounts,2026-12-31
+33,Daan,Janssens,daan.janssens33@example.com,Australia,Lisbon,enterprise,2016-01-28,"promo,b2b,loyal,vip",40400.0,AUSTRALIA,Daan Janssens,Y,daan,janssens,example.com,E,medium,key accounts,2026-12-31
+37,Jules,Lambert,jules.lambert37@example.com,Canada,Berlin,enterprise,2015-10-04,churn-risk,7100.0,CANADA,Jules Lambert,Y,jules,lambert,example.com,E,low,key accounts,2026-12-31
+37,Jules,Lambert,jules.lambert37@example.com,Canada,Berlin,enterprise,2015-10-04,churn-risk,7100.0,CANADA,Jules Lambert,Y,jules,lambert,example.com,E,low,key accounts,2026-12-31
+37,Jules,Lambert,jules.lambert37@example.com,Canada,Berlin,enterprise,2015-10-04,churn-risk,7100.0,CANADA,Jules Lambert,Y,jules,lambert,example.com,E,low,key accounts,2026-12-31
+37,Jules,Lambert,jules.lambert37@example.com,Canada,Berlin,enterprise,2015-10-04,churn-risk,7100.0,CANADA,Jules Lambert,Y,jules,lambert,example.com,E,low,key accounts,2026-12-31
+41,Iris,Garcia,iris.garcia41@example.com,Canada,Zurich,enterprise,2012-11-12,"premium,b2b,newsletter,churn-risk,eco",37200.0,CANADA,Iris Garcia,Y,iris,garcia,example.com,E,medium,key accounts,2026-12-31
+41,Iris,Garcia,iris.garcia41@example.com,Canada,Zurich,enterprise,2012-11-12,"premium,b2b,newsletter,churn-risk,eco",37200.0,CANADA,Iris Garcia,Y,iris,garcia,example.com,E,medium,key accounts,2026-12-31
+41,Iris,Garcia,iris.garcia41@example.com,Canada,Zurich,enterprise,2012-11-12,"premium,b2b,newsletter,churn-risk,eco",37200.0,CANADA,Iris Garcia,Y,iris,garcia,example.com,E,medium,key accounts,2026-12-31
+41,Iris,Garcia,iris.garcia41@example.com,Canada,Zurich,enterprise,2012-11-12,"premium,b2b,newsletter,churn-risk,eco",37200.0,CANADA,Iris Garcia,Y,iris,garcia,example.com,E,medium,key accounts,2026-12-31
+48,Jules,Peeters,jules.peeters48@example.com,Switzerland,Berlin,enterprise,2015-10-31,"b2b,eco,promo,churn-risk,premium",45900.0,SWITZERLAND,Jules Peeters,Y,jules,peeters,example.com,E,medium,key accounts,2026-12-31
+48,Jules,Peeters,jules.peeters48@example.com,Switzerland,Berlin,enterprise,2015-10-31,"b2b,eco,promo,churn-risk,premium",45900.0,SWITZERLAND,Jules Peeters,Y,jules,peeters,example.com,E,medium,key accounts,2026-12-31
+48,Jules,Peeters,jules.peeters48@example.com,Switzerland,Berlin,enterprise,2015-10-31,"b2b,eco,promo,churn-risk,premium",45900.0,SWITZERLAND,Jules Peeters,Y,jules,peeters,example.com,E,medium,key accounts,2026-12-31
+48,Jules,Peeters,jules.peeters48@example.com,Switzerland,Berlin,enterprise,2015-10-31,"b2b,eco,promo,churn-risk,premium",45900.0,SWITZERLAND,Jules Peeters,Y,jules,peeters,example.com,E,medium,key accounts,2026-12-31
+50,Iris,Maes,iris.maes50@example.com,Switzerland,Antwerp,enterprise,2012-02-21,"b2b,mobile,vip,churn-risk",22800.0,SWITZERLAND,Iris Maes,Y,iris,maes,example.com,E,medium,key accounts,2026-12-31
+50,Iris,Maes,iris.maes50@example.com,Switzerland,Antwerp,enterprise,2012-02-21,"b2b,mobile,vip,churn-risk",22800.0,SWITZERLAND,Iris Maes,Y,iris,maes,example.com,E,medium,key accounts,2026-12-31
+50,Iris,Maes,iris.maes50@example.com,Switzerland,Antwerp,enterprise,2012-02-21,"b2b,mobile,vip,churn-risk",22800.0,SWITZERLAND,Iris Maes,Y,iris,maes,example.com,E,medium,key accounts,2026-12-31
+50,Iris,Maes,iris.maes50@example.com,Switzerland,Antwerp,enterprise,2012-02-21,"b2b,mobile,vip,churn-risk",22800.0,SWITZERLAND,Iris Maes,Y,iris,maes,example.com,E,medium,key accounts,2026-12-31
+55,Greta,Goossens,greta.goossens55@example.com,Brazil,Dublin,enterprise,2016-03-17,"premium,churn-risk,vip",38900.0,BRAZIL,Greta Goossens,Y,greta,goossens,example.com,E,medium,key accounts,2026-12-31
+55,Greta,Goossens,greta.goossens55@example.com,Brazil,Dublin,enterprise,2016-03-17,"premium,churn-risk,vip",38900.0,BRAZIL,Greta Goossens,Y,greta,goossens,example.com,E,medium,key accounts,2026-12-31
+55,Greta,Goossens,greta.goossens55@example.com,Brazil,Dublin,enterprise,2016-03-17,"premium,churn-risk,vip",38900.0,BRAZIL,Greta Goossens,Y,greta,goossens,example.com,E,medium,key accounts,2026-12-31
+55,Greta,Goossens,greta.goossens55@example.com,Brazil,Dublin,enterprise,2016-03-17,"premium,churn-risk,vip",38900.0,BRAZIL,Greta Goossens,Y,greta,goossens,example.com,E,medium,key accounts,2026-12-31
+60,Emma,Janssens,emma.janssens60@example.com,Norway,Oslo,enterprise,2018-12-24,"mobile,churn-risk,newsletter,eco",17900.0,NORWAY,Emma Janssens,Y,emma,janssens,example.com,E,medium,key accounts,2026-12-31
+60,Emma,Janssens,emma.janssens60@example.com,Norway,Oslo,enterprise,2018-12-24,"mobile,churn-risk,newsletter,eco",17900.0,NORWAY,Emma Janssens,Y,emma,janssens,example.com,E,medium,key accounts,2026-12-31
+60,Emma,Janssens,emma.janssens60@example.com,Norway,Oslo,enterprise,2018-12-24,"mobile,churn-risk,newsletter,eco",17900.0,NORWAY,Emma Janssens,Y,emma,janssens,example.com,E,medium,key accounts,2026-12-31
+60,Emma,Janssens,emma.janssens60@example.com,Norway,Oslo,enterprise,2018-12-24,"mobile,churn-risk,newsletter,eco",17900.0,NORWAY,Emma Janssens,Y,emma,janssens,example.com,E,medium,key accounts,2026-12-31
+61,Iris,Willems,iris.willems61@example.com,Austria,Dublin,enterprise,2014-08-01,"newsletter,b2b",46400.0,AUSTRIA,Iris Willems,Y,iris,willems,example.com,E,medium,key accounts,2026-12-31
+61,Iris,Willems,iris.willems61@example.com,Austria,Dublin,enterprise,2014-08-01,"newsletter,b2b",46400.0,AUSTRIA,Iris Willems,Y,iris,willems,example.com,E,medium,key accounts,2026-12-31
+61,Iris,Willems,iris.willems61@example.com,Austria,Dublin,enterprise,2014-08-01,"newsletter,b2b",46400.0,AUSTRIA,Iris Willems,Y,iris,willems,example.com,E,medium,key accounts,2026-12-31
+61,Iris,Willems,iris.willems61@example.com,Austria,Dublin,enterprise,2014-08-01,"newsletter,b2b",46400.0,AUSTRIA,Iris Willems,Y,iris,willems,example.com,E,medium,key accounts,2026-12-31
+65,Rosa,Garcia,rosa.garcia65@example.com,Germany,London,enterprise,2015-07-27,mobile,36900.0,GERMANY,Rosa Garcia,Y,rosa,garcia,example.com,E,medium,key accounts,2026-12-31
+65,Rosa,Garcia,rosa.garcia65@example.com,Germany,London,enterprise,2015-07-27,mobile,36900.0,GERMANY,Rosa Garcia,Y,rosa,garcia,example.com,E,medium,key accounts,2026-12-31
+65,Rosa,Garcia,rosa.garcia65@example.com,Germany,London,enterprise,2015-07-27,mobile,36900.0,GERMANY,Rosa Garcia,Y,rosa,garcia,example.com,E,medium,key accounts,2026-12-31
+65,Rosa,Garcia,rosa.garcia65@example.com,Germany,London,enterprise,2015-07-27,mobile,36900.0,GERMANY,Rosa Garcia,Y,rosa,garcia,example.com,E,medium,key accounts,2026-12-31
+66,Quinn,Wouters,quinn.wouters66@example.com,France,Paris,enterprise,2013-01-18,"promo,loyal,mobile",30900.0,FRANCE,Quinn Wouters,Y,quinn,wouters,example.com,E,medium,key accounts,2026-12-31
+66,Quinn,Wouters,quinn.wouters66@example.com,France,Paris,enterprise,2013-01-18,"promo,loyal,mobile",30900.0,FRANCE,Quinn Wouters,Y,quinn,wouters,example.com,E,medium,key accounts,2026-12-31
+66,Quinn,Wouters,quinn.wouters66@example.com,France,Paris,enterprise,2013-01-18,"promo,loyal,mobile",30900.0,FRANCE,Quinn Wouters,Y,quinn,wouters,example.com,E,medium,key accounts,2026-12-31
+66,Quinn,Wouters,quinn.wouters66@example.com,France,Paris,enterprise,2013-01-18,"promo,loyal,mobile",30900.0,FRANCE,Quinn Wouters,Y,quinn,wouters,example.com,E,medium,key accounts,2026-12-31
+68,Bram,Peeters,bram.peeters68@example.com,United Kingdom,Oslo,enterprise,2018-04-22,"b2b,returning,promo,newsletter",47300.0,UNITED KINGDOM,Bram Peeters,Y,bram,peeters,example.com,E,medium,key accounts,2026-12-31
+68,Bram,Peeters,bram.peeters68@example.com,United Kingdom,Oslo,enterprise,2018-04-22,"b2b,returning,promo,newsletter",47300.0,UNITED KINGDOM,Bram Peeters,Y,bram,peeters,example.com,E,medium,key accounts,2026-12-31
+68,Bram,Peeters,bram.peeters68@example.com,United Kingdom,Oslo,enterprise,2018-04-22,"b2b,returning,promo,newsletter",47300.0,UNITED KINGDOM,Bram Peeters,Y,bram,peeters,example.com,E,medium,key accounts,2026-12-31
+68,Bram,Peeters,bram.peeters68@example.com,United Kingdom,Oslo,enterprise,2018-04-22,"b2b,returning,promo,newsletter",47300.0,UNITED KINGDOM,Bram Peeters,Y,bram,peeters,example.com,E,medium,key accounts,2026-12-31
+7,Iris,De Smet,iris.desmet7@example.com,Switzerland,Rome,enterprise,2019-11-24,"eco,newsletter,promo",21800.0,SWITZERLAND,Iris De Smet,Y,iris,desmet,example.com,E,medium,key accounts,2026-12-31
+7,Iris,De Smet,iris.desmet7@example.com,Switzerland,Rome,enterprise,2019-11-24,"eco,newsletter,promo",21800.0,SWITZERLAND,Iris De Smet,Y,iris,desmet,example.com,E,medium,key accounts,2026-12-31
+7,Iris,De Smet,iris.desmet7@example.com,Switzerland,Rome,enterprise,2019-11-24,"eco,newsletter,promo",21800.0,SWITZERLAND,Iris De Smet,Y,iris,desmet,example.com,E,medium,key accounts,2026-12-31
+7,Iris,De Smet,iris.desmet7@example.com,Switzerland,Rome,enterprise,2019-11-24,"eco,newsletter,promo",21800.0,SWITZERLAND,Iris De Smet,Y,iris,desmet,example.com,E,medium,key accounts,2026-12-31
+72,Chloe,Claes,chloe.claes72@example.com,France,Dublin,enterprise,2013-03-09,"eco,newsletter,loyal,promo",32800.0,FRANCE,Chloe Claes,Y,chloe,claes,example.com,E,medium,key accounts,2026-12-31
+72,Chloe,Claes,chloe.claes72@example.com,France,Dublin,enterprise,2013-03-09,"eco,newsletter,loyal,promo",32800.0,FRANCE,Chloe Claes,Y,chloe,claes,example.com,E,medium,key accounts,2026-12-31
+72,Chloe,Claes,chloe.claes72@example.com,France,Dublin,enterprise,2013-03-09,"eco,newsletter,loyal,promo",32800.0,FRANCE,Chloe Claes,Y,chloe,claes,example.com,E,medium,key accounts,2026-12-31
+72,Chloe,Claes,chloe.claes72@example.com,France,Dublin,enterprise,2013-03-09,"eco,newsletter,loyal,promo",32800.0,FRANCE,Chloe Claes,Y,chloe,claes,example.com,E,medium,key accounts,2026-12-31
+78,Emma,Martin,emma.martin78@example.com,Japan,Vienna,enterprise,2016-04-06,b2b,37100.0,JAPAN,Emma Martin,Y,emma,martin,example.com,E,medium,key accounts,2026-12-31
+78,Emma,Martin,emma.martin78@example.com,Japan,Vienna,enterprise,2016-04-06,b2b,37100.0,JAPAN,Emma Martin,Y,emma,martin,example.com,E,medium,key accounts,2026-12-31
+78,Emma,Martin,emma.martin78@example.com,Japan,Vienna,enterprise,2016-04-06,b2b,37100.0,JAPAN,Emma Martin,Y,emma,martin,example.com,E,medium,key accounts,2026-12-31
+78,Emma,Martin,emma.martin78@example.com,Japan,Vienna,enterprise,2016-04-06,b2b,37100.0,JAPAN,Emma Martin,Y,emma,martin,example.com,E,medium,key accounts,2026-12-31
+81,Rosa,Claes,rosa.claes81@example.com,Austria,Paris,enterprise,2018-05-04,"loyal,vip",49300.0,AUSTRIA,Rosa Claes,Y,rosa,claes,example.com,E,medium,key accounts,2026-12-31
+81,Rosa,Claes,rosa.claes81@example.com,Austria,Paris,enterprise,2018-05-04,"loyal,vip",49300.0,AUSTRIA,Rosa Claes,Y,rosa,claes,example.com,E,medium,key accounts,2026-12-31
+81,Rosa,Claes,rosa.claes81@example.com,Austria,Paris,enterprise,2018-05-04,"loyal,vip",49300.0,AUSTRIA,Rosa Claes,Y,rosa,claes,example.com,E,medium,key accounts,2026-12-31
+81,Rosa,Claes,rosa.claes81@example.com,Austria,Paris,enterprise,2018-05-04,"loyal,vip",49300.0,AUSTRIA,Rosa Claes,Y,rosa,claes,example.com,E,medium,key accounts,2026-12-31
+83,Jules,Lambert,jules.lambert83@example.com,Netherlands,Amsterdam,enterprise,2017-09-12,loyal,30600.0,NETHERLANDS,Jules Lambert,Y,jules,lambert,example.com,E,medium,key accounts,2026-12-31
+83,Jules,Lambert,jules.lambert83@example.com,Netherlands,Amsterdam,enterprise,2017-09-12,loyal,30600.0,NETHERLANDS,Jules Lambert,Y,jules,lambert,example.com,E,medium,key accounts,2026-12-31
+83,Jules,Lambert,jules.lambert83@example.com,Netherlands,Amsterdam,enterprise,2017-09-12,loyal,30600.0,NETHERLANDS,Jules Lambert,Y,jules,lambert,example.com,E,medium,key accounts,2026-12-31
+83,Jules,Lambert,jules.lambert83@example.com,Netherlands,Amsterdam,enterprise,2017-09-12,loyal,30600.0,NETHERLANDS,Jules Lambert,Y,jules,lambert,example.com,E,medium,key accounts,2026-12-31
+84,Sam,Janssens,sam.janssens84@example.com,Germany,Rome,enterprise,2016-01-04,"mobile,newsletter",43500.0,GERMANY,Sam Janssens,Y,sam,janssens,example.com,E,medium,key accounts,2026-12-31
+84,Sam,Janssens,sam.janssens84@example.com,Germany,Rome,enterprise,2016-01-04,"mobile,newsletter",43500.0,GERMANY,Sam Janssens,Y,sam,janssens,example.com,E,medium,key accounts,2026-12-31
+84,Sam,Janssens,sam.janssens84@example.com,Germany,Rome,enterprise,2016-01-04,"mobile,newsletter",43500.0,GERMANY,Sam Janssens,Y,sam,janssens,example.com,E,medium,key accounts,2026-12-31
+84,Sam,Janssens,sam.janssens84@example.com,Germany,Rome,enterprise,2016-01-04,"mobile,newsletter",43500.0,GERMANY,Sam Janssens,Y,sam,janssens,example.com,E,medium,key accounts,2026-12-31
+86,Greta,Jacobs,greta.jacobs86@example.com,France,Madrid,enterprise,2016-12-13,"b2b,eco,vip",49000.0,FRANCE,Greta Jacobs,Y,greta,jacobs,example.com,E,medium,key accounts,2026-12-31
+86,Greta,Jacobs,greta.jacobs86@example.com,France,Madrid,enterprise,2016-12-13,"b2b,eco,vip",49000.0,FRANCE,Greta Jacobs,Y,greta,jacobs,example.com,E,medium,key accounts,2026-12-31
+86,Greta,Jacobs,greta.jacobs86@example.com,France,Madrid,enterprise,2016-12-13,"b2b,eco,vip",49000.0,FRANCE,Greta Jacobs,Y,greta,jacobs,example.com,E,medium,key accounts,2026-12-31
+86,Greta,Jacobs,greta.jacobs86@example.com,France,Madrid,enterprise,2016-12-13,"b2b,eco,vip",49000.0,FRANCE,Greta Jacobs,Y,greta,jacobs,example.com,E,medium,key accounts,2026-12-31
+94,Tess,Claes,tess.claes94@example.com,Japan,Berlin,enterprise,2017-12-02,"loyal,b2b,promo,newsletter",23100.0,JAPAN,Tess Claes,Y,tess,claes,example.com,E,medium,key accounts,2026-12-31
+94,Tess,Claes,tess.claes94@example.com,Japan,Berlin,enterprise,2017-12-02,"loyal,b2b,promo,newsletter",23100.0,JAPAN,Tess Claes,Y,tess,claes,example.com,E,medium,key accounts,2026-12-31
+94,Tess,Claes,tess.claes94@example.com,Japan,Berlin,enterprise,2017-12-02,"loyal,b2b,promo,newsletter",23100.0,JAPAN,Tess Claes,Y,tess,claes,example.com,E,medium,key accounts,2026-12-31
+94,Tess,Claes,tess.claes94@example.com,Japan,Berlin,enterprise,2017-12-02,"loyal,b2b,promo,newsletter",23100.0,JAPAN,Tess Claes,Y,tess,claes,example.com,E,medium,key accounts,2026-12-31
+97,Hugo,Muller,hugo.muller97@example.com,Portugal,Zurich,enterprise,2017-04-21,"returning,mobile",23100.0,PORTUGAL,Hugo Muller,Y,hugo,muller,example.com,E,medium,key accounts,2026-12-31
+97,Hugo,Muller,hugo.muller97@example.com,Portugal,Zurich,enterprise,2017-04-21,"returning,mobile",23100.0,PORTUGAL,Hugo Muller,Y,hugo,muller,example.com,E,medium,key accounts,2026-12-31
+97,Hugo,Muller,hugo.muller97@example.com,Portugal,Zurich,enterprise,2017-04-21,"returning,mobile",23100.0,PORTUGAL,Hugo Muller,Y,hugo,muller,example.com,E,medium,key accounts,2026-12-31
+97,Hugo,Muller,hugo.muller97@example.com,Portugal,Zurich,enterprise,2017-04-21,"returning,mobile",23100.0,PORTUGAL,Hugo Muller,Y,hugo,muller,example.com,E,medium,key accounts,2026-12-31

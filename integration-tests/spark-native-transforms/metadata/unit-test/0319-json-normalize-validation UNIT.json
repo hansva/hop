@@ -1,0 +1,63 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "order_id",
+          "data_set_field": "order_id"
+        },
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "product_id",
+          "data_set_field": "product_id"
+        },
+        {
+          "transform_field": "order_date",
+          "data_set_field": "order_date"
+        },
+        {
+          "transform_field": "status",
+          "data_set_field": "status"
+        },
+        {
+          "transform_field": "quantity",
+          "data_set_field": "quantity"
+        },
+        {
+          "transform_field": "unit_price",
+          "data_set_field": "unit_price"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        }
+      ],
+      "field_order": [
+        "order_id",
+        "customer_id",
+        "product_id",
+        "order_date",
+        "status",
+        "quantity",
+        "unit_price",
+        "country"
+      ],
+      "data_set_name": "0319-json-normalize-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0319-json-normalize-validation UNIT",
+  "description": "JSON normalize input: flatten the 500k records of orders.json (benchmark B319): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0319-json-normalize-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

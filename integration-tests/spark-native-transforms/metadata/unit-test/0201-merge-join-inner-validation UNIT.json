@@ -1,0 +1,128 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "order_id",
+          "data_set_field": "order_id"
+        },
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "product_id",
+          "data_set_field": "product_id"
+        },
+        {
+          "transform_field": "order_date",
+          "data_set_field": "order_date"
+        },
+        {
+          "transform_field": "status",
+          "data_set_field": "status"
+        },
+        {
+          "transform_field": "quantity",
+          "data_set_field": "quantity"
+        },
+        {
+          "transform_field": "unit_price",
+          "data_set_field": "unit_price"
+        },
+        {
+          "transform_field": "discount",
+          "data_set_field": "discount"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "channel",
+          "data_set_field": "channel"
+        },
+        {
+          "transform_field": "comment",
+          "data_set_field": "comment"
+        },
+        {
+          "transform_field": "customer_id_1",
+          "data_set_field": "customer_id_1"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "country_1",
+          "data_set_field": "country_1"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "signup_date",
+          "data_set_field": "signup_date"
+        },
+        {
+          "transform_field": "tags",
+          "data_set_field": "tags"
+        },
+        {
+          "transform_field": "credit_limit",
+          "data_set_field": "credit_limit"
+        }
+      ],
+      "field_order": [
+        "order_id",
+        "customer_id",
+        "product_id",
+        "order_date",
+        "status",
+        "quantity",
+        "unit_price",
+        "discount",
+        "country",
+        "channel",
+        "comment",
+        "customer_id_1",
+        "first_name",
+        "last_name",
+        "email",
+        "country_1",
+        "city",
+        "segment",
+        "signup_date",
+        "tags",
+        "credit_limit"
+      ],
+      "data_set_name": "0201-merge-join-inner-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0201-merge-join-inner-validation UNIT",
+  "description": "Merge join INNER: orders sorted by customer_id with customers (benchmark B201): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0201-merge-join-inner-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

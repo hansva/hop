@@ -1,0 +1,1000 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Garcia;Quinn
+UID:1
+FN:Garcia
+EMAIL;TYPE=internet,home:quinn.garcia1@example.com
+TITLE:consumer
+NOTE:Toronto
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Dubois;Kato
+UID:2
+FN:Dubois
+EMAIL;TYPE=internet,home:kato.dubois2@example.com
+TITLE:enterprise
+NOTE:London
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Noah
+UID:3
+FN:Martin
+EMAIL;TYPE=internet,home:noah.martin3@example.com
+TITLE:small business
+NOTE:Vienna
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Goossens;Daan
+UID:4
+FN:Goossens
+EMAIL;TYPE=internet,home:daan.goossens4@example.com
+TITLE:small business
+NOTE:Rome
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Goossens;Noah
+UID:5
+FN:Goossens
+EMAIL;TYPE=internet,home:noah.goossens5@example.com
+TITLE:small business
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Garcia;Noah
+UID:6
+FN:Garcia
+EMAIL;TYPE=internet,home:noah.garcia6@example.com
+TITLE:enterprise
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:De Smet;Iris
+UID:7
+FN:De Smet
+EMAIL;TYPE=internet,home:iris.desmet7@example.com
+TITLE:enterprise
+NOTE:Rome
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Wouters;Lars
+UID:8
+FN:Wouters
+EMAIL;TYPE=internet,home:lars.wouters8@example.com
+TITLE:small business
+NOTE:Ghent
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:De Smet;Olga
+UID:9
+FN:De Smet
+EMAIL;TYPE=internet,home:olga.desmet9@example.com
+TITLE:public sector
+NOTE:Zurich
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Garcia;Daan
+UID:10
+FN:Garcia
+EMAIL;TYPE=internet,home:daan.garcia10@example.com
+TITLE:enterprise
+NOTE:Ghent
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Smith;Pieter
+UID:11
+FN:Smith
+EMAIL;TYPE=internet,home:pieter.smith11@example.com
+TITLE:public sector
+NOTE:Brussels
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Claes;Quinn
+UID:12
+FN:Claes
+EMAIL;TYPE=internet,home:quinn.claes12@example.com
+TITLE:small business
+NOTE:Vienna
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Sam
+UID:13
+FN:Martin
+EMAIL;TYPE=internet,home:sam.martin13@example.com
+TITLE:public sector
+NOTE:Toronto
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Smith;Iris
+UID:14
+FN:Smith
+EMAIL;TYPE=internet,home:iris.smith14@example.com
+TITLE:public sector
+NOTE:Vienna
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Wouters;Bram
+UID:15
+FN:Wouters
+EMAIL;TYPE=internet,home:bram.wouters15@example.com
+TITLE:consumer
+NOTE:Brussels
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Mertens;Anna
+UID:16
+FN:Mertens
+EMAIL;TYPE=internet,home:anna.mertens16@example.com
+TITLE:consumer
+NOTE:Vienna
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Peeters;Iris
+UID:17
+FN:Peeters
+EMAIL;TYPE=internet,home:iris.peeters17@example.com
+TITLE:small business
+NOTE:Ghent
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Iris
+UID:18
+FN:Martin
+EMAIL;TYPE=internet,home:iris.martin18@example.com
+TITLE:consumer
+NOTE:Zurich
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Mertens;Greta
+UID:19
+FN:Mertens
+EMAIL;TYPE=internet,home:greta.mertens19@example.com
+TITLE:small business
+NOTE:Leuven
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Willems;Olga
+UID:20
+FN:Willems
+EMAIL;TYPE=internet,home:olga.willems20@example.com
+TITLE:consumer
+NOTE:Brussels
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Anna
+UID:21
+FN:Jacobs
+EMAIL;TYPE=internet,home:anna.jacobs21@example.com
+TITLE:public sector
+NOTE:Oslo
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Emma
+UID:22
+FN:Martin
+EMAIL;TYPE=internet,home:emma.martin22@example.com
+TITLE:public sector
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Willems;Quinn
+UID:23
+FN:Willems
+EMAIL;TYPE=internet,home:quinn.willems23@example.com
+TITLE:public sector
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Wouters;Rosa
+UID:24
+FN:Wouters
+EMAIL;TYPE=internet,home:rosa.wouters24@example.com
+TITLE:public sector
+NOTE:Leuven
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Willems;Pieter
+UID:25
+FN:Willems
+EMAIL;TYPE=internet,home:pieter.willems25@example.com
+TITLE:consumer
+NOTE:Oslo
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Wouters;Tess
+UID:26
+FN:Wouters
+EMAIL;TYPE=internet,home:tess.wouters26@example.com
+TITLE:small business
+NOTE:Vienna
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Smith;Hugo
+UID:27
+FN:Smith
+EMAIL;TYPE=internet,home:hugo.smith27@example.com
+TITLE:consumer
+NOTE:Madrid
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Peeters;Daan
+UID:28
+FN:Peeters
+EMAIL;TYPE=internet,home:daan.peeters28@example.com
+TITLE:small business
+NOTE:Brussels
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Kato
+UID:29
+FN:Martin
+EMAIL;TYPE=internet,home:kato.martin29@example.com
+TITLE:enterprise
+NOTE:Paris
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:De Smet;Hugo
+UID:30
+FN:De Smet
+EMAIL;TYPE=internet,home:hugo.desmet30@example.com
+TITLE:small business
+NOTE:Madrid
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Claes;Daan
+UID:31
+FN:Claes
+EMAIL;TYPE=internet,home:daan.claes31@example.com
+TITLE:enterprise
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Wouters;Finn
+UID:32
+FN:Wouters
+EMAIL;TYPE=internet,home:finn.wouters32@example.com
+TITLE:small business
+NOTE:Brussels
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Janssens;Daan
+UID:33
+FN:Janssens
+EMAIL;TYPE=internet,home:daan.janssens33@example.com
+TITLE:enterprise
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Bram
+UID:34
+FN:Jacobs
+EMAIL;TYPE=internet,home:bram.jacobs34@example.com
+TITLE:small business
+NOTE:Leuven
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Lars
+UID:35
+FN:Martin
+EMAIL;TYPE=internet,home:lars.martin35@example.com
+TITLE:small business
+NOTE:Toronto
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Jules
+UID:36
+FN:Jacobs
+EMAIL;TYPE=internet,home:jules.jacobs36@example.com
+TITLE:consumer
+NOTE:Paris
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Lambert;Jules
+UID:37
+FN:Lambert
+EMAIL;TYPE=internet,home:jules.lambert37@example.com
+TITLE:enterprise
+NOTE:Berlin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Mertens;Noah
+UID:38
+FN:Mertens
+EMAIL;TYPE=internet,home:noah.mertens38@example.com
+TITLE:consumer
+NOTE:London
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Willems;Daan
+UID:39
+FN:Willems
+EMAIL;TYPE=internet,home:daan.willems39@example.com
+TITLE:public sector
+NOTE:Antwerp
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Mila
+UID:40
+FN:Jacobs
+EMAIL;TYPE=internet,home:mila.jacobs40@example.com
+TITLE:public sector
+NOTE:Leuven
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Garcia;Iris
+UID:41
+FN:Garcia
+EMAIL;TYPE=internet,home:iris.garcia41@example.com
+TITLE:enterprise
+NOTE:Zurich
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Sam
+UID:42
+FN:Jacobs
+EMAIL;TYPE=internet,home:sam.jacobs42@example.com
+TITLE:public sector
+NOTE:Vienna
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Dubois;Quinn
+UID:43
+FN:Dubois
+EMAIL;TYPE=internet,home:quinn.dubois43@example.com
+TITLE:consumer
+NOTE:Oslo
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Noah
+UID:44
+FN:Jacobs
+EMAIL;TYPE=internet,home:noah.jacobs44@example.com
+TITLE:public sector
+NOTE:Rome
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Muller;Pieter
+UID:45
+FN:Muller
+EMAIL;TYPE=internet,home:pieter.muller45@example.com
+TITLE:small business
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Olga
+UID:46
+FN:Jacobs
+EMAIL;TYPE=internet,home:olga.jacobs46@example.com
+TITLE:public sector
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Smith;Kato
+UID:47
+FN:Smith
+EMAIL;TYPE=internet,home:kato.smith47@example.com
+TITLE:consumer
+NOTE:Paris
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Peeters;Jules
+UID:48
+FN:Peeters
+EMAIL;TYPE=internet,home:jules.peeters48@example.com
+TITLE:enterprise
+NOTE:Berlin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Garcia;Quinn
+UID:49
+FN:Garcia
+EMAIL;TYPE=internet,home:quinn.garcia49@example.com
+TITLE:public sector
+NOTE:Leuven
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Maes;Iris
+UID:50
+FN:Maes
+EMAIL;TYPE=internet,home:iris.maes50@example.com
+TITLE:enterprise
+NOTE:Antwerp
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Peeters;Finn
+UID:51
+FN:Peeters
+EMAIL;TYPE=internet,home:finn.peeters51@example.com
+TITLE:consumer
+NOTE:Madrid
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Wouters;Pieter
+UID:52
+FN:Wouters
+EMAIL;TYPE=internet,home:pieter.wouters52@example.com
+TITLE:small business
+NOTE:Rome
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Dubois;Finn
+UID:53
+FN:Dubois
+EMAIL;TYPE=internet,home:finn.dubois53@example.com
+TITLE:public sector
+NOTE:Madrid
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Olga
+UID:54
+FN:Martin
+EMAIL;TYPE=internet,home:olga.martin54@example.com
+TITLE:public sector
+NOTE:Rome
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Goossens;Greta
+UID:55
+FN:Goossens
+EMAIL;TYPE=internet,home:greta.goossens55@example.com
+TITLE:enterprise
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Anna
+UID:56
+FN:Jacobs
+EMAIL;TYPE=internet,home:anna.jacobs56@example.com
+TITLE:consumer
+NOTE:Amsterdam
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Maes;Finn
+UID:57
+FN:Maes
+EMAIL;TYPE=internet,home:finn.maes57@example.com
+TITLE:small business
+NOTE:Paris
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Dubois;Finn
+UID:58
+FN:Dubois
+EMAIL;TYPE=internet,home:finn.dubois58@example.com
+TITLE:public sector
+NOTE:Amsterdam
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Pieter
+UID:59
+FN:Jacobs
+EMAIL;TYPE=internet,home:pieter.jacobs59@example.com
+TITLE:consumer
+NOTE:Leuven
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Janssens;Emma
+UID:60
+FN:Janssens
+EMAIL;TYPE=internet,home:emma.janssens60@example.com
+TITLE:enterprise
+NOTE:Oslo
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Willems;Iris
+UID:61
+FN:Willems
+EMAIL;TYPE=internet,home:iris.willems61@example.com
+TITLE:enterprise
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Mertens;Finn
+UID:62
+FN:Mertens
+EMAIL;TYPE=internet,home:finn.mertens62@example.com
+TITLE:consumer
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Garcia;Jules
+UID:63
+FN:Garcia
+EMAIL;TYPE=internet,home:jules.garcia63@example.com
+TITLE:consumer
+NOTE:Madrid
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:De Smet;Hugo
+UID:64
+FN:De Smet
+EMAIL;TYPE=internet,home:hugo.desmet64@example.com
+TITLE:small business
+NOTE:Antwerp
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Garcia;Rosa
+UID:65
+FN:Garcia
+EMAIL;TYPE=internet,home:rosa.garcia65@example.com
+TITLE:enterprise
+NOTE:London
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Wouters;Quinn
+UID:66
+FN:Wouters
+EMAIL;TYPE=internet,home:quinn.wouters66@example.com
+TITLE:enterprise
+NOTE:Paris
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Mertens;Hugo
+UID:67
+FN:Mertens
+EMAIL;TYPE=internet,home:hugo.mertens67@example.com
+TITLE:consumer
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Peeters;Bram
+UID:68
+FN:Peeters
+EMAIL;TYPE=internet,home:bram.peeters68@example.com
+TITLE:enterprise
+NOTE:Oslo
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Goossens;Bram
+UID:69
+FN:Goossens
+EMAIL;TYPE=internet,home:bram.goossens69@example.com
+TITLE:consumer
+NOTE:Zurich
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Garcia;Greta
+UID:70
+FN:Garcia
+EMAIL;TYPE=internet,home:greta.garcia70@example.com
+TITLE:public sector
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Goossens;Daan
+UID:71
+FN:Goossens
+EMAIL;TYPE=internet,home:daan.goossens71@example.com
+TITLE:small business
+NOTE:Brussels
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Claes;Chloe
+UID:72
+FN:Claes
+EMAIL;TYPE=internet,home:chloe.claes72@example.com
+TITLE:enterprise
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Dubois;Bram
+UID:73
+FN:Dubois
+EMAIL;TYPE=internet,home:bram.dubois73@example.com
+TITLE:small business
+NOTE:Madrid
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Willems;Tess
+UID:74
+FN:Willems
+EMAIL;TYPE=internet,home:tess.willems74@example.com
+TITLE:public sector
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Peeters;Kato
+UID:75
+FN:Peeters
+EMAIL;TYPE=internet,home:kato.peeters75@example.com
+TITLE:public sector
+NOTE:Berlin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Wouters;Olga
+UID:76
+FN:Wouters
+EMAIL;TYPE=internet,home:olga.wouters76@example.com
+TITLE:consumer
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Maes;Rosa
+UID:77
+FN:Maes
+EMAIL;TYPE=internet,home:rosa.maes77@example.com
+TITLE:consumer
+NOTE:Amsterdam
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Emma
+UID:78
+FN:Martin
+EMAIL;TYPE=internet,home:emma.martin78@example.com
+TITLE:enterprise
+NOTE:Vienna
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Dubois;Jules
+UID:79
+FN:Dubois
+EMAIL;TYPE=internet,home:jules.dubois79@example.com
+TITLE:consumer
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:De Smet;Tess
+UID:80
+FN:De Smet
+EMAIL;TYPE=internet,home:tess.desmet80@example.com
+TITLE:consumer
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Claes;Rosa
+UID:81
+FN:Claes
+EMAIL;TYPE=internet,home:rosa.claes81@example.com
+TITLE:enterprise
+NOTE:Paris
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Peeters;Lars
+UID:82
+FN:Peeters
+EMAIL;TYPE=internet,home:lars.peeters82@example.com
+TITLE:small business
+NOTE:Rome
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Lambert;Jules
+UID:83
+FN:Lambert
+EMAIL;TYPE=internet,home:jules.lambert83@example.com
+TITLE:enterprise
+NOTE:Amsterdam
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Janssens;Sam
+UID:84
+FN:Janssens
+EMAIL;TYPE=internet,home:sam.janssens84@example.com
+TITLE:enterprise
+NOTE:Rome
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Maes;Anna
+UID:85
+FN:Maes
+EMAIL;TYPE=internet,home:anna.maes85@example.com
+TITLE:small business
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Jacobs;Greta
+UID:86
+FN:Jacobs
+EMAIL;TYPE=internet,home:greta.jacobs86@example.com
+TITLE:enterprise
+NOTE:Madrid
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Tess
+UID:87
+FN:Martin
+EMAIL;TYPE=internet,home:tess.martin87@example.com
+TITLE:consumer
+NOTE:Vienna
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Lambert;Jules
+UID:88
+FN:Lambert
+EMAIL;TYPE=internet,home:jules.lambert88@example.com
+TITLE:consumer
+NOTE:Amsterdam
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Dubois;Rosa
+UID:89
+FN:Dubois
+EMAIL;TYPE=internet,home:rosa.dubois89@example.com
+TITLE:consumer
+NOTE:Berlin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Muller;Rosa
+UID:90
+FN:Muller
+EMAIL;TYPE=internet,home:rosa.muller90@example.com
+TITLE:small business
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Lambert;Anna
+UID:91
+FN:Lambert
+EMAIL;TYPE=internet,home:anna.lambert91@example.com
+TITLE:small business
+NOTE:Zurich
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Smith;Rosa
+UID:92
+FN:Smith
+EMAIL;TYPE=internet,home:rosa.smith92@example.com
+TITLE:small business
+NOTE:Rome
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Claes;Pieter
+UID:93
+FN:Claes
+EMAIL;TYPE=internet,home:pieter.claes93@example.com
+TITLE:consumer
+NOTE:Amsterdam
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Claes;Tess
+UID:94
+FN:Claes
+EMAIL;TYPE=internet,home:tess.claes94@example.com
+TITLE:enterprise
+NOTE:Berlin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Martin;Bram
+UID:95
+FN:Martin
+EMAIL;TYPE=internet,home:bram.martin95@example.com
+TITLE:consumer
+NOTE:Dublin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Mertens;Bram
+UID:96
+FN:Mertens
+EMAIL;TYPE=internet,home:bram.mertens96@example.com
+TITLE:public sector
+NOTE:Lisbon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Muller;Hugo
+UID:97
+FN:Muller
+EMAIL;TYPE=internet,home:hugo.muller97@example.com
+TITLE:enterprise
+NOTE:Zurich
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Peeters;Bram
+UID:98
+FN:Peeters
+EMAIL;TYPE=internet,home:bram.peeters98@example.com
+TITLE:enterprise
+NOTE:Berlin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Smith;Sam
+UID:99
+FN:Smith
+EMAIL;TYPE=internet,home:sam.smith99@example.com
+TITLE:consumer
+NOTE:London
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+PRODID:ez-vcard 0.12.2
+N:Dubois;Sam
+UID:100
+FN:Dubois
+EMAIL;TYPE=internet,home:sam.dubois100@example.com
+TITLE:consumer
+NOTE:London
+END:VCARD

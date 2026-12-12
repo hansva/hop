@@ -1,0 +1,10 @@
+{
+  "engineRunConfiguration": {
+    "Local": {
+      "safe_mode": false
+    }
+  },
+  "description": "Local workflow engine (workflow executor benchmark)",
+  "defaultSelection": true,
+  "name": "local"
+}

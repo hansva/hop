@@ -1,0 +1,209 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment,sum_qty,cum_qty,cum_price,moving_price,rows,line_nr
+1,54,9,2020-02-28,RETURNED,13,497.69,0.0,Portugal,store,et lorem et consectetur amet aliqua nostrud,344,13,497.69,,38,1
+10,89,10,2024-10-31,NEW,1,239.88,0.0,Canada,partner,adipiscing elit eiusmod tempor,424,16,328.0133333333,328.0133333333,40,3
+100,51,34,2024-06-10,RETURNED,16,566.29,0.15,Italy,phone,dolore ut quis ut,344,149,585.9488235294,808.2533333333,38,17
+101,54,2,2021-01-20,DELIVERED,12,829.26,0.0,Portugal,partner,quis minim do,408,192,545.78,791.5566666667,38,17
+102,75,36,2020-10-21,SHIPPED,14,437.38,0.05,Australia,marketplace,lorem tempor quis nostrud sed,561,336,445.875862069,282.82,50,29
+103,76,29,2021-12-25,RETURNED,1,60.34,0.0,Poland,phone,ipsum dolor eiusmod,344,150,556.7483333333,531.19,38,18
+104,48,4,2021-07-18,RETURNED,7,71.8,0.1,Ireland,marketplace,ut incididunt dolore,344,157,531.2247368421,232.81,38,19
+105,63,19,2020-06-26,DELIVERED,3,821.96,0.1,Poland,store,enim lorem minim magna lorem do,408,195,561.1233333333,736.1233333333,38,18
+106,16,29,2024-02-13,NEW,11,693.28,0.0,Sweden,partner,amet et amet enim,424,187,507.605,558.8133333333,40,20
+107,96,9,2022-05-15,SHIPPED,15,478.01,0.0,Denmark,partner,ut ipsum elit tempor,561,351,446.947,372.27,50,30
+108,83,32,2022-03-02,RETURNED,18,721.35,0.0,Ireland,store,dolore elit consectetur tempor incididunt exercitation,344,175,540.731,284.4966666667,38,20
+109,50,1,2023-11-06,SHIPPED,12,633.4,0.15,Netherlands,store,eiusmod elit ad minim veniam,561,363,452.9616129032,516.2633333333,50,31
+11,19,21,2020-07-27,SHIPPED,15,600.61,0.1,Belgium,phone,elit veniam tempor sit minim,561,55,474.6,605.8,50,4
+110,98,36,2022-07-03,CANCELLED,7,661.46,0.1,Portugal,store,ad adipiscing adipiscing,2147484035,212,472.8004761905,589.8266666667,39,21
+111,96,18,2021-12-21,NEW,11,582.13,0.0,United Kingdom,web,consectetur ad aliqua exercitation incididunt labore,424,198,511.1538095238,612.5533333333,40,21
+112,42,22,2020-12-02,SHIPPED,8,165.31,0.0,Netherlands,web,enim ipsum amet sed amet ipsum minim,561,371,443.9725,425.5733333333,50,32
+113,17,48,2022-05-07,DELIVERED,13,420.9,0.05,Portugal,partner,adipiscing labore magna aliqua sed,408,208,553.7431578947,690.7066666667,38,19
+114,83,39,2020-03-31,CANCELLED,4,980.4,0.0,Belgium,phone,tempor dolore veniam incididunt,2147484035,216,495.8731818182,612.5133333333,39,22
+115,20,11,2023-03-12,SHIPPED,13,477.03,0.1,Denmark,store,nostrud tempor exercitation sed,561,384,444.9742424242,425.2466666667,50,33
+116,17,37,2023-10-31,SHIPPED,4,653.38,0.0,Portugal,marketplace,tempor ut labore enim dolore consectetur sit,561,388,451.1038235294,431.9066666667,50,34
+117,33,8,2020-06-02,RETURNED,6,965.85,0.05,Canada,store,adipiscing eiusmod enim do,344,181,560.9747619048,586.3333333333,38,21
+118,85,19,2020-05-14,NEW,6,372.59,0.0,Switzerland,partner,labore consectetur ipsum dolor elit labore,424,204,504.8554545455,549.3333333333,40,22
+119,51,4,2024-06-27,DELIVERED,1,373.59,0.1,Sweden,web,consectetur consectetur elit,408,209,544.7355,538.8166666667,38,20
+12,24,44,2023-11-05,RETURNED,5,181.91,0.15,Germany,store,aliqua tempor sit,344,24,349.9166666667,349.9166666667,38,3
+120,100,9,2024-03-01,DELIVERED,14,727.47,0.0,Belgium,partner,minim sed ad sit nostrud,408,223,553.4371428571,507.32,38,21
+121,87,35,2024-07-30,NEW,9,629.84,0.1,France,phone,magna ut enim,424,213,510.2895652174,528.1866666667,40,23
+122,23,24,2025-03-20,SHIPPED,18,960.39,0.0,Austria,store,sit lorem labore nostrud do,561,406,465.6548571429,696.9333333333,50,35
+123,6,18,2025-02-22,DELIVERED,11,67.51,0.0,Switzerland,partner,exercitation minim minim,408,234,531.3495454545,389.5233333333,38,22
+124,36,27,2024-11-03,SHIPPED,19,264.87,0.15,Austria,store,do et et adipiscing aliqua dolore amet,561,425,460.0775,626.2133333333,50,36
+125,4,35,2023-06-03,DELIVERED,5,942.49,0.05,Canada,phone,do ad labore lorem quis ipsum labore,408,239,549.2252173913,579.1566666667,38,23
+126,60,17,2023-06-14,CANCELLED,18,578.2,0.05,Brazil,partner,adipiscing elit sed,2147484035,234,499.4526086957,740.02,39,23
+127,24,48,2022-11-04,RETURNED,14,656.76,0.05,Sweden,phone,do dolor consectetur dolore amet sit elit et,344,195,565.3286363636,781.32,38,22
+128,13,28,2025-03-14,NEW,18,349.68,0.1,Norway,marketplace,dolore quis nostrud enim,424,231,503.5975,450.7033333333,40,24
+129,17,22,2024-12-18,SHIPPED,11,411.85,0.1,Denmark,partner,eiusmod sit sit,561,436,458.7740540541,545.7033333333,50,37
+13,4,48,2022-06-16,SHIPPED,9,536.19,0.0,Brazil,store,magna aliqua labore incididunt,561,64,486.918,686.3,50,5
+130,70,17,2022-10-04,RETURNED,15,379.09,0.1,Italy,partner,magna sed tempor do et sed ut labore,344,210,557.2313043478,667.2333333333,38,23
+131,43,5,2022-06-15,CANCELLED,6,720.78,0.0,Belgium,web,elit amet labore amet,2147484035,240,508.6745833333,759.7933333333,39,24
+132,75,20,2020-07-22,NEW,17,324.55,0.15,United States,web,elit do ipsum ut dolor magna ad adipiscing,424,248,496.4356,434.69,40,25
+133,40,1,2021-04-11,RETURNED,5,539.04,0.1,Japan,phone,consectetur ipsum incididunt minim,344,215,556.4733333333,524.9633333333,38,24
+134,49,33,2023-05-03,CANCELLED,2,539.12,0.1,Denmark,phone,nostrud lorem amet ipsum,2147484035,242,509.8924,612.7,39,25
+135,42,30,2020-07-21,NEW,11,412.01,0.05,Ireland,store,ipsum dolor dolore,424,259,493.1884615385,362.08,40,26
+136,32,4,2025-01-15,RETURNED,10,259.49,0.0,Switzerland,web,aliqua labore dolore,344,225,544.594,392.54,38,25
+137,34,1,2020-03-10,CANCELLED,17,127.32,0.15,Australia,store,eiusmod exercitation veniam,2147484035,259,495.1780769231,462.4066666667,39,26
+138,76,25,2022-04-05,NEW,19,623.72,0.1,Belgium,marketplace,labore dolor lorem minim elit,424,278,498.022962963,453.4266666667,40,27
+139,51,32,2020-12-24,SHIPPED,13,272.5,0.1,France,store,labore ipsum enim adipiscing tempor,561,449,453.8721052632,316.4066666667,50,38
+14,18,31,2020-07-25,NEW,8,346.22,0.1,Poland,web,incididunt enim ut consectetur nostrud,424,24,332.565,222.11,40,4
+140,15,46,2022-05-17,CANCELLED,2,446.78,0.0,Brazil,web,magna consectetur eiusmod elit lorem aliqua do,2147484035,261,493.3855555556,371.0733333333,39,27
+141,20,9,2022-10-06,CANCELLED,10,250.59,0.0,Poland,web,ipsum quis adipiscing enim,2147484035,271,484.7142857143,274.8966666667,39,28
+142,74,43,2025-01-20,RETURNED,14,746.43,0.1,Ireland,store,dolor et sed et,344,239,552.3569230769,514.9866666667,38,26
+143,28,34,2021-06-03,CANCELLED,1,82.55,0.0,Portugal,marketplace,adipiscing aliqua ad,2147484035,272,470.8465517241,259.9733333333,39,29
+144,62,1,2022-01-23,RETURNED,20,26.29,0.05,France,marketplace,ut veniam dolore,344,259,532.872962963,344.07,38,27
+145,49,33,2025-02-07,CANCELLED,6,3.1,0.0,Ireland,phone,tempor ipsum ut,2147484035,278,455.255,112.08,39,30
+146,71,48,2021-01-04,NEW,20,431.78,0.0,Belgium,partner,consectetur do ut sit,424,298,495.6571428571,489.17,40,28
+147,95,17,2023-04-14,NEW,16,466.87,0.0,Japan,store,do lorem ad amet,424,314,494.6644827586,507.4566666667,40,29
+148,8,21,2023-01-23,CANCELLED,10,787.0,0.0,Portugal,phone,minim magna ut labore magna exercitation sed,2147484035,288,465.9564516129,290.8833333333,39,31
+149,92,42,2025-02-02,SHIPPED,8,619.8,0.15,United States,store,ipsum veniam lorem,561,457,458.1266666667,434.7166666667,50,39
+15,98,49,2021-06-01,SHIPPED,1,851.42,0.05,Netherlands,phone,magna incididunt consectetur amet amet eiusmod,561,65,547.6683333333,662.74,50,6
+150,96,18,2023-04-23,DELIVERED,14,573.44,0.0,Germany,store,quis nostrud lorem nostrud,408,253,550.2341666667,527.8133333333,38,24
+151,22,42,2021-10-08,CANCELLED,17,434.28,0.0,France,store,et dolor dolor,2147484035,305,464.9665625,408.1266666667,39,32
+152,51,6,2023-02-28,DELIVERED,4,905.83,0.0,Portugal,phone,veniam amet tempor,408,257,564.458,807.2533333333,38,25
+153,71,18,2021-12-06,DELIVERED,6,330.47,0.15,Poland,marketplace,tempor et aliqua minim,408,263,555.4584615385,603.2466666667,38,26
+154,4,12,2021-12-08,NEW,15,508.27,0.05,Portugal,store,incididunt elit consectetur ut eiusmod sit,424,329,495.118,468.9733333333,40,30
+155,20,29,2024-10-20,SHIPPED,3,768.71,0.05,Ireland,partner,labore magna adipiscing dolore ut tempor,561,460,465.89125,553.67,50,40
+156,95,9,2021-08-31,NEW,20,40.61,0.0,Switzerland,marketplace,ut minim amet dolor ad elit nostrud elit,424,349,480.4564516129,338.5833333333,40,31
+157,59,43,2022-05-13,DELIVERED,5,807.31,0.05,Netherlands,web,labore sit magna consectetur eiusmod elit elit,408,268,564.7862962963,681.2033333333,38,27
+158,84,37,2023-04-25,RETURNED,7,983.12,0.0,Denmark,partner,do nostrud veniam veniam adipiscing,344,266,548.9532142857,585.28,38,28
+159,19,30,2023-02-08,RETURNED,2,30.71,0.0,Spain,store,veniam ad lorem labore,344,268,531.0827586207,346.7066666667,38,29
+16,56,44,2021-03-26,SHIPPED,12,648.06,0.0,Sweden,marketplace,exercitation elit nostrud adipiscing quis sed minim do,561,77,562.01,678.5566666667,50,7
+160,63,20,2022-05-06,NEW,8,839.17,0.0,Spain,marketplace,labore lorem tempor veniam,424,357,491.66625,462.6833333333,40,32
+161,47,43,2024-10-25,RETURNED,20,268.75,0.1,Spain,web,eiusmod sed sit lorem quis ipsum amet labore,344,288,522.3383333333,427.5266666667,38,30
+162,77,47,2021-07-20,SHIPPED,9,462.78,0.1,Austria,marketplace,elit enim sit sit aliqua,561,469,465.8153658537,617.0966666667,50,41
+163,75,12,2021-05-28,SHIPPED,7,284.43,0.15,Switzerland,web,labore et magna amet consectetur lorem,561,476,461.4966666667,505.3066666667,50,42
+164,80,21,2024-05-05,NEW,15,772.32,0.0,Poland,partner,lorem incididunt magna sed tempor dolor,424,372,500.1709090909,550.7,40,33
+165,54,27,2021-12-22,DELIVERED,2,384.73,0.1,Germany,web,sit adipiscing minim ad incididunt aliqua exercitation exercitation,408,270,558.3557142857,507.5033333333,38,28
+166,76,42,2020-04-27,NEW,14,382.06,0.0,Italy,web,labore nostrud dolor exercitation incididunt minim,424,386,496.6970588235,664.5166666667,40,34
+167,84,13,2021-01-20,DELIVERED,6,896.26,0.0,Australia,store,adipiscing ad magna,408,276,570.0075862069,696.1,38,29
+168,16,25,2021-09-15,SHIPPED,16,565.09,0.0,Poland,partner,eiusmod minim veniam dolor et sed veniam,561,492,463.9058139535,437.4333333333,50,43
+169,92,14,2021-08-06,CANCELLED,14,110.4,0.1,Austria,web,dolore exercitation do,2147484035,319,454.2221212121,443.8933333333,39,33
+17,8,48,2020-12-28,CANCELLED,3,602.8,0.05,United Kingdom,phone,dolor amet ad,2147484035,7,619.405,,39,2
+170,73,48,2022-09-20,DELIVERED,13,123.28,0.0,Japan,phone,et quis quis elit amet ut,408,289,555.1166666667,468.09,38,30
+171,82,3,2024-05-15,NEW,11,101.47,0.0,Spain,phone,ipsum ut dolore eiusmod,424,397,485.4048571429,418.6166666667,40,35
+172,43,34,2020-03-12,CANCELLED,16,871.21,0.0,Ireland,marketplace,elit amet nostrud eiusmod tempor et labore eiusmod,2147484035,335,466.4864705882,471.9633333333,39,34
+173,6,11,2023-07-06,DELIVERED,15,878.2,0.0,Belgium,web,do consectetur dolor enim,408,304,565.5387096774,632.58,38,31
+174,71,37,2023-02-26,NEW,5,442.45,0.15,Poland,web,veniam amet eiusmod magna sed,424,402,484.2116666667,308.66,40,36
+175,23,34,2022-02-10,SHIPPED,17,803.71,0.15,Denmark,marketplace,ut ad dolore eiusmod magna,561,509,471.6286363636,551.0766666667,50,44
+176,55,3,2024-07-03,RETURNED,10,643.49,0.1,Italy,partner,dolor enim nostrud sit sit sit sed,344,298,526.2464516129,314.3166666667,38,31
+177,8,38,2020-10-07,RETURNED,20,72.12,0.0,United States,partner,et tempor nostrud ut elit,344,318,512.055,328.12,38,32
+178,36,46,2023-04-04,CANCELLED,9,182.01,0.05,Germany,partner,et et et sed exercitation consectetur veniam enim,2147484035,344,458.3585714286,387.8733333333,39,35
+179,17,22,2025-06-16,CANCELLED,13,603.86,0.05,Australia,web,ut incididunt adipiscing adipiscing,2147484035,357,462.4002777778,552.36,39,36
+18,14,16,2021-04-08,SHIPPED,20,8.11,0.0,Japan,marketplace,lorem ut incididunt amet minim ad,561,97,492.7725,502.53,50,8
+180,6,20,2020-10-19,RETURNED,10,528.05,0.05,Netherlands,store,minim ipsum dolor minim eiusmod dolore incididunt,344,328,512.5396969697,414.5533333333,38,33
+181,5,44,2025-05-26,SHIPPED,16,623.99,0.0,Australia,web,eiusmod labore do,561,525,475.0144444444,664.2633333333,50,45
+182,1,39,2021-10-20,DELIVERED,14,639.45,0.1,Poland,web,quis eiusmod magna sed dolore,408,318,567.8484375,546.9766666667,38,32
+183,48,50,2020-04-24,DELIVERED,18,389.21,0.15,Ireland,phone,nostrud labore aliqua do quis ut nostrud,408,336,562.4351515152,635.62,38,33
+184,14,36,2020-03-25,SHIPPED,10,721.27,0.05,Canada,store,ad do elit elit labore lorem et dolore,561,535,480.367826087,716.3233333333,50,46
+185,65,17,2020-10-31,SHIPPED,6,342.67,0.0,Australia,phone,nostrud nostrud minim amet eiusmod do,561,541,477.4380851064,562.6433333333,50,47
+186,57,48,2023-06-26,RETURNED,2,897.34,0.15,Germany,partner,amet nostrud magna sit minim,344,330,523.8573529412,499.17,38,34
+187,53,4,2020-01-16,CANCELLED,13,560.88,0.05,Austria,marketplace,labore nostrud magna eiusmod ad tempor,2147484035,370,465.0618918919,448.9166666667,39,37
+188,22,28,2023-08-31,RETURNED,9,22.73,0.15,Germany,partner,adipiscing consectetur tempor,344,339,509.5394285714,482.7066666667,38,35
+189,90,22,2024-01-22,RETURNED,1,257.69,0.0,France,phone,lorem ad magna veniam minim magna sed ipsum,344,340,502.5436111111,392.5866666667,38,36
+19,69,17,2022-12-19,NEW,19,583.36,0.15,Canada,partner,ipsum amet labore,424,43,382.724,389.82,40,5
+190,35,39,2021-12-23,SHIPPED,19,6.66,0.0,Belgium,web,enim lorem aliqua et incididunt labore,561,560,467.6302083333,356.8666666667,50,48
+191,95,2,2024-10-18,DELIVERED,9,810.79,0.05,Germany,web,ipsum nostrud dolore exercitation eiusmod ad et,408,345,569.7397058824,613.15,38,34
+192,20,23,2020-06-05,SHIPPED,4,668.55,0.15,France,web,lorem ipsum tempor labore dolor minim lorem,561,564,471.7306122449,339.2933333333,50,49
+193,83,9,2022-10-30,CANCELLED,18,640.75,0.0,Brazil,web,sed ut aliqua labore ad veniam quis,2147484035,388,469.6852631579,601.83,39,38
+194,26,33,2024-08-03,DELIVERED,14,233.66,0.0,Sweden,web,tempor quis et minim magna et,408,359,560.1374285714,477.8866666667,38,35
+195,81,31,2022-07-29,DELIVERED,20,931.85,0.15,Belgium,store,ipsum aliqua sit quis,408,379,570.4627777778,658.7666666667,38,36
+196,54,34,2024-10-14,RETURNED,3,508.83,0.0,Australia,store,quis ut et adipiscing,344,343,502.7135135135,263.0833333333,38,37
+197,18,28,2021-04-23,DELIVERED,10,128.69,0.15,Sweden,partner,ut et sit sit tempor minim tempor,408,389,558.522972973,431.4,38,37
+198,33,22,2021-01-06,NEW,12,734.56,0.15,Spain,marketplace,ipsum ipsum dolore do ut consectetur sit sed,424,414,490.9778378378,426.16,40,37
+199,28,17,2023-06-07,NEW,3,752.09,0.1,Austria,marketplace,aliqua et labore eiusmod ad,424,417,497.8492105263,643.0333333333,40,38
+2,87,31,2020-09-02,NEW,5,663.93,0.0,United States,phone,consectetur veniam elit,424,5,663.93,,40,1
+20,26,20,2025-05-16,DELIVERED,9,268.77,0.15,Austria,partner,dolore lorem elit sed ut,408,19,244.825,,38,2
+200,40,27,2021-02-10,DELIVERED,19,189.62,0.0,United States,partner,lorem dolor labore dolor nostrud,408,408,548.815,416.72,38,38
+21,84,8,2023-03-31,CANCELLED,15,30.82,0.0,Belgium,phone,elit tempor labore labore ipsum,2147484035,22,423.21,423.21,39,3
+22,41,32,2022-02-02,CANCELLED,11,182.31,0.0,Germany,phone,do labore lorem lorem sed aliqua dolor,2147484035,33,362.985,271.9766666667,39,4
+23,96,25,2020-08-30,SHIPPED,9,688.18,0.0,Japan,store,sit consectetur sed,561,106,514.4844444444,448.1166666667,50,9
+24,68,19,2023-08-03,NEW,3,691.34,0.05,Ireland,web,magna ipsum elit elit labore elit magna labore,424,46,434.16,540.3066666667,40,6
+25,36,26,2021-09-08,NEW,17,261.61,0.1,France,store,adipiscing amet veniam tempor adipiscing tempor,424,63,409.51,512.1033333333,40,7
+26,44,1,2023-04-15,DELIVERED,7,241.81,0.05,Ireland,store,aliqua eiusmod sit elit magna,408,26,243.82,243.82,38,3
+27,2,29,2020-06-24,CANCELLED,4,14.1,0.1,Denmark,partner,magna exercitation lorem labore elit,2147484035,37,293.208,75.7433333333,39,5
+28,44,23,2024-08-09,DELIVERED,14,307.91,0.05,France,marketplace,do labore et et,408,40,259.8425,272.83,38,4
+29,41,47,2024-08-05,CANCELLED,15,101.19,0.15,Sweden,web,consectetur minim minim et ut ad quis dolore,2147484035,52,261.205,99.2,39,6
+3,89,37,2023-09-30,SHIPPED,15,81.0,0.0,Norway,web,consectetur dolore eiusmod minim tempor,561,15,81.0,,50,1
+30,33,38,2024-07-13,NEW,12,782.6,0.0,United Kingdom,phone,elit nostrud enim labore sed ut,424,75,456.14625,578.5166666667,40,8
+31,64,8,2023-05-09,NEW,9,40.54,0.0,Brazil,partner,nostrud sed veniam ad do tempor,424,84,409.9677777778,361.5833333333,40,9
+32,67,31,2024-08-07,SHIPPED,18,581.82,0.15,France,web,minim exercitation lorem dolor veniam enim,561,124,521.218,426.0366666667,50,10
+33,5,32,2023-12-11,SHIPPED,12,300.14,0.0,Austria,web,ipsum consectetur tempor ut,561,136,501.12,523.38,50,11
+34,34,34,2021-10-09,RETURNED,3,367.45,0.05,Italy,marketplace,ipsum veniam sit amet enim tempor,344,27,354.3,306.5033333333,38,4
+35,45,18,2021-06-30,NEW,2,472.63,0.0,Canada,phone,consectetur eiusmod nostrud lorem sit nostrud,424,86,416.234,431.9233333333,40,10
+36,53,16,2024-02-20,SHIPPED,15,335.76,0.0,Ireland,web,enim dolor nostrud ad,561,151,487.34,405.9066666667,50,12
+37,63,12,2023-10-28,NEW,19,541.1,0.0,Brazil,marketplace,sit ad exercitation lorem labore magna,424,105,427.5854545455,351.4233333333,40,11
+38,92,22,2021-06-29,NEW,9,771.17,0.0,Sweden,partner,et quis incididunt nostrud ipsum,424,114,456.2175,594.9666666667,40,12
+39,84,30,2022-01-11,RETURNED,17,888.31,0.0,Japan,web,lorem lorem ipsum,344,44,461.102,479.2233333333,38,5
+4,78,26,2022-04-06,DELIVERED,10,220.88,0.0,Australia,marketplace,sed labore dolor exercitation quis et,408,10,220.88,,38,1
+40,35,8,2021-05-29,SHIPPED,4,546.08,0.05,United States,store,veniam sit labore veniam incididunt eiusmod ut lorem,561,155,491.8584615385,393.9933333333,50,13
+41,70,45,2021-01-25,DELIVERED,1,388.34,0.0,United Kingdom,marketplace,eiusmod minim et exercitation dolore eiusmod magna,408,41,285.542,312.6866666667,38,5
+42,29,9,2020-03-28,DELIVERED,20,957.9,0.0,France,web,sed sed consectetur labore,408,61,397.6016666667,551.3833333333,38,6
+43,57,42,2021-08-20,NEW,5,646.19,0.0,United Kingdom,phone,exercitation et sed veniam sit tempor nostrud consectetur,424,119,470.8307692308,652.82,40,13
+44,44,43,2023-04-23,CANCELLED,1,356.31,0.05,Sweden,marketplace,et lorem tempor sit nostrud et,2147484035,53,274.7914285714,157.2,39,7
+45,71,4,2020-08-16,NEW,6,759.07,0.1,Germany,phone,eiusmod ipsum sit ipsum consectetur dolor consectetur,424,125,491.4192857143,725.4766666667,40,14
+46,61,21,2020-07-07,SHIPPED,11,866.89,0.0,Norway,phone,exercitation labore exercitation quis enim sit,561,166,518.6464285714,582.91,50,14
+47,37,3,2020-03-05,DELIVERED,10,864.53,0.0,Brazil,marketplace,sed do quis ipsum et incididunt veniam enim,408,71,464.3057142857,736.9233333333,38,7
+48,41,45,2024-03-19,SHIPPED,7,447.53,0.1,Sweden,marketplace,labore magna dolor sed enim tempor labore,561,173,513.9053333333,620.1666666667,50,15
+49,51,37,2024-03-13,CANCELLED,13,868.59,0.0,Australia,phone,dolor lorem enim sit aliqua exercitation elit ad,2147484035,66,349.01625,442.03,39,8
+5,33,11,2025-06-21,RETURNED,6,370.15,0.05,Portugal,web,quis incididunt ut,344,19,433.92,,38,2
+50,83,34,2020-05-23,CANCELLED,4,56.43,0.1,Belgium,partner,amet lorem nostrud,2147484035,70,316.5066666667,427.11,39,9
+51,19,35,2020-01-10,SHIPPED,10,403.27,0.05,Belgium,partner,lorem ut do ut,561,183,506.990625,572.5633333333,50,16
+52,85,31,2024-12-26,DELIVERED,10,672.68,0.0,Ireland,marketplace,magna elit lorem elit aliqua tempor ipsum ut,408,81,490.3525,831.7033333333,38,8
+53,59,16,2023-07-01,SHIPPED,16,52.01,0.15,Ireland,marketplace,magna veniam ipsum amet,561,199,480.2270588235,300.9366666667,50,17
+54,20,21,2021-03-01,NEW,18,261.36,0.1,Germany,phone,exercitation aliqua do do aliqua aliqua exercitation elit,424,143,476.082,555.54,40,15
+55,29,1,2020-06-17,SHIPPED,20,237.13,0.0,Ireland,web,dolor sit quis eiusmod lorem,561,219,466.7216666667,230.8033333333,50,18
+56,96,3,2021-01-12,CANCELLED,11,120.74,0.0,Netherlands,marketplace,do enim lorem dolor elit incididunt dolore,2147484035,81,296.93,348.5866666667,39,10
+57,16,40,2023-06-05,NEW,18,544.93,0.0,Canada,partner,do sed enim nostrud amet tempor sed,424,161,480.385,521.7866666667,40,16
+58,22,19,2023-09-18,DELIVERED,10,201.16,0.05,Italy,phone,labore exercitation do adipiscing enim,408,91,458.22,579.4566666667,38,9
+59,86,26,2024-08-04,CANCELLED,4,712.86,0.1,Australia,partner,enim exercitation labore,2147484035,85,334.7418181818,296.6766666667,39,11
+6,86,30,2022-08-24,SHIPPED,16,294.69,0.0,Australia,partner,magna ut elit elit tempor veniam,561,31,187.845,,50,2
+60,99,35,2022-10-25,CANCELLED,17,803.31,0.05,Ireland,store,minim adipiscing veniam quis ipsum enim consectetur enim,2147484035,102,373.7891666667,545.6366666667,39,12
+61,73,33,2020-10-09,SHIPPED,2,19.33,0.0,Belgium,marketplace,consectetur tempor et sed magna elit,561,221,443.1747368421,102.8233333333,50,19
+62,83,8,2021-02-26,RETURNED,3,540.92,0.05,Belgium,marketplace,eiusmod consectetur ut dolore elit,344,47,474.405,598.8933333333,38,6
+63,100,7,2020-11-03,SHIPPED,17,435.8,0.15,United States,phone,elit consectetur quis incididunt,561,238,442.806,230.7533333333,50,20
+64,76,3,2023-04-04,SHIPPED,12,851.41,0.0,Denmark,store,eiusmod lorem ipsum sed do sed et do,561,250,462.2633333333,435.5133333333,50,21
+65,76,42,2021-05-20,RETURNED,11,512.16,0.15,Australia,web,enim quis eiusmod sed,344,58,479.7985714286,647.13,38,7
+66,58,23,2022-10-20,RETURNED,16,903.54,0.05,Australia,web,dolore lorem sit dolore tempor aliqua,344,74,532.76625,652.2066666667,38,8
+67,47,36,2024-05-22,SHIPPED,9,791.14,0.05,Canada,phone,magna consectetur do,561,259,477.2122727273,692.7833333333,50,22
+68,43,9,2023-05-09,SHIPPED,5,239.79,0.1,Belgium,web,ut veniam ipsum ad sed,561,264,466.8895652174,627.4466666667,50,23
+69,10,50,2023-11-01,DELIVERED,9,426.26,0.15,Switzerland,marketplace,dolore dolor veniam,408,100,455.024,433.3666666667,38,10
+7,28,34,2022-02-22,NEW,10,80.23,0.1,Spain,web,lorem quis lorem quis magna ut,424,15,372.08,,40,2
+70,51,30,2024-11-16,SHIPPED,13,702.25,0.15,Norway,partner,tempor lorem ipsum sit enim tempor dolor,561,277,476.69625,577.7266666667,50,24
+71,10,48,2024-09-03,CANCELLED,6,946.63,0.05,Spain,web,sed sed enim dolore dolor exercitation adipiscing sed,2147484035,108,417.8538461538,820.9333333333,39,13
+72,43,26,2022-01-29,DELIVERED,18,879.87,0.0,Belgium,partner,aliqua ipsum minim sit dolore,408,118,493.6463636364,502.43,38,11
+73,62,35,2025-04-17,RETURNED,14,214.5,0.15,Germany,web,ut ut elit elit incididunt ut ad aliqua,344,88,497.4033333333,543.4,38,9
+74,52,46,2022-09-02,RETURNED,1,693.81,0.0,Australia,web,elit incididunt ipsum et,344,89,517.044,603.95,38,10
+75,23,20,2022-09-13,CANCELLED,19,180.9,0.0,Sweden,web,minim consectetur ut magna,2147484035,127,400.9285714286,643.6133333333,39,14
+76,51,41,2020-04-10,CANCELLED,11,905.21,0.0,France,marketplace,nostrud quis veniam dolore ipsum labore ad amet,2147484035,138,434.5473333333,677.58,39,15
+77,20,35,2022-06-07,RETURNED,18,560.9,0.0,Belgium,web,aliqua tempor sit dolor minim sed,344,107,521.0309090909,489.7366666667,38,11
+78,98,47,2024-11-29,RETURNED,1,586.09,0.0,Sweden,partner,ad dolor dolor ad,344,108,526.4525,613.6,38,12
+79,20,20,2024-03-03,NEW,8,789.5,0.0,Japan,web,adipiscing do labore veniam incididunt nostrud,424,169,498.5682352941,531.93,40,17
+8,77,43,2023-03-28,SHIPPED,9,922.1,0.05,Ireland,store,tempor elit consectetur exercitation ut exercitation,561,40,432.5966666667,432.5966666667,50,3
+80,23,25,2022-11-23,CANCELLED,5,643.46,0.0,Canada,store,ad magna ut incididunt quis sit,2147484035,143,447.604375,576.5233333333,39,16
+81,3,38,2024-12-05,DELIVERED,15,845.85,0.0,Austria,phone,sed ut incididunt,408,133,522.9966666667,717.3266666667,38,12
+82,23,25,2025-04-02,RETURNED,8,536.32,0.0,Austria,partner,adipiscing sit sit,344,116,527.2115384615,561.1033333333,38,13
+83,73,45,2023-10-13,DELIVERED,7,615.55,0.0,France,marketplace,enim quis enim labore lorem adipiscing sit minim,408,140,530.1161538462,780.4233333333,38,13
+84,23,14,2021-04-05,SHIPPED,17,54.72,0.0,United States,marketplace,aliqua magna et minim ad,561,294,459.8172,332.2533333333,50,25
+85,54,14,2024-10-19,CANCELLED,17,178.34,0.0,Portugal,partner,veniam ad amet,2147484035,160,431.7652941176,575.67,39,17
+86,59,13,2023-07-26,CANCELLED,19,819.32,0.15,Ireland,store,amet ut eiusmod,2147484035,179,453.2961111111,547.04,39,18
+87,23,11,2020-10-01,NEW,2,420.91,0.1,Spain,phone,eiusmod tempor consectetur,424,171,494.2538888889,585.1133333333,40,18
+88,49,1,2020-01-11,SHIPPED,8,586.51,0.05,Canada,marketplace,labore ut eiusmod dolor ipsum sit aliqua,561,302,464.69,447.8266666667,50,26
+89,64,18,2022-08-20,SHIPPED,4,209.66,0.15,France,marketplace,et amet do exercitation ipsum,561,306,455.2444444444,283.63,50,27
+9,65,1,2022-10-31,CANCELLED,4,636.01,0.1,Italy,partner,minim do sit magna magna,2147484035,4,636.01,,39,1
+90,5,21,2020-12-28,RETURNED,3,682.62,0.05,Netherlands,partner,labore elit amet adipiscing,344,119,538.3121428571,601.6766666667,38,14
+900001,,,,,,,,,,,3,,,,2,1
+900002,1,1,2020-01-01,NEW,0,0.0,0.0,Netherlands,web,,424,417,485.0838461538,495.55,40,39
+900003,2,2,1970-01-01,SHIPPED,-3,-12.5,-0.1,België,store,ünïcödé çømment ✓,561,561,462.046,220.9033333333,50,50
+900004,3,3,2099-12-31,CANCELLED,2147483647,99999999.99,1.0,,phone,  leading and trailing,2147484035,2147484035,2564560.205897436,33333733.87333333,39,39
+900005,4,4,2000-02-29,RETURNED,1,0.01,0.5,United States,,x,344,344,489.4844736842,255.51,38,38
+900006,5,5,2024-06-15,new,7,1.005,0.333,netherlands,WEB,mixed CASE status,7,7,1.005,,1,1
+900007,6,6,2024-06-15,NEW,7,1.005,0.333,Netherlands,web,duplicate of 900002 apart from id,424,424,472.981875,251.0316666667,40,40
+900008,7,,2021-03-14,,3,3.14,,Poland,marketplace,missing product status discount,3,3,3.14,,2,2
+91,44,26,2020-08-19,RETURNED,7,891.53,0.0,Austria,store,enim labore labore labore incididunt amet,344,126,561.86,703.49,38,15
+92,83,41,2023-09-02,DELIVERED,12,12.08,0.15,Norway,web,dolore ut adipiscing aliqua eiusmod nostrud consectetur,408,152,493.1135714286,491.16,38,14
+93,15,19,2021-05-22,CANCELLED,20,912.34,0.0,Brazil,phone,ad dolore minim tempor,2147484035,199,477.4563157895,636.6666666667,39,19
+94,39,7,2021-06-25,RETURNED,7,966.94,0.05,France,partner,lorem eiusmod adipiscing,344,133,587.1775,847.03,38,16
+95,78,48,2021-12-18,NEW,5,562.25,0.05,Belgium,web,ad exercitation do adipiscing elit exercitation consectetur et,424,176,497.8326315789,590.8866666667,40,19
+96,59,20,2022-05-15,DELIVERED,19,988.26,0.05,Canada,store,nostrud exercitation exercitation sed et,408,171,526.1233333333,538.63,38,15
+97,46,1,2024-08-29,CANCELLED,6,195.68,0.0,Belgium,web,tempor exercitation tempor magna sed ut elit,2147484035,205,463.3675,642.4466666667,39,20
+98,52,19,2020-07-04,SHIPPED,16,201.42,0.0,Ireland,phone,sit aliqua amet quis adipiscing minim,561,322,446.1792857143,332.53,50,28
+99,84,8,2021-11-08,DELIVERED,9,557.15,0.05,Belgium,marketplace,labore quis tempor magna,408,180,528.0625,519.1633333333,38,16

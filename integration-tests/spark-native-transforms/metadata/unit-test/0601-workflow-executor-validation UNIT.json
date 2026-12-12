@@ -1,0 +1,21 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [],
+      "field_order": [],
+      "data_set_name": "0601-workflow-executor-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0601-workflow-executor-validation UNIT",
+  "description": "Workflow executor: run a start-success workflow for every 1,000 orders (orders_200k.csv: 200 executions) (benchmark B601): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0601-workflow-executor-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

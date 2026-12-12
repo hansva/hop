@@ -1,0 +1,43 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "content",
+          "data_set_field": "content"
+        },
+        {
+          "transform_field": "short_filename",
+          "data_set_field": "short_filename"
+        },
+        {
+          "transform_field": "prefix",
+          "data_set_field": "prefix"
+        },
+        {
+          "transform_field": "filename",
+          "data_set_field": "filename"
+        }
+      ],
+      "field_order": [
+        "content",
+        "short_filename",
+        "prefix",
+        "filename"
+      ],
+      "data_set_name": "0362-binary-file-output-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0362-binary-file-output-validation UNIT",
+  "description": "Binary file output: write 100,000 binary contents to one file each (benchmark B362): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0362-binary-file-output-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

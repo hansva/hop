@@ -1,0 +1,32 @@
+{
+  "base_filename": "0001-generate-rows-leaf-0-golden.csv",
+  "name": "0001-generate-rows-leaf-0-golden",
+  "description": "Golden rows of leaf 'discard' of 0001-generate-rows on the local engine (200 rows)",
+  "dataset_fields": [
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "label",
+      "field_format": ""
+    },
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "amount",
+      "field_format": ""
+    },
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "qty",
+      "field_format": ""
+    }
+  ],
+  "folder_name": ""
+}

@@ -1,0 +1,16 @@
+{
+  "base_filename": "0365-fake-data-leaf-0-golden.csv",
+  "name": "0365-fake-data-leaf-0-golden",
+  "description": "Golden rows of leaf 'discard' of 0365-fake-data on the local engine (200 rows), without city, email, first_name, last_name, street",
+  "dataset_fields": [
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "id",
+      "field_format": ""
+    }
+  ],
+  "folder_name": ""
+}

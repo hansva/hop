@@ -1,0 +1,12 @@
+charset,delimiter,enclosure,field_count,skip_header_lines,skip_footer_lines,header_line_present,name,type,length,precision,mask,decimal_symbol,grouping_symbol
+UTF-8,;,,11,0,0,Y,channel,String,11,,,.,","
+UTF-8,;,,11,0,0,Y,comment,String,67,,,.,","
+UTF-8,;,,11,0,0,Y,country,String,14,,,.,","
+UTF-8,;,,11,0,0,Y,customer_id,Integer,15,0,#,.,","
+UTF-8,;,,11,0,0,Y,discount,Number,15,3,#.000,.,","
+UTF-8,;,,11,0,0,Y,order_date,String,10,,,.,","
+UTF-8,;,,11,0,0,Y,order_id,Integer,15,0,#,.,","
+UTF-8,;,,11,0,0,Y,product_id,Integer,15,0,#,.,","
+UTF-8,;,,11,0,0,Y,quantity,Integer,15,0,#,.,","
+UTF-8,;,,11,0,0,Y,status,String,9,,,.,","
+UTF-8,;,,11,0,0,Y,unit_price,Number,15,3,#.000,.,","

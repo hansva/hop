@@ -1,0 +1,12 @@
+Position,Fieldname,Comments,Type,Length,Precision,FormatMask,Origin,RowCount
+1,order_id,,Integer,-1,0,,read,208
+10,channel,,String,-1,-1,,read,208
+11,comment,,String,-1,-1,,read,208
+2,customer_id,,Integer,-1,0,,read,208
+3,product_id,,Integer,-1,0,,read,208
+4,order_date,,Date,-1,-1,yyyy-MM-dd,read,208
+5,status,,String,-1,-1,,read,208
+6,quantity,,Integer,-1,0,,read,208
+7,unit_price,,Number,-1,-1,,read,208
+8,discount,,Number,-1,-1,,read,208
+9,country,,String,-1,-1,,read,208

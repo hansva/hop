@@ -4,10 +4,13 @@
       "sparkMaster": "local[4]",
       "sparkAppName": "hop-it-spark-native",
       "sparkConfigs": "spark.ui.enabled=false\nspark.driver.host=localhost\nspark.sql.shuffle.partitions=4\nspark.default.parallelism=4",
-      "fatJar": ""
+      "fatJar": "",
+      "source_partitions": "4",
+      "fuse_generic_transforms": true,
+      "internal_row_conversion": true
     }
   },
   "configurationVariables": [],
   "name": "local",
-  "description": "The native Spark engine on local[4]: sources run as one partition, native shuffles (Sort rows, Memory Group By ...) spread the rows over 4"
+  "description": "HOP_IT_ENGINE=spark-native: the native Spark engine on local[4], every source spread over 4 partitions"
 }

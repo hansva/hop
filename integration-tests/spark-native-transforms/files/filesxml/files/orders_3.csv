@@ -1,0 +1,21 @@
+order_id;customer_id;product_id;order_date;status;quantity;unit_price;discount;country;channel;comment
+61;73;33;2020-10-09;SHIPPED;2;19.33;0.0;Belgium;marketplace;consectetur tempor et sed magna elit
+62;83;8;2021-02-26;RETURNED;3;540.92;0.05;Belgium;marketplace;eiusmod consectetur ut dolore elit
+63;100;7;2020-11-03;SHIPPED;17;435.8;0.15;United States;phone;elit consectetur quis incididunt
+64;76;3;2023-04-04;SHIPPED;12;851.41;0.0;Denmark;store;eiusmod lorem ipsum sed do sed et do
+65;76;42;2021-05-20;RETURNED;11;512.16;0.15;Australia;web;enim quis eiusmod sed
+66;58;23;2022-10-20;RETURNED;16;903.54;0.05;Australia;web;dolore lorem sit dolore tempor aliqua
+67;47;36;2024-05-22;SHIPPED;9;791.14;0.05;Canada;phone;magna consectetur do
+68;43;9;2023-05-09;SHIPPED;5;239.79;0.1;Belgium;web;ut veniam ipsum ad sed
+69;10;50;2023-11-01;DELIVERED;9;426.26;0.15;Switzerland;marketplace;dolore dolor veniam
+70;51;30;2024-11-16;SHIPPED;13;702.25;0.15;Norway;partner;tempor lorem ipsum sit enim tempor dolor
+71;10;48;2024-09-03;CANCELLED;6;946.63;0.05;Spain;web;sed sed enim dolore dolor exercitation adipiscing sed
+72;43;26;2022-01-29;DELIVERED;18;879.87;0.0;Belgium;partner;aliqua ipsum minim sit dolore
+73;62;35;2025-04-17;RETURNED;14;214.5;0.15;Germany;web;ut ut elit elit incididunt ut ad aliqua
+74;52;46;2022-09-02;RETURNED;1;693.81;0.0;Australia;web;elit incididunt ipsum et
+75;23;20;2022-09-13;CANCELLED;19;180.9;0.0;Sweden;web;minim consectetur ut magna
+76;51;41;2020-04-10;CANCELLED;11;905.21;0.0;France;marketplace;nostrud quis veniam dolore ipsum labore ad amet
+77;20;35;2022-06-07;RETURNED;18;560.9;0.0;Belgium;web;aliqua tempor sit dolor minim sed
+78;98;47;2024-11-29;RETURNED;1;586.09;0.0;Sweden;partner;ad dolor dolor ad
+79;20;20;2024-03-03;NEW;8;789.5;0.0;Japan;web;adipiscing do labore veniam incididunt nostrud
+80;23;25;2022-11-23;CANCELLED;5;643.46;0.0;Canada;store;ad magna ut incididunt quis sit

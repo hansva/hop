@@ -1,0 +1,2 @@
+sum_qty,avg_price,avg_qty,median_price,p90_price,min_country,max_qty,count_discount,countries,first_country,last_country,first_comment,last_comment,cum_qty,cum_price,stddev_price,channels,distinct_countries,rows,stddev_s_price,p75_rank_price,channels_crlf,distinct_channels,moving_price
+,,,NaN,NaN,,,0,,,,,,,,,,,0,,,,,

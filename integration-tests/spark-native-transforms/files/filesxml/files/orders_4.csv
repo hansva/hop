@@ -1,0 +1,21 @@
+order_id;customer_id;product_id;order_date;status;quantity;unit_price;discount;country;channel;comment
+81;3;38;2024-12-05;DELIVERED;15;845.85;0.0;Austria;phone;sed ut incididunt
+82;23;25;2025-04-02;RETURNED;8;536.32;0.0;Austria;partner;adipiscing sit sit
+83;73;45;2023-10-13;DELIVERED;7;615.55;0.0;France;marketplace;enim quis enim labore lorem adipiscing sit minim
+84;23;14;2021-04-05;SHIPPED;17;54.72;0.0;United States;marketplace;aliqua magna et minim ad
+85;54;14;2024-10-19;CANCELLED;17;178.34;0.0;Portugal;partner;veniam ad amet
+86;59;13;2023-07-26;CANCELLED;19;819.32;0.15;Ireland;store;amet ut eiusmod
+87;23;11;2020-10-01;NEW;2;420.91;0.1;Spain;phone;eiusmod tempor consectetur
+88;49;1;2020-01-11;SHIPPED;8;586.51;0.05;Canada;marketplace;labore ut eiusmod dolor ipsum sit aliqua
+89;64;18;2022-08-20;SHIPPED;4;209.66;0.15;France;marketplace;et amet do exercitation ipsum
+90;5;21;2020-12-28;RETURNED;3;682.62;0.05;Netherlands;partner;labore elit amet adipiscing
+91;44;26;2020-08-19;RETURNED;7;891.53;0.0;Austria;store;enim labore labore labore incididunt amet
+92;83;41;2023-09-02;DELIVERED;12;12.08;0.15;Norway;web;dolore ut adipiscing aliqua eiusmod nostrud consectetur
+93;15;19;2021-05-22;CANCELLED;20;912.34;0.0;Brazil;phone;ad dolore minim tempor
+94;39;7;2021-06-25;RETURNED;7;966.94;0.05;France;partner;lorem eiusmod adipiscing
+95;78;48;2021-12-18;NEW;5;562.25;0.05;Belgium;web;ad exercitation do adipiscing elit exercitation consectetur et
+96;59;20;2022-05-15;DELIVERED;19;988.26;0.05;Canada;store;nostrud exercitation exercitation sed et
+97;46;1;2024-08-29;CANCELLED;6;195.68;0.0;Belgium;web;tempor exercitation tempor magna sed ut elit
+98;52;19;2020-07-04;SHIPPED;16;201.42;0.0;Ireland;phone;sit aliqua amet quis adipiscing minim
+99;84;8;2021-11-08;DELIVERED;9;557.15;0.05;Belgium;marketplace;labore quis tempor magna
+100;51;34;2024-06-10;RETURNED;16;566.29;0.15;Italy;phone;dolore ut quis ut

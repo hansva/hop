@@ -1,0 +1,38 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "parent_id",
+          "data_set_field": "parent_id"
+        },
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "distance",
+          "data_set_field": "distance"
+        }
+      ],
+      "field_order": [
+        "parent_id",
+        "customer_id",
+        "distance"
+      ],
+      "data_set_name": "0161-closure-generator-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0161-closure-generator-validation UNIT",
+  "description": "Closure generator: ancestor table of a 10-way customer tree (rows/s counts the 2.9M ancestor rows written) (benchmark B161): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0161-closure-generator-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

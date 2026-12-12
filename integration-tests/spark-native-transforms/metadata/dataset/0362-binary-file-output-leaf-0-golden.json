@@ -1,0 +1,40 @@
+{
+  "base_filename": "0362-binary-file-output-leaf-0-golden.csv",
+  "name": "0362-binary-file-output-leaf-0-golden",
+  "description": "Golden rows of leaf 'write files' of 0362-binary-file-output on the local engine (220 rows)",
+  "dataset_fields": [
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "content",
+      "field_format": ""
+    },
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "short_filename",
+      "field_format": ""
+    },
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "prefix",
+      "field_format": ""
+    },
+    {
+      "field_comment": "",
+      "field_length": -1,
+      "field_type": 2,
+      "field_precision": -1,
+      "field_name": "filename",
+      "field_format": ""
+    }
+  ],
+  "folder_name": ""
+}

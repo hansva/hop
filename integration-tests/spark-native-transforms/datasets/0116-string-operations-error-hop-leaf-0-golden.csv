@@ -1,0 +1,209 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment,country_upper,comment_title,channel_padded
+1,54,9,2020-02-28,RETURNED,13,497.69,0.0,Portugal,store,et lorem et consectetur amet aliqua nostrud,PORTUGAL,Et Lorem Et Consectetur Amet Aliqua Nostrud,_______store
+10,89,10,2024-10-31,NEW,1,239.88,0.0,Canada,partner,adipiscing elit eiusmod tempor,CANADA,Adipiscing Elit Eiusmod Tempor,_____partner
+100,51,34,2024-06-10,RETURNED,16,566.29,0.15,Italy,phone,dolore ut quis ut,ITALY,Dolore Ut Quis Ut,_______phone
+101,54,2,2021-01-20,DELIVERED,12,829.26,0.0,Portugal,partner,quis minim do,PORTUGAL,Quis Minim Do,_____partner
+102,75,36,2020-10-21,SHIPPED,14,437.38,0.05,Australia,marketplace,lorem tempor quis nostrud sed,AUSTRALIA,Lorem Tempor Quis Nostrud Sed,_marketplace
+103,76,29,2021-12-25,RETURNED,1,60.34,0.0,Poland,phone,ipsum dolor eiusmod,POLAND,Ipsum Dolor Eiusmod,_______phone
+104,48,4,2021-07-18,RETURNED,7,71.8,0.1,Ireland,marketplace,ut incididunt dolore,IRELAND,Ut Incididunt Dolore,_marketplace
+105,63,19,2020-06-26,DELIVERED,3,821.96,0.1,Poland,store,enim lorem minim magna lorem do,POLAND,Enim Lorem Minim Magna Lorem Do,_______store
+106,16,29,2024-02-13,NEW,11,693.28,0.0,Sweden,partner,amet et amet enim,SWEDEN,Amet Et Amet Enim,_____partner
+107,96,9,2022-05-15,SHIPPED,15,478.01,0.0,Denmark,partner,ut ipsum elit tempor,DENMARK,Ut Ipsum Elit Tempor,_____partner
+108,83,32,2022-03-02,RETURNED,18,721.35,0.0,Ireland,store,dolore elit consectetur tempor incididunt exercitation,IRELAND,Dolore Elit Consectetur Tempor Incididunt Exercitation,_______store
+109,50,1,2023-11-06,SHIPPED,12,633.4,0.15,Netherlands,store,eiusmod elit ad minim veniam,NETHERLANDS,Eiusmod Elit Ad Minim Veniam,_______store
+11,19,21,2020-07-27,SHIPPED,15,600.61,0.1,Belgium,phone,elit veniam tempor sit minim,BELGIUM,Elit Veniam Tempor Sit Minim,_______phone
+110,98,36,2022-07-03,CANCELLED,7,661.46,0.1,Portugal,store,ad adipiscing adipiscing,PORTUGAL,Ad Adipiscing Adipiscing,_______store
+111,96,18,2021-12-21,NEW,11,582.13,0.0,United Kingdom,web,consectetur ad aliqua exercitation incididunt labore,UNITED KINGDOM,Consectetur Ad Aliqua Exercitation Incididunt Labore,_________web
+112,42,22,2020-12-02,SHIPPED,8,165.31,0.0,Netherlands,web,enim ipsum amet sed amet ipsum minim,NETHERLANDS,Enim Ipsum Amet Sed Amet Ipsum Minim,_________web
+113,17,48,2022-05-07,DELIVERED,13,420.9,0.05,Portugal,partner,adipiscing labore magna aliqua sed,PORTUGAL,Adipiscing Labore Magna Aliqua Sed,_____partner
+114,83,39,2020-03-31,CANCELLED,4,980.4,0.0,Belgium,phone,tempor dolore veniam incididunt,BELGIUM,Tempor Dolore Veniam Incididunt,_______phone
+115,20,11,2023-03-12,SHIPPED,13,477.03,0.1,Denmark,store,nostrud tempor exercitation sed,DENMARK,Nostrud Tempor Exercitation Sed,_______store
+116,17,37,2023-10-31,SHIPPED,4,653.38,0.0,Portugal,marketplace,tempor ut labore enim dolore consectetur sit,PORTUGAL,Tempor Ut Labore Enim Dolore Consectetur Sit,_marketplace
+117,33,8,2020-06-02,RETURNED,6,965.85,0.05,Canada,store,adipiscing eiusmod enim do,CANADA,Adipiscing Eiusmod Enim Do,_______store
+118,85,19,2020-05-14,NEW,6,372.59,0.0,Switzerland,partner,labore consectetur ipsum dolor elit labore,SWITZERLAND,Labore Consectetur Ipsum Dolor Elit Labore,_____partner
+119,51,4,2024-06-27,DELIVERED,1,373.59,0.1,Sweden,web,consectetur consectetur elit,SWEDEN,Consectetur Consectetur Elit,_________web
+12,24,44,2023-11-05,RETURNED,5,181.91,0.15,Germany,store,aliqua tempor sit,GERMANY,Aliqua Tempor Sit,_______store
+120,100,9,2024-03-01,DELIVERED,14,727.47,0.0,Belgium,partner,minim sed ad sit nostrud,BELGIUM,Minim Sed Ad Sit Nostrud,_____partner
+121,87,35,2024-07-30,NEW,9,629.84,0.1,France,phone,magna ut enim,FRANCE,Magna Ut Enim,_______phone
+122,23,24,2025-03-20,SHIPPED,18,960.39,0.0,Austria,store,sit lorem labore nostrud do,AUSTRIA,Sit Lorem Labore Nostrud Do,_______store
+123,6,18,2025-02-22,DELIVERED,11,67.51,0.0,Switzerland,partner,exercitation minim minim,SWITZERLAND,Exercitation Minim Minim,_____partner
+124,36,27,2024-11-03,SHIPPED,19,264.87,0.15,Austria,store,do et et adipiscing aliqua dolore amet,AUSTRIA,Do Et Et Adipiscing Aliqua Dolore Amet,_______store
+125,4,35,2023-06-03,DELIVERED,5,942.49,0.05,Canada,phone,do ad labore lorem quis ipsum labore,CANADA,Do Ad Labore Lorem Quis Ipsum Labore,_______phone
+126,60,17,2023-06-14,CANCELLED,18,578.2,0.05,Brazil,partner,adipiscing elit sed,BRAZIL,Adipiscing Elit Sed,_____partner
+127,24,48,2022-11-04,RETURNED,14,656.76,0.05,Sweden,phone,do dolor consectetur dolore amet sit elit et,SWEDEN,Do Dolor Consectetur Dolore Amet Sit Elit Et,_______phone
+128,13,28,2025-03-14,NEW,18,349.68,0.1,Norway,marketplace,dolore quis nostrud enim,NORWAY,Dolore Quis Nostrud Enim,_marketplace
+129,17,22,2024-12-18,SHIPPED,11,411.85,0.1,Denmark,partner,eiusmod sit sit,DENMARK,Eiusmod Sit Sit,_____partner
+13,4,48,2022-06-16,SHIPPED,9,536.19,0.0,Brazil,store,magna aliqua labore incididunt,BRAZIL,Magna Aliqua Labore Incididunt,_______store
+130,70,17,2022-10-04,RETURNED,15,379.09,0.1,Italy,partner,magna sed tempor do et sed ut labore,ITALY,Magna Sed Tempor Do Et Sed Ut Labore,_____partner
+131,43,5,2022-06-15,CANCELLED,6,720.78,0.0,Belgium,web,elit amet labore amet,BELGIUM,Elit Amet Labore Amet,_________web
+132,75,20,2020-07-22,NEW,17,324.55,0.15,United States,web,elit do ipsum ut dolor magna ad adipiscing,UNITED STATES,Elit Do Ipsum Ut Dolor Magna Ad Adipiscing,_________web
+133,40,1,2021-04-11,RETURNED,5,539.04,0.1,Japan,phone,consectetur ipsum incididunt minim,JAPAN,Consectetur Ipsum Incididunt Minim,_______phone
+134,49,33,2023-05-03,CANCELLED,2,539.12,0.1,Denmark,phone,nostrud lorem amet ipsum,DENMARK,Nostrud Lorem Amet Ipsum,_______phone
+135,42,30,2020-07-21,NEW,11,412.01,0.05,Ireland,store,ipsum dolor dolore,IRELAND,Ipsum Dolor Dolore,_______store
+136,32,4,2025-01-15,RETURNED,10,259.49,0.0,Switzerland,web,aliqua labore dolore,SWITZERLAND,Aliqua Labore Dolore,_________web
+137,34,1,2020-03-10,CANCELLED,17,127.32,0.15,Australia,store,eiusmod exercitation veniam,AUSTRALIA,Eiusmod Exercitation Veniam,_______store
+138,76,25,2022-04-05,NEW,19,623.72,0.1,Belgium,marketplace,labore dolor lorem minim elit,BELGIUM,Labore Dolor Lorem Minim Elit,_marketplace
+139,51,32,2020-12-24,SHIPPED,13,272.5,0.1,France,store,labore ipsum enim adipiscing tempor,FRANCE,Labore Ipsum Enim Adipiscing Tempor,_______store
+14,18,31,2020-07-25,NEW,8,346.22,0.1,Poland,web,incididunt enim ut consectetur nostrud,POLAND,Incididunt Enim Ut Consectetur Nostrud,_________web
+140,15,46,2022-05-17,CANCELLED,2,446.78,0.0,Brazil,web,magna consectetur eiusmod elit lorem aliqua do,BRAZIL,Magna Consectetur Eiusmod Elit Lorem Aliqua Do,_________web
+141,20,9,2022-10-06,CANCELLED,10,250.59,0.0,Poland,web,ipsum quis adipiscing enim,POLAND,Ipsum Quis Adipiscing Enim,_________web
+142,74,43,2025-01-20,RETURNED,14,746.43,0.1,Ireland,store,dolor et sed et,IRELAND,Dolor Et Sed Et,_______store
+143,28,34,2021-06-03,CANCELLED,1,82.55,0.0,Portugal,marketplace,adipiscing aliqua ad,PORTUGAL,Adipiscing Aliqua Ad,_marketplace
+144,62,1,2022-01-23,RETURNED,20,26.29,0.05,France,marketplace,ut veniam dolore,FRANCE,Ut Veniam Dolore,_marketplace
+145,49,33,2025-02-07,CANCELLED,6,3.1,0.0,Ireland,phone,tempor ipsum ut,IRELAND,Tempor Ipsum Ut,_______phone
+146,71,48,2021-01-04,NEW,20,431.78,0.0,Belgium,partner,consectetur do ut sit,BELGIUM,Consectetur Do Ut Sit,_____partner
+147,95,17,2023-04-14,NEW,16,466.87,0.0,Japan,store,do lorem ad amet,JAPAN,Do Lorem Ad Amet,_______store
+148,8,21,2023-01-23,CANCELLED,10,787.0,0.0,Portugal,phone,minim magna ut labore magna exercitation sed,PORTUGAL,Minim Magna Ut Labore Magna Exercitation Sed,_______phone
+149,92,42,2025-02-02,SHIPPED,8,619.8,0.15,United States,store,ipsum veniam lorem,UNITED STATES,Ipsum Veniam Lorem,_______store
+15,98,49,2021-06-01,SHIPPED,1,851.42,0.05,Netherlands,phone,magna incididunt consectetur amet amet eiusmod,NETHERLANDS,Magna Incididunt Consectetur Amet Amet Eiusmod,_______phone
+150,96,18,2023-04-23,DELIVERED,14,573.44,0.0,Germany,store,quis nostrud lorem nostrud,GERMANY,Quis Nostrud Lorem Nostrud,_______store
+151,22,42,2021-10-08,CANCELLED,17,434.28,0.0,France,store,et dolor dolor,FRANCE,Et Dolor Dolor,_______store
+152,51,6,2023-02-28,DELIVERED,4,905.83,0.0,Portugal,phone,veniam amet tempor,PORTUGAL,Veniam Amet Tempor,_______phone
+153,71,18,2021-12-06,DELIVERED,6,330.47,0.15,Poland,marketplace,tempor et aliqua minim,POLAND,Tempor Et Aliqua Minim,_marketplace
+154,4,12,2021-12-08,NEW,15,508.27,0.05,Portugal,store,incididunt elit consectetur ut eiusmod sit,PORTUGAL,Incididunt Elit Consectetur Ut Eiusmod Sit,_______store
+155,20,29,2024-10-20,SHIPPED,3,768.71,0.05,Ireland,partner,labore magna adipiscing dolore ut tempor,IRELAND,Labore Magna Adipiscing Dolore Ut Tempor,_____partner
+156,95,9,2021-08-31,NEW,20,40.61,0.0,Switzerland,marketplace,ut minim amet dolor ad elit nostrud elit,SWITZERLAND,Ut Minim Amet Dolor Ad Elit Nostrud Elit,_marketplace
+157,59,43,2022-05-13,DELIVERED,5,807.31,0.05,Netherlands,web,labore sit magna consectetur eiusmod elit elit,NETHERLANDS,Labore Sit Magna Consectetur Eiusmod Elit Elit,_________web
+158,84,37,2023-04-25,RETURNED,7,983.12,0.0,Denmark,partner,do nostrud veniam veniam adipiscing,DENMARK,Do Nostrud Veniam Veniam Adipiscing,_____partner
+159,19,30,2023-02-08,RETURNED,2,30.71,0.0,Spain,store,veniam ad lorem labore,SPAIN,Veniam Ad Lorem Labore,_______store
+16,56,44,2021-03-26,SHIPPED,12,648.06,0.0,Sweden,marketplace,exercitation elit nostrud adipiscing quis sed minim do,SWEDEN,Exercitation Elit Nostrud Adipiscing Quis Sed Minim Do,_marketplace
+160,63,20,2022-05-06,NEW,8,839.17,0.0,Spain,marketplace,labore lorem tempor veniam,SPAIN,Labore Lorem Tempor Veniam,_marketplace
+161,47,43,2024-10-25,RETURNED,20,268.75,0.1,Spain,web,eiusmod sed sit lorem quis ipsum amet labore,SPAIN,Eiusmod Sed Sit Lorem Quis Ipsum Amet Labore,_________web
+162,77,47,2021-07-20,SHIPPED,9,462.78,0.1,Austria,marketplace,elit enim sit sit aliqua,AUSTRIA,Elit Enim Sit Sit Aliqua,_marketplace
+163,75,12,2021-05-28,SHIPPED,7,284.43,0.15,Switzerland,web,labore et magna amet consectetur lorem,SWITZERLAND,Labore Et Magna Amet Consectetur Lorem,_________web
+164,80,21,2024-05-05,NEW,15,772.32,0.0,Poland,partner,lorem incididunt magna sed tempor dolor,POLAND,Lorem Incididunt Magna Sed Tempor Dolor,_____partner
+165,54,27,2021-12-22,DELIVERED,2,384.73,0.1,Germany,web,sit adipiscing minim ad incididunt aliqua exercitation exercitation,GERMANY,Sit Adipiscing Minim Ad Incididunt Aliqua Exercitation Exercitation,_________web
+166,76,42,2020-04-27,NEW,14,382.06,0.0,Italy,web,labore nostrud dolor exercitation incididunt minim,ITALY,Labore Nostrud Dolor Exercitation Incididunt Minim,_________web
+167,84,13,2021-01-20,DELIVERED,6,896.26,0.0,Australia,store,adipiscing ad magna,AUSTRALIA,Adipiscing Ad Magna,_______store
+168,16,25,2021-09-15,SHIPPED,16,565.09,0.0,Poland,partner,eiusmod minim veniam dolor et sed veniam,POLAND,Eiusmod Minim Veniam Dolor Et Sed Veniam,_____partner
+169,92,14,2021-08-06,CANCELLED,14,110.4,0.1,Austria,web,dolore exercitation do,AUSTRIA,Dolore Exercitation Do,_________web
+17,8,48,2020-12-28,CANCELLED,3,602.8,0.05,United Kingdom,phone,dolor amet ad,UNITED KINGDOM,Dolor Amet Ad,_______phone
+170,73,48,2022-09-20,DELIVERED,13,123.28,0.0,Japan,phone,et quis quis elit amet ut,JAPAN,Et Quis Quis Elit Amet Ut,_______phone
+171,82,3,2024-05-15,NEW,11,101.47,0.0,Spain,phone,ipsum ut dolore eiusmod,SPAIN,Ipsum Ut Dolore Eiusmod,_______phone
+172,43,34,2020-03-12,CANCELLED,16,871.21,0.0,Ireland,marketplace,elit amet nostrud eiusmod tempor et labore eiusmod,IRELAND,Elit Amet Nostrud Eiusmod Tempor Et Labore Eiusmod,_marketplace
+173,6,11,2023-07-06,DELIVERED,15,878.2,0.0,Belgium,web,do consectetur dolor enim,BELGIUM,Do Consectetur Dolor Enim,_________web
+174,71,37,2023-02-26,NEW,5,442.45,0.15,Poland,web,veniam amet eiusmod magna sed,POLAND,Veniam Amet Eiusmod Magna Sed,_________web
+175,23,34,2022-02-10,SHIPPED,17,803.71,0.15,Denmark,marketplace,ut ad dolore eiusmod magna,DENMARK,Ut Ad Dolore Eiusmod Magna,_marketplace
+176,55,3,2024-07-03,RETURNED,10,643.49,0.1,Italy,partner,dolor enim nostrud sit sit sit sed,ITALY,Dolor Enim Nostrud Sit Sit Sit Sed,_____partner
+177,8,38,2020-10-07,RETURNED,20,72.12,0.0,United States,partner,et tempor nostrud ut elit,UNITED STATES,Et Tempor Nostrud Ut Elit,_____partner
+178,36,46,2023-04-04,CANCELLED,9,182.01,0.05,Germany,partner,et et et sed exercitation consectetur veniam enim,GERMANY,Et Et Et Sed Exercitation Consectetur Veniam Enim,_____partner
+179,17,22,2025-06-16,CANCELLED,13,603.86,0.05,Australia,web,ut incididunt adipiscing adipiscing,AUSTRALIA,Ut Incididunt Adipiscing Adipiscing,_________web
+18,14,16,2021-04-08,SHIPPED,20,8.11,0.0,Japan,marketplace,lorem ut incididunt amet minim ad,JAPAN,Lorem Ut Incididunt Amet Minim Ad,_marketplace
+180,6,20,2020-10-19,RETURNED,10,528.05,0.05,Netherlands,store,minim ipsum dolor minim eiusmod dolore incididunt,NETHERLANDS,Minim Ipsum Dolor Minim Eiusmod Dolore Incididunt,_______store
+181,5,44,2025-05-26,SHIPPED,16,623.99,0.0,Australia,web,eiusmod labore do,AUSTRALIA,Eiusmod Labore Do,_________web
+182,1,39,2021-10-20,DELIVERED,14,639.45,0.1,Poland,web,quis eiusmod magna sed dolore,POLAND,Quis Eiusmod Magna Sed Dolore,_________web
+183,48,50,2020-04-24,DELIVERED,18,389.21,0.15,Ireland,phone,nostrud labore aliqua do quis ut nostrud,IRELAND,Nostrud Labore Aliqua Do Quis Ut Nostrud,_______phone
+184,14,36,2020-03-25,SHIPPED,10,721.27,0.05,Canada,store,ad do elit elit labore lorem et dolore,CANADA,Ad Do Elit Elit Labore Lorem Et Dolore,_______store
+185,65,17,2020-10-31,SHIPPED,6,342.67,0.0,Australia,phone,nostrud nostrud minim amet eiusmod do,AUSTRALIA,Nostrud Nostrud Minim Amet Eiusmod Do,_______phone
+186,57,48,2023-06-26,RETURNED,2,897.34,0.15,Germany,partner,amet nostrud magna sit minim,GERMANY,Amet Nostrud Magna Sit Minim,_____partner
+187,53,4,2020-01-16,CANCELLED,13,560.88,0.05,Austria,marketplace,labore nostrud magna eiusmod ad tempor,AUSTRIA,Labore Nostrud Magna Eiusmod Ad Tempor,_marketplace
+188,22,28,2023-08-31,RETURNED,9,22.73,0.15,Germany,partner,adipiscing consectetur tempor,GERMANY,Adipiscing Consectetur Tempor,_____partner
+189,90,22,2024-01-22,RETURNED,1,257.69,0.0,France,phone,lorem ad magna veniam minim magna sed ipsum,FRANCE,Lorem Ad Magna Veniam Minim Magna Sed Ipsum,_______phone
+19,69,17,2022-12-19,NEW,19,583.36,0.15,Canada,partner,ipsum amet labore,CANADA,Ipsum Amet Labore,_____partner
+190,35,39,2021-12-23,SHIPPED,19,6.66,0.0,Belgium,web,enim lorem aliqua et incididunt labore,BELGIUM,Enim Lorem Aliqua Et Incididunt Labore,_________web
+191,95,2,2024-10-18,DELIVERED,9,810.79,0.05,Germany,web,ipsum nostrud dolore exercitation eiusmod ad et,GERMANY,Ipsum Nostrud Dolore Exercitation Eiusmod Ad Et,_________web
+192,20,23,2020-06-05,SHIPPED,4,668.55,0.15,France,web,lorem ipsum tempor labore dolor minim lorem,FRANCE,Lorem Ipsum Tempor Labore Dolor Minim Lorem,_________web
+193,83,9,2022-10-30,CANCELLED,18,640.75,0.0,Brazil,web,sed ut aliqua labore ad veniam quis,BRAZIL,Sed Ut Aliqua Labore Ad Veniam Quis,_________web
+194,26,33,2024-08-03,DELIVERED,14,233.66,0.0,Sweden,web,tempor quis et minim magna et,SWEDEN,Tempor Quis Et Minim Magna Et,_________web
+195,81,31,2022-07-29,DELIVERED,20,931.85,0.15,Belgium,store,ipsum aliqua sit quis,BELGIUM,Ipsum Aliqua Sit Quis,_______store
+196,54,34,2024-10-14,RETURNED,3,508.83,0.0,Australia,store,quis ut et adipiscing,AUSTRALIA,Quis Ut Et Adipiscing,_______store
+197,18,28,2021-04-23,DELIVERED,10,128.69,0.15,Sweden,partner,ut et sit sit tempor minim tempor,SWEDEN,Ut Et Sit Sit Tempor Minim Tempor,_____partner
+198,33,22,2021-01-06,NEW,12,734.56,0.15,Spain,marketplace,ipsum ipsum dolore do ut consectetur sit sed,SPAIN,Ipsum Ipsum Dolore Do Ut Consectetur Sit Sed,_marketplace
+199,28,17,2023-06-07,NEW,3,752.09,0.1,Austria,marketplace,aliqua et labore eiusmod ad,AUSTRIA,Aliqua Et Labore Eiusmod Ad,_marketplace
+2,87,31,2020-09-02,NEW,5,663.93,0.0,United States,phone,consectetur veniam elit,UNITED STATES,Consectetur Veniam Elit,_______phone
+20,26,20,2025-05-16,DELIVERED,9,268.77,0.15,Austria,partner,dolore lorem elit sed ut,AUSTRIA,Dolore Lorem Elit Sed Ut,_____partner
+200,40,27,2021-02-10,DELIVERED,19,189.62,0.0,United States,partner,lorem dolor labore dolor nostrud,UNITED STATES,Lorem Dolor Labore Dolor Nostrud,_____partner
+21,84,8,2023-03-31,CANCELLED,15,30.82,0.0,Belgium,phone,elit tempor labore labore ipsum,BELGIUM,Elit Tempor Labore Labore Ipsum,_______phone
+22,41,32,2022-02-02,CANCELLED,11,182.31,0.0,Germany,phone,do labore lorem lorem sed aliqua dolor,GERMANY,Do Labore Lorem Lorem Sed Aliqua Dolor,_______phone
+23,96,25,2020-08-30,SHIPPED,9,688.18,0.0,Japan,store,sit consectetur sed,JAPAN,Sit Consectetur Sed,_______store
+24,68,19,2023-08-03,NEW,3,691.34,0.05,Ireland,web,magna ipsum elit elit labore elit magna labore,IRELAND,Magna Ipsum Elit Elit Labore Elit Magna Labore,_________web
+25,36,26,2021-09-08,NEW,17,261.61,0.1,France,store,adipiscing amet veniam tempor adipiscing tempor,FRANCE,Adipiscing Amet Veniam Tempor Adipiscing Tempor,_______store
+26,44,1,2023-04-15,DELIVERED,7,241.81,0.05,Ireland,store,aliqua eiusmod sit elit magna,IRELAND,Aliqua Eiusmod Sit Elit Magna,_______store
+27,2,29,2020-06-24,CANCELLED,4,14.1,0.1,Denmark,partner,magna exercitation lorem labore elit,DENMARK,Magna Exercitation Lorem Labore Elit,_____partner
+28,44,23,2024-08-09,DELIVERED,14,307.91,0.05,France,marketplace,do labore et et,FRANCE,Do Labore Et Et,_marketplace
+29,41,47,2024-08-05,CANCELLED,15,101.19,0.15,Sweden,web,consectetur minim minim et ut ad quis dolore,SWEDEN,Consectetur Minim Minim Et Ut Ad Quis Dolore,_________web
+3,89,37,2023-09-30,SHIPPED,15,81.0,0.0,Norway,web,consectetur dolore eiusmod minim tempor,NORWAY,Consectetur Dolore Eiusmod Minim Tempor,_________web
+30,33,38,2024-07-13,NEW,12,782.6,0.0,United Kingdom,phone,elit nostrud enim labore sed ut,UNITED KINGDOM,Elit Nostrud Enim Labore Sed Ut,_______phone
+31,64,8,2023-05-09,NEW,9,40.54,0.0,Brazil,partner,nostrud sed veniam ad do tempor,BRAZIL,Nostrud Sed Veniam Ad Do Tempor,_____partner
+32,67,31,2024-08-07,SHIPPED,18,581.82,0.15,France,web,minim exercitation lorem dolor veniam enim,FRANCE,Minim Exercitation Lorem Dolor Veniam Enim,_________web
+33,5,32,2023-12-11,SHIPPED,12,300.14,0.0,Austria,web,ipsum consectetur tempor ut,AUSTRIA,Ipsum Consectetur Tempor Ut,_________web
+34,34,34,2021-10-09,RETURNED,3,367.45,0.05,Italy,marketplace,ipsum veniam sit amet enim tempor,ITALY,Ipsum Veniam Sit Amet Enim Tempor,_marketplace
+35,45,18,2021-06-30,NEW,2,472.63,0.0,Canada,phone,consectetur eiusmod nostrud lorem sit nostrud,CANADA,Consectetur Eiusmod Nostrud Lorem Sit Nostrud,_______phone
+36,53,16,2024-02-20,SHIPPED,15,335.76,0.0,Ireland,web,enim dolor nostrud ad,IRELAND,Enim Dolor Nostrud Ad,_________web
+37,63,12,2023-10-28,NEW,19,541.1,0.0,Brazil,marketplace,sit ad exercitation lorem labore magna,BRAZIL,Sit Ad Exercitation Lorem Labore Magna,_marketplace
+38,92,22,2021-06-29,NEW,9,771.17,0.0,Sweden,partner,et quis incididunt nostrud ipsum,SWEDEN,Et Quis Incididunt Nostrud Ipsum,_____partner
+39,84,30,2022-01-11,RETURNED,17,888.31,0.0,Japan,web,lorem lorem ipsum,JAPAN,Lorem Lorem Ipsum,_________web
+4,78,26,2022-04-06,DELIVERED,10,220.88,0.0,Australia,marketplace,sed labore dolor exercitation quis et,AUSTRALIA,Sed Labore Dolor Exercitation Quis Et,_marketplace
+40,35,8,2021-05-29,SHIPPED,4,546.08,0.05,United States,store,veniam sit labore veniam incididunt eiusmod ut lorem,UNITED STATES,Veniam Sit Labore Veniam Incididunt Eiusmod Ut Lorem,_______store
+41,70,45,2021-01-25,DELIVERED,1,388.34,0.0,United Kingdom,marketplace,eiusmod minim et exercitation dolore eiusmod magna,UNITED KINGDOM,Eiusmod Minim Et Exercitation Dolore Eiusmod Magna,_marketplace
+42,29,9,2020-03-28,DELIVERED,20,957.9,0.0,France,web,sed sed consectetur labore,FRANCE,Sed Sed Consectetur Labore,_________web
+43,57,42,2021-08-20,NEW,5,646.19,0.0,United Kingdom,phone,exercitation et sed veniam sit tempor nostrud consectetur,UNITED KINGDOM,Exercitation Et Sed Veniam Sit Tempor Nostrud Consectetur,_______phone
+44,44,43,2023-04-23,CANCELLED,1,356.31,0.05,Sweden,marketplace,et lorem tempor sit nostrud et,SWEDEN,Et Lorem Tempor Sit Nostrud Et,_marketplace
+45,71,4,2020-08-16,NEW,6,759.07,0.1,Germany,phone,eiusmod ipsum sit ipsum consectetur dolor consectetur,GERMANY,Eiusmod Ipsum Sit Ipsum Consectetur Dolor Consectetur,_______phone
+46,61,21,2020-07-07,SHIPPED,11,866.89,0.0,Norway,phone,exercitation labore exercitation quis enim sit,NORWAY,Exercitation Labore Exercitation Quis Enim Sit,_______phone
+47,37,3,2020-03-05,DELIVERED,10,864.53,0.0,Brazil,marketplace,sed do quis ipsum et incididunt veniam enim,BRAZIL,Sed Do Quis Ipsum Et Incididunt Veniam Enim,_marketplace
+48,41,45,2024-03-19,SHIPPED,7,447.53,0.1,Sweden,marketplace,labore magna dolor sed enim tempor labore,SWEDEN,Labore Magna Dolor Sed Enim Tempor Labore,_marketplace
+49,51,37,2024-03-13,CANCELLED,13,868.59,0.0,Australia,phone,dolor lorem enim sit aliqua exercitation elit ad,AUSTRALIA,Dolor Lorem Enim Sit Aliqua Exercitation Elit Ad,_______phone
+5,33,11,2025-06-21,RETURNED,6,370.15,0.05,Portugal,web,quis incididunt ut,PORTUGAL,Quis Incididunt Ut,_________web
+50,83,34,2020-05-23,CANCELLED,4,56.43,0.1,Belgium,partner,amet lorem nostrud,BELGIUM,Amet Lorem Nostrud,_____partner
+51,19,35,2020-01-10,SHIPPED,10,403.27,0.05,Belgium,partner,lorem ut do ut,BELGIUM,Lorem Ut Do Ut,_____partner
+52,85,31,2024-12-26,DELIVERED,10,672.68,0.0,Ireland,marketplace,magna elit lorem elit aliqua tempor ipsum ut,IRELAND,Magna Elit Lorem Elit Aliqua Tempor Ipsum Ut,_marketplace
+53,59,16,2023-07-01,SHIPPED,16,52.01,0.15,Ireland,marketplace,magna veniam ipsum amet,IRELAND,Magna Veniam Ipsum Amet,_marketplace
+54,20,21,2021-03-01,NEW,18,261.36,0.1,Germany,phone,exercitation aliqua do do aliqua aliqua exercitation elit,GERMANY,Exercitation Aliqua Do Do Aliqua Aliqua Exercitation Elit,_______phone
+55,29,1,2020-06-17,SHIPPED,20,237.13,0.0,Ireland,web,dolor sit quis eiusmod lorem,IRELAND,Dolor Sit Quis Eiusmod Lorem,_________web
+56,96,3,2021-01-12,CANCELLED,11,120.74,0.0,Netherlands,marketplace,do enim lorem dolor elit incididunt dolore,NETHERLANDS,Do Enim Lorem Dolor Elit Incididunt Dolore,_marketplace
+57,16,40,2023-06-05,NEW,18,544.93,0.0,Canada,partner,do sed enim nostrud amet tempor sed,CANADA,Do Sed Enim Nostrud Amet Tempor Sed,_____partner
+58,22,19,2023-09-18,DELIVERED,10,201.16,0.05,Italy,phone,labore exercitation do adipiscing enim,ITALY,Labore Exercitation Do Adipiscing Enim,_______phone
+59,86,26,2024-08-04,CANCELLED,4,712.86,0.1,Australia,partner,enim exercitation labore,AUSTRALIA,Enim Exercitation Labore,_____partner
+6,86,30,2022-08-24,SHIPPED,16,294.69,0.0,Australia,partner,magna ut elit elit tempor veniam,AUSTRALIA,Magna Ut Elit Elit Tempor Veniam,_____partner
+60,99,35,2022-10-25,CANCELLED,17,803.31,0.05,Ireland,store,minim adipiscing veniam quis ipsum enim consectetur enim,IRELAND,Minim Adipiscing Veniam Quis Ipsum Enim Consectetur Enim,_______store
+61,73,33,2020-10-09,SHIPPED,2,19.33,0.0,Belgium,marketplace,consectetur tempor et sed magna elit,BELGIUM,Consectetur Tempor Et Sed Magna Elit,_marketplace
+62,83,8,2021-02-26,RETURNED,3,540.92,0.05,Belgium,marketplace,eiusmod consectetur ut dolore elit,BELGIUM,Eiusmod Consectetur Ut Dolore Elit,_marketplace
+63,100,7,2020-11-03,SHIPPED,17,435.8,0.15,United States,phone,elit consectetur quis incididunt,UNITED STATES,Elit Consectetur Quis Incididunt,_______phone
+64,76,3,2023-04-04,SHIPPED,12,851.41,0.0,Denmark,store,eiusmod lorem ipsum sed do sed et do,DENMARK,Eiusmod Lorem Ipsum Sed Do Sed Et Do,_______store
+65,76,42,2021-05-20,RETURNED,11,512.16,0.15,Australia,web,enim quis eiusmod sed,AUSTRALIA,Enim Quis Eiusmod Sed,_________web
+66,58,23,2022-10-20,RETURNED,16,903.54,0.05,Australia,web,dolore lorem sit dolore tempor aliqua,AUSTRALIA,Dolore Lorem Sit Dolore Tempor Aliqua,_________web
+67,47,36,2024-05-22,SHIPPED,9,791.14,0.05,Canada,phone,magna consectetur do,CANADA,Magna Consectetur Do,_______phone
+68,43,9,2023-05-09,SHIPPED,5,239.79,0.1,Belgium,web,ut veniam ipsum ad sed,BELGIUM,Ut Veniam Ipsum Ad Sed,_________web
+69,10,50,2023-11-01,DELIVERED,9,426.26,0.15,Switzerland,marketplace,dolore dolor veniam,SWITZERLAND,Dolore Dolor Veniam,_marketplace
+7,28,34,2022-02-22,NEW,10,80.23,0.1,Spain,web,lorem quis lorem quis magna ut,SPAIN,Lorem Quis Lorem Quis Magna Ut,_________web
+70,51,30,2024-11-16,SHIPPED,13,702.25,0.15,Norway,partner,tempor lorem ipsum sit enim tempor dolor,NORWAY,Tempor Lorem Ipsum Sit Enim Tempor Dolor,_____partner
+71,10,48,2024-09-03,CANCELLED,6,946.63,0.05,Spain,web,sed sed enim dolore dolor exercitation adipiscing sed,SPAIN,Sed Sed Enim Dolore Dolor Exercitation Adipiscing Sed,_________web
+72,43,26,2022-01-29,DELIVERED,18,879.87,0.0,Belgium,partner,aliqua ipsum minim sit dolore,BELGIUM,Aliqua Ipsum Minim Sit Dolore,_____partner
+73,62,35,2025-04-17,RETURNED,14,214.5,0.15,Germany,web,ut ut elit elit incididunt ut ad aliqua,GERMANY,Ut Ut Elit Elit Incididunt Ut Ad Aliqua,_________web
+74,52,46,2022-09-02,RETURNED,1,693.81,0.0,Australia,web,elit incididunt ipsum et,AUSTRALIA,Elit Incididunt Ipsum Et,_________web
+75,23,20,2022-09-13,CANCELLED,19,180.9,0.0,Sweden,web,minim consectetur ut magna,SWEDEN,Minim Consectetur Ut Magna,_________web
+76,51,41,2020-04-10,CANCELLED,11,905.21,0.0,France,marketplace,nostrud quis veniam dolore ipsum labore ad amet,FRANCE,Nostrud Quis Veniam Dolore Ipsum Labore Ad Amet,_marketplace
+77,20,35,2022-06-07,RETURNED,18,560.9,0.0,Belgium,web,aliqua tempor sit dolor minim sed,BELGIUM,Aliqua Tempor Sit Dolor Minim Sed,_________web
+78,98,47,2024-11-29,RETURNED,1,586.09,0.0,Sweden,partner,ad dolor dolor ad,SWEDEN,Ad Dolor Dolor Ad,_____partner
+79,20,20,2024-03-03,NEW,8,789.5,0.0,Japan,web,adipiscing do labore veniam incididunt nostrud,JAPAN,Adipiscing Do Labore Veniam Incididunt Nostrud,_________web
+8,77,43,2023-03-28,SHIPPED,9,922.1,0.05,Ireland,store,tempor elit consectetur exercitation ut exercitation,IRELAND,Tempor Elit Consectetur Exercitation Ut Exercitation,_______store
+80,23,25,2022-11-23,CANCELLED,5,643.46,0.0,Canada,store,ad magna ut incididunt quis sit,CANADA,Ad Magna Ut Incididunt Quis Sit,_______store
+81,3,38,2024-12-05,DELIVERED,15,845.85,0.0,Austria,phone,sed ut incididunt,AUSTRIA,Sed Ut Incididunt,_______phone
+82,23,25,2025-04-02,RETURNED,8,536.32,0.0,Austria,partner,adipiscing sit sit,AUSTRIA,Adipiscing Sit Sit,_____partner
+83,73,45,2023-10-13,DELIVERED,7,615.55,0.0,France,marketplace,enim quis enim labore lorem adipiscing sit minim,FRANCE,Enim Quis Enim Labore Lorem Adipiscing Sit Minim,_marketplace
+84,23,14,2021-04-05,SHIPPED,17,54.72,0.0,United States,marketplace,aliqua magna et minim ad,UNITED STATES,Aliqua Magna Et Minim Ad,_marketplace
+85,54,14,2024-10-19,CANCELLED,17,178.34,0.0,Portugal,partner,veniam ad amet,PORTUGAL,Veniam Ad Amet,_____partner
+86,59,13,2023-07-26,CANCELLED,19,819.32,0.15,Ireland,store,amet ut eiusmod,IRELAND,Amet Ut Eiusmod,_______store
+87,23,11,2020-10-01,NEW,2,420.91,0.1,Spain,phone,eiusmod tempor consectetur,SPAIN,Eiusmod Tempor Consectetur,_______phone
+88,49,1,2020-01-11,SHIPPED,8,586.51,0.05,Canada,marketplace,labore ut eiusmod dolor ipsum sit aliqua,CANADA,Labore Ut Eiusmod Dolor Ipsum Sit Aliqua,_marketplace
+89,64,18,2022-08-20,SHIPPED,4,209.66,0.15,France,marketplace,et amet do exercitation ipsum,FRANCE,Et Amet Do Exercitation Ipsum,_marketplace
+9,65,1,2022-10-31,CANCELLED,4,636.01,0.1,Italy,partner,minim do sit magna magna,ITALY,Minim Do Sit Magna Magna,_____partner
+90,5,21,2020-12-28,RETURNED,3,682.62,0.05,Netherlands,partner,labore elit amet adipiscing,NETHERLANDS,Labore Elit Amet Adipiscing,_____partner
+900001,,,,,,,,,,,,,
+900002,1,1,2020-01-01,NEW,0,0.0,0.0,Netherlands,web,,NETHERLANDS,,_________web
+900003,2,2,1970-01-01,SHIPPED,-3,-12.5,-0.1,België,store,ünïcödé çømment ✓,BELGIË,Ünïcödé Çømment ✓,_______store
+900004,3,3,2099-12-31,CANCELLED,2147483647,99999999.99,1.0,,phone,  leading and trailing,,Leading And Trailing,_______phone
+900005,4,4,2000-02-29,RETURNED,1,0.01,0.5,United States,,x,UNITED STATES,X,
+900006,5,5,2024-06-15,new,7,1.005,0.333,netherlands,WEB,mixed CASE status,NETHERLANDS,Mixed Case Status,_________WEB
+900007,6,6,2024-06-15,NEW,7,1.005,0.333,Netherlands,web,duplicate of 900002 apart from id,NETHERLANDS,Duplicate Of 900002 Apart From Id,_________web
+900008,7,,2021-03-14,,3,3.14,,Poland,marketplace,missing product status discount,POLAND,Missing Product Status Discount,_marketplace
+91,44,26,2020-08-19,RETURNED,7,891.53,0.0,Austria,store,enim labore labore labore incididunt amet,AUSTRIA,Enim Labore Labore Labore Incididunt Amet,_______store
+92,83,41,2023-09-02,DELIVERED,12,12.08,0.15,Norway,web,dolore ut adipiscing aliqua eiusmod nostrud consectetur,NORWAY,Dolore Ut Adipiscing Aliqua Eiusmod Nostrud Consectetur,_________web
+93,15,19,2021-05-22,CANCELLED,20,912.34,0.0,Brazil,phone,ad dolore minim tempor,BRAZIL,Ad Dolore Minim Tempor,_______phone
+94,39,7,2021-06-25,RETURNED,7,966.94,0.05,France,partner,lorem eiusmod adipiscing,FRANCE,Lorem Eiusmod Adipiscing,_____partner
+95,78,48,2021-12-18,NEW,5,562.25,0.05,Belgium,web,ad exercitation do adipiscing elit exercitation consectetur et,BELGIUM,Ad Exercitation Do Adipiscing Elit Exercitation Consectetur Et,_________web
+96,59,20,2022-05-15,DELIVERED,19,988.26,0.05,Canada,store,nostrud exercitation exercitation sed et,CANADA,Nostrud Exercitation Exercitation Sed Et,_______store
+97,46,1,2024-08-29,CANCELLED,6,195.68,0.0,Belgium,web,tempor exercitation tempor magna sed ut elit,BELGIUM,Tempor Exercitation Tempor Magna Sed Ut Elit,_________web
+98,52,19,2020-07-04,SHIPPED,16,201.42,0.0,Ireland,phone,sit aliqua amet quis adipiscing minim,IRELAND,Sit Aliqua Amet Quis Adipiscing Minim,_______phone
+99,84,8,2021-11-08,DELIVERED,9,557.15,0.05,Belgium,marketplace,labore quis tempor magna,BELGIUM,Labore Quis Tempor Magna,_marketplace

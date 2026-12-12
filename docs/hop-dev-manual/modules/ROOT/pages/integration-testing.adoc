@@ -104,8 +104,7 @@ cd integration-tests/scripts
 ./run-tests-docker.sh PROJECT_NAME=transforms TEST_FILTER='*0077*'
 
 # Run a project's tests on the native Spark engine instead of the local engine
-# (Spark local[4]: sources run as one partition, native shuffles spread the rows over 4).
-# The report is <project>-spark-native.
+# (Spark local[4], every source spread over 4 partitions). The report is <project>-spark-native.
 
 ./run-tests-docker.sh PROJECT_NAME=database HOP_IT_ENGINE=spark-native
 ----

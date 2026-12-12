@@ -1,0 +1,98 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "order_id",
+          "data_set_field": "order_id"
+        },
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "product_id",
+          "data_set_field": "product_id"
+        },
+        {
+          "transform_field": "order_date",
+          "data_set_field": "order_date"
+        },
+        {
+          "transform_field": "status",
+          "data_set_field": "status"
+        },
+        {
+          "transform_field": "quantity",
+          "data_set_field": "quantity"
+        },
+        {
+          "transform_field": "unit_price",
+          "data_set_field": "unit_price"
+        },
+        {
+          "transform_field": "discount",
+          "data_set_field": "discount"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "channel",
+          "data_set_field": "channel"
+        },
+        {
+          "transform_field": "comment",
+          "data_set_field": "comment"
+        },
+        {
+          "transform_field": "prefix",
+          "data_set_field": "prefix"
+        },
+        {
+          "transform_field": "filename",
+          "data_set_field": "filename"
+        },
+        {
+          "transform_field": "exists",
+          "data_set_field": "exists"
+        },
+        {
+          "transform_field": "file_type",
+          "data_set_field": "file_type"
+        }
+      ],
+      "field_order": [
+        "order_id",
+        "customer_id",
+        "product_id",
+        "order_date",
+        "status",
+        "quantity",
+        "unit_price",
+        "discount",
+        "country",
+        "channel",
+        "comment",
+        "prefix",
+        "filename",
+        "exists",
+        "file_type"
+      ],
+      "data_set_name": "0360-file-exists-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0360-file-exists-validation UNIT",
+  "description": "File exists: check a per-row file name (20% exist) (benchmark B360): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0360-file-exists-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

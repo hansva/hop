@@ -1,0 +1,33 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "product_id",
+          "data_set_field": "product_id"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "product_id"
+      ],
+      "data_set_name": "0015-concatenate-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0015-concatenate-validation UNIT",
+  "description": "Memory group by: concatenate product ids per customer (benchmark B15): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0015-concatenate-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

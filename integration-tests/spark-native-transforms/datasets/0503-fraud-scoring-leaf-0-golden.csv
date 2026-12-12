@@ -1,0 +1,3 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment,segment,credit_limit,customer_country,gross,credit_share,risk,risk_band,review_reason
+173,6,11,2023-07-06,DELIVERED,15,878.2,0.0,Belgium,web,do consectetur dolor enim,enterprise,1400.0,Italy,13173.0,9.4092857143,2,high,order above the credit limit
+181,5,44,2025-05-26,SHIPPED,16,623.99,0.0,Australia,web,eiusmod labore do,small business,9800.0,Australia,9983.84,1.0187591837,2,high,order above the credit limit

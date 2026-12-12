@@ -1,0 +1,43 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "content",
+          "data_set_field": "content"
+        },
+        {
+          "transform_field": "file_size",
+          "data_set_field": "file_size"
+        },
+        {
+          "transform_field": "metadata",
+          "data_set_field": "metadata"
+        },
+        {
+          "transform_field": "filename",
+          "data_set_field": "filename"
+        }
+      ],
+      "field_order": [
+        "content",
+        "file_size",
+        "metadata",
+        "filename"
+      ],
+      "data_set_name": "0363-tika-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0363-tika-validation UNIT",
+  "description": "Apache Tika: extract plain text and metadata from 2,000 XML files (1,000 orders each) (benchmark B363): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0363-tika-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

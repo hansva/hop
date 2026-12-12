@@ -1,0 +1,15 @@
+{
+  "engineRunConfiguration": {
+    "SparkPipelineEngine": {
+      "sparkMaster": "local[4]",
+      "sparkAppName": "hop-it-spark-native-transforms",
+      "sparkConfigs": "spark.ui.enabled=false\nspark.driver.host=localhost\nspark.sql.shuffle.partitions=4\nspark.default.parallelism=4",
+      "fatJar": "",
+      "tempLocation": "/tmp",
+      "source_partitions": "4"
+    }
+  },
+  "configurationVariables": [],
+  "name": "spark-local",
+  "description": "Native Spark in this JVM, local[4]: the rows of every source spread over 4 partitions, so each transform runs in 4 tasks"
+}

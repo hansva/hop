@@ -1,0 +1,5 @@
+order_id,customer_id,product_id,order_date,status,quantity,unit_price,discount,country,channel,comment,segment,credit_limit,customer_country,gross,credit_share,risk,risk_band,review_reason
+138,76,25,2022-04-05,NEW,19,623.72,0.1,Belgium,marketplace,labore dolor lorem minim elit,consumer,9900.0,Switzerland,11850.68,1.1970383838,3,critical,marketplace order above the credit limit
+160,63,20,2022-05-06,NEW,8,839.17,0.0,Spain,marketplace,labore lorem tempor veniam,consumer,1000.0,Norway,6713.36,6.71336,3,critical,marketplace order above the credit limit
+37,63,12,2023-10-28,NEW,19,541.1,0.0,Brazil,marketplace,sit ad exercitation lorem labore magna,consumer,1000.0,Norway,10280.9,10.2809,3,critical,marketplace order above the credit limit
+47,37,3,2020-03-05,DELIVERED,10,864.53,0.0,Brazil,marketplace,sed do quis ipsum et incididunt veniam enim,enterprise,7100.0,Canada,8645.3,1.2176478873,3,critical,marketplace order above the credit limit

@@ -1,0 +1,48 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "channel",
+          "data_set_field": "channel"
+        },
+        {
+          "transform_field": "orders",
+          "data_set_field": "orders"
+        },
+        {
+          "transform_field": "customers",
+          "data_set_field": "customers"
+        },
+        {
+          "transform_field": "products",
+          "data_set_field": "products"
+        }
+      ],
+      "field_order": [
+        "country",
+        "channel",
+        "orders",
+        "customers",
+        "products"
+      ],
+      "data_set_name": "0908-hash-count-distinct-lazy-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0908-hash-count-distinct-lazy-validation UNIT",
+  "description": "Memory group by country+channel: count distinct customers and products; CSV input with lazy conversion (the lazy version of B216) (benchmark B908): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0908-hash-count-distinct-lazy-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

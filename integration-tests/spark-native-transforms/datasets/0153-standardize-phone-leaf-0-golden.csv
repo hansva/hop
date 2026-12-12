@@ -1,0 +1,401 @@
+customer_id,first_name,last_name,email,country,city,segment,signup_date,tags,credit_limit,phone,phone_e164,phone_type,phone_valid
+1,Quinn,Garcia,quinn.garcia1@example.com,Denmark,Toronto,consumer,2017-09-26,vip,33500.0,0471000001,+32 471 00 00 01,MOBILE,Y
+1,Quinn,Garcia,quinn.garcia1@example.com,Denmark,Toronto,consumer,2017-09-26,vip,33500.0,0471000001,+32 471 00 00 01,MOBILE,Y
+1,Quinn,Garcia,quinn.garcia1@example.com,Denmark,Toronto,consumer,2017-09-26,vip,33500.0,0471000001,+32 471 00 00 01,MOBILE,Y
+1,Quinn,Garcia,quinn.garcia1@example.com,Denmark,Toronto,consumer,2017-09-26,vip,33500.0,0471000001,+32 471 00 00 01,MOBILE,Y
+10,Daan,Garcia,daan.garcia10@example.com,Poland,Ghent,enterprise,2015-06-29,"mobile,churn-risk,eco",44400.0,0471000010,+32 471 00 00 10,MOBILE,Y
+10,Daan,Garcia,daan.garcia10@example.com,Poland,Ghent,enterprise,2015-06-29,"mobile,churn-risk,eco",44400.0,0471000010,+32 471 00 00 10,MOBILE,Y
+10,Daan,Garcia,daan.garcia10@example.com,Poland,Ghent,enterprise,2015-06-29,"mobile,churn-risk,eco",44400.0,0471000010,+32 471 00 00 10,MOBILE,Y
+10,Daan,Garcia,daan.garcia10@example.com,Poland,Ghent,enterprise,2015-06-29,"mobile,churn-risk,eco",44400.0,0471000010,+32 471 00 00 10,MOBILE,Y
+100,Sam,Dubois,sam.dubois100@example.com,United Kingdom,London,consumer,2013-03-27,loyal,36100.0,0471000100,+32 471 00 01 00,MOBILE,Y
+100,Sam,Dubois,sam.dubois100@example.com,United Kingdom,London,consumer,2013-03-27,loyal,36100.0,0471000100,+32 471 00 01 00,MOBILE,Y
+100,Sam,Dubois,sam.dubois100@example.com,United Kingdom,London,consumer,2013-03-27,loyal,36100.0,0471000100,+32 471 00 01 00,MOBILE,Y
+100,Sam,Dubois,sam.dubois100@example.com,United Kingdom,London,consumer,2013-03-27,loyal,36100.0,0471000100,+32 471 00 01 00,MOBILE,Y
+11,Pieter,Smith,pieter.smith11@example.com,Australia,Brussels,public sector,2018-02-06,premium,22800.0,0471000011,+32 471 00 00 11,MOBILE,Y
+11,Pieter,Smith,pieter.smith11@example.com,Australia,Brussels,public sector,2018-02-06,premium,22800.0,0471000011,+32 471 00 00 11,MOBILE,Y
+11,Pieter,Smith,pieter.smith11@example.com,Australia,Brussels,public sector,2018-02-06,premium,22800.0,0471000011,+32 471 00 00 11,MOBILE,Y
+11,Pieter,Smith,pieter.smith11@example.com,Australia,Brussels,public sector,2018-02-06,premium,22800.0,0471000011,+32 471 00 00 11,MOBILE,Y
+12,Quinn,Claes,quinn.claes12@example.com,Germany,Vienna,small business,2019-02-17,"mobile,churn-risk,newsletter,returning",4500.0,0471000012,+32 471 00 00 12,MOBILE,Y
+12,Quinn,Claes,quinn.claes12@example.com,Germany,Vienna,small business,2019-02-17,"mobile,churn-risk,newsletter,returning",4500.0,0471000012,+32 471 00 00 12,MOBILE,Y
+12,Quinn,Claes,quinn.claes12@example.com,Germany,Vienna,small business,2019-02-17,"mobile,churn-risk,newsletter,returning",4500.0,0471000012,+32 471 00 00 12,MOBILE,Y
+12,Quinn,Claes,quinn.claes12@example.com,Germany,Vienna,small business,2019-02-17,"mobile,churn-risk,newsletter,returning",4500.0,0471000012,+32 471 00 00 12,MOBILE,Y
+13,Sam,Martin,sam.martin13@example.com,Brazil,Toronto,public sector,2013-09-12,churn-risk,25600.0,0471000013,+32 471 00 00 13,MOBILE,Y
+13,Sam,Martin,sam.martin13@example.com,Brazil,Toronto,public sector,2013-09-12,churn-risk,25600.0,0471000013,+32 471 00 00 13,MOBILE,Y
+13,Sam,Martin,sam.martin13@example.com,Brazil,Toronto,public sector,2013-09-12,churn-risk,25600.0,0471000013,+32 471 00 00 13,MOBILE,Y
+13,Sam,Martin,sam.martin13@example.com,Brazil,Toronto,public sector,2013-09-12,churn-risk,25600.0,0471000013,+32 471 00 00 13,MOBILE,Y
+14,Iris,Smith,iris.smith14@example.com,Spain,Vienna,public sector,2017-12-05,newsletter,21100.0,0471000014,+32 471 00 00 14,MOBILE,Y
+14,Iris,Smith,iris.smith14@example.com,Spain,Vienna,public sector,2017-12-05,newsletter,21100.0,0471000014,+32 471 00 00 14,MOBILE,Y
+14,Iris,Smith,iris.smith14@example.com,Spain,Vienna,public sector,2017-12-05,newsletter,21100.0,0471000014,+32 471 00 00 14,MOBILE,Y
+14,Iris,Smith,iris.smith14@example.com,Spain,Vienna,public sector,2017-12-05,newsletter,21100.0,0471000014,+32 471 00 00 14,MOBILE,Y
+15,Bram,Wouters,bram.wouters15@example.com,France,Brussels,consumer,2017-11-15,"newsletter,promo,mobile,returning,loyal",41600.0,0471000015,+32 471 00 00 15,MOBILE,Y
+15,Bram,Wouters,bram.wouters15@example.com,France,Brussels,consumer,2017-11-15,"newsletter,promo,mobile,returning,loyal",41600.0,0471000015,+32 471 00 00 15,MOBILE,Y
+15,Bram,Wouters,bram.wouters15@example.com,France,Brussels,consumer,2017-11-15,"newsletter,promo,mobile,returning,loyal",41600.0,0471000015,+32 471 00 00 15,MOBILE,Y
+15,Bram,Wouters,bram.wouters15@example.com,France,Brussels,consumer,2017-11-15,"newsletter,promo,mobile,returning,loyal",41600.0,0471000015,+32 471 00 00 15,MOBILE,Y
+16,Anna,Mertens,anna.mertens16@example.com,Norway,Vienna,consumer,2017-08-22,premium,31300.0,0471000016,+32 471 00 00 16,MOBILE,Y
+16,Anna,Mertens,anna.mertens16@example.com,Norway,Vienna,consumer,2017-08-22,premium,31300.0,0471000016,+32 471 00 00 16,MOBILE,Y
+16,Anna,Mertens,anna.mertens16@example.com,Norway,Vienna,consumer,2017-08-22,premium,31300.0,0471000016,+32 471 00 00 16,MOBILE,Y
+16,Anna,Mertens,anna.mertens16@example.com,Norway,Vienna,consumer,2017-08-22,premium,31300.0,0471000016,+32 471 00 00 16,MOBILE,Y
+17,Iris,Peeters,iris.peeters17@example.com,Brazil,Ghent,small business,2013-01-08,"premium,mobile,churn-risk,newsletter,b2b",24400.0,0471000017,+32 471 00 00 17,MOBILE,Y
+17,Iris,Peeters,iris.peeters17@example.com,Brazil,Ghent,small business,2013-01-08,"premium,mobile,churn-risk,newsletter,b2b",24400.0,0471000017,+32 471 00 00 17,MOBILE,Y
+17,Iris,Peeters,iris.peeters17@example.com,Brazil,Ghent,small business,2013-01-08,"premium,mobile,churn-risk,newsletter,b2b",24400.0,0471000017,+32 471 00 00 17,MOBILE,Y
+17,Iris,Peeters,iris.peeters17@example.com,Brazil,Ghent,small business,2013-01-08,"premium,mobile,churn-risk,newsletter,b2b",24400.0,0471000017,+32 471 00 00 17,MOBILE,Y
+18,Iris,Martin,iris.martin18@example.com,Sweden,Zurich,consumer,2016-05-08,"premium,mobile,eco,newsletter,promo",19300.0,0471000018,+32 471 00 00 18,MOBILE,Y
+18,Iris,Martin,iris.martin18@example.com,Sweden,Zurich,consumer,2016-05-08,"premium,mobile,eco,newsletter,promo",19300.0,0471000018,+32 471 00 00 18,MOBILE,Y
+18,Iris,Martin,iris.martin18@example.com,Sweden,Zurich,consumer,2016-05-08,"premium,mobile,eco,newsletter,promo",19300.0,0471000018,+32 471 00 00 18,MOBILE,Y
+18,Iris,Martin,iris.martin18@example.com,Sweden,Zurich,consumer,2016-05-08,"premium,mobile,eco,newsletter,promo",19300.0,0471000018,+32 471 00 00 18,MOBILE,Y
+19,Greta,Mertens,greta.mertens19@example.com,United Kingdom,Leuven,small business,2015-09-03,"loyal,newsletter,b2b,churn-risk",22500.0,0471000019,+32 471 00 00 19,MOBILE,Y
+19,Greta,Mertens,greta.mertens19@example.com,United Kingdom,Leuven,small business,2015-09-03,"loyal,newsletter,b2b,churn-risk",22500.0,0471000019,+32 471 00 00 19,MOBILE,Y
+19,Greta,Mertens,greta.mertens19@example.com,United Kingdom,Leuven,small business,2015-09-03,"loyal,newsletter,b2b,churn-risk",22500.0,0471000019,+32 471 00 00 19,MOBILE,Y
+19,Greta,Mertens,greta.mertens19@example.com,United Kingdom,Leuven,small business,2015-09-03,"loyal,newsletter,b2b,churn-risk",22500.0,0471000019,+32 471 00 00 19,MOBILE,Y
+2,Kato,Dubois,kato.dubois2@example.com,Netherlands,London,enterprise,2016-03-26,loyal,42500.0,0471000002,+32 471 00 00 02,MOBILE,Y
+2,Kato,Dubois,kato.dubois2@example.com,Netherlands,London,enterprise,2016-03-26,loyal,42500.0,0471000002,+32 471 00 00 02,MOBILE,Y
+2,Kato,Dubois,kato.dubois2@example.com,Netherlands,London,enterprise,2016-03-26,loyal,42500.0,0471000002,+32 471 00 00 02,MOBILE,Y
+2,Kato,Dubois,kato.dubois2@example.com,Netherlands,London,enterprise,2016-03-26,loyal,42500.0,0471000002,+32 471 00 00 02,MOBILE,Y
+20,Olga,Willems,olga.willems20@example.com,Poland,Brussels,consumer,2011-12-22,vip,28600.0,0471000020,+32 471 00 00 20,MOBILE,Y
+20,Olga,Willems,olga.willems20@example.com,Poland,Brussels,consumer,2011-12-22,vip,28600.0,0471000020,+32 471 00 00 20,MOBILE,Y
+20,Olga,Willems,olga.willems20@example.com,Poland,Brussels,consumer,2011-12-22,vip,28600.0,0471000020,+32 471 00 00 20,MOBILE,Y
+20,Olga,Willems,olga.willems20@example.com,Poland,Brussels,consumer,2011-12-22,vip,28600.0,0471000020,+32 471 00 00 20,MOBILE,Y
+21,Anna,Jacobs,anna.jacobs21@example.com,Portugal,Oslo,public sector,2019-02-17,premium,20600.0,0471000021,+32 471 00 00 21,MOBILE,Y
+21,Anna,Jacobs,anna.jacobs21@example.com,Portugal,Oslo,public sector,2019-02-17,premium,20600.0,0471000021,+32 471 00 00 21,MOBILE,Y
+21,Anna,Jacobs,anna.jacobs21@example.com,Portugal,Oslo,public sector,2019-02-17,premium,20600.0,0471000021,+32 471 00 00 21,MOBILE,Y
+21,Anna,Jacobs,anna.jacobs21@example.com,Portugal,Oslo,public sector,2019-02-17,premium,20600.0,0471000021,+32 471 00 00 21,MOBILE,Y
+22,Emma,Martin,emma.martin22@example.com,Brazil,Dublin,public sector,2014-06-03,"b2b,newsletter,mobile",2800.0,0471000022,+32 471 00 00 22,MOBILE,Y
+22,Emma,Martin,emma.martin22@example.com,Brazil,Dublin,public sector,2014-06-03,"b2b,newsletter,mobile",2800.0,0471000022,+32 471 00 00 22,MOBILE,Y
+22,Emma,Martin,emma.martin22@example.com,Brazil,Dublin,public sector,2014-06-03,"b2b,newsletter,mobile",2800.0,0471000022,+32 471 00 00 22,MOBILE,Y
+22,Emma,Martin,emma.martin22@example.com,Brazil,Dublin,public sector,2014-06-03,"b2b,newsletter,mobile",2800.0,0471000022,+32 471 00 00 22,MOBILE,Y
+23,Quinn,Willems,quinn.willems23@example.com,Austria,Dublin,public sector,2017-02-01,returning,45300.0,0471000023,+32 471 00 00 23,MOBILE,Y
+23,Quinn,Willems,quinn.willems23@example.com,Austria,Dublin,public sector,2017-02-01,returning,45300.0,0471000023,+32 471 00 00 23,MOBILE,Y
+23,Quinn,Willems,quinn.willems23@example.com,Austria,Dublin,public sector,2017-02-01,returning,45300.0,0471000023,+32 471 00 00 23,MOBILE,Y
+23,Quinn,Willems,quinn.willems23@example.com,Austria,Dublin,public sector,2017-02-01,returning,45300.0,0471000023,+32 471 00 00 23,MOBILE,Y
+24,Rosa,Wouters,rosa.wouters24@example.com,United States,Leuven,public sector,2014-06-18,"vip,b2b",31100.0,0471000024,+32 471 00 00 24,MOBILE,Y
+24,Rosa,Wouters,rosa.wouters24@example.com,United States,Leuven,public sector,2014-06-18,"vip,b2b",31100.0,0471000024,+32 471 00 00 24,MOBILE,Y
+24,Rosa,Wouters,rosa.wouters24@example.com,United States,Leuven,public sector,2014-06-18,"vip,b2b",31100.0,0471000024,+32 471 00 00 24,MOBILE,Y
+24,Rosa,Wouters,rosa.wouters24@example.com,United States,Leuven,public sector,2014-06-18,"vip,b2b",31100.0,0471000024,+32 471 00 00 24,MOBILE,Y
+25,Pieter,Willems,pieter.willems25@example.com,Italy,Oslo,consumer,2015-02-07,eco,35000.0,0471000025,+32 471 00 00 25,MOBILE,Y
+25,Pieter,Willems,pieter.willems25@example.com,Italy,Oslo,consumer,2015-02-07,eco,35000.0,0471000025,+32 471 00 00 25,MOBILE,Y
+25,Pieter,Willems,pieter.willems25@example.com,Italy,Oslo,consumer,2015-02-07,eco,35000.0,0471000025,+32 471 00 00 25,MOBILE,Y
+25,Pieter,Willems,pieter.willems25@example.com,Italy,Oslo,consumer,2015-02-07,eco,35000.0,0471000025,+32 471 00 00 25,MOBILE,Y
+26,Tess,Wouters,tess.wouters26@example.com,Ireland,Vienna,small business,2012-12-29,"loyal,churn-risk",5200.0,0471000026,+32 471 00 00 26,MOBILE,Y
+26,Tess,Wouters,tess.wouters26@example.com,Ireland,Vienna,small business,2012-12-29,"loyal,churn-risk",5200.0,0471000026,+32 471 00 00 26,MOBILE,Y
+26,Tess,Wouters,tess.wouters26@example.com,Ireland,Vienna,small business,2012-12-29,"loyal,churn-risk",5200.0,0471000026,+32 471 00 00 26,MOBILE,Y
+26,Tess,Wouters,tess.wouters26@example.com,Ireland,Vienna,small business,2012-12-29,"loyal,churn-risk",5200.0,0471000026,+32 471 00 00 26,MOBILE,Y
+27,Hugo,Smith,hugo.smith27@example.com,Spain,Madrid,consumer,2019-08-05,"b2b,newsletter,vip,returning,premium",19200.0,0471000027,+32 471 00 00 27,MOBILE,Y
+27,Hugo,Smith,hugo.smith27@example.com,Spain,Madrid,consumer,2019-08-05,"b2b,newsletter,vip,returning,premium",19200.0,0471000027,+32 471 00 00 27,MOBILE,Y
+27,Hugo,Smith,hugo.smith27@example.com,Spain,Madrid,consumer,2019-08-05,"b2b,newsletter,vip,returning,premium",19200.0,0471000027,+32 471 00 00 27,MOBILE,Y
+27,Hugo,Smith,hugo.smith27@example.com,Spain,Madrid,consumer,2019-08-05,"b2b,newsletter,vip,returning,premium",19200.0,0471000027,+32 471 00 00 27,MOBILE,Y
+28,Daan,Peeters,daan.peeters28@example.com,Australia,Brussels,small business,2016-06-03,"loyal,eco,mobile,premium,newsletter",22400.0,0471000028,+32 471 00 00 28,MOBILE,Y
+28,Daan,Peeters,daan.peeters28@example.com,Australia,Brussels,small business,2016-06-03,"loyal,eco,mobile,premium,newsletter",22400.0,0471000028,+32 471 00 00 28,MOBILE,Y
+28,Daan,Peeters,daan.peeters28@example.com,Australia,Brussels,small business,2016-06-03,"loyal,eco,mobile,premium,newsletter",22400.0,0471000028,+32 471 00 00 28,MOBILE,Y
+28,Daan,Peeters,daan.peeters28@example.com,Australia,Brussels,small business,2016-06-03,"loyal,eco,mobile,premium,newsletter",22400.0,0471000028,+32 471 00 00 28,MOBILE,Y
+29,Kato,Martin,kato.martin29@example.com,Italy,Paris,enterprise,2018-05-24,"loyal,newsletter,eco",28600.0,0471000029,+32 471 00 00 29,MOBILE,Y
+29,Kato,Martin,kato.martin29@example.com,Italy,Paris,enterprise,2018-05-24,"loyal,newsletter,eco",28600.0,0471000029,+32 471 00 00 29,MOBILE,Y
+29,Kato,Martin,kato.martin29@example.com,Italy,Paris,enterprise,2018-05-24,"loyal,newsletter,eco",28600.0,0471000029,+32 471 00 00 29,MOBILE,Y
+29,Kato,Martin,kato.martin29@example.com,Italy,Paris,enterprise,2018-05-24,"loyal,newsletter,eco",28600.0,0471000029,+32 471 00 00 29,MOBILE,Y
+3,Noah,Martin,noah.martin3@example.com,France,Vienna,small business,2019-06-06,"b2b,returning",25900.0,0471000003,+32 471 00 00 03,MOBILE,Y
+3,Noah,Martin,noah.martin3@example.com,France,Vienna,small business,2019-06-06,"b2b,returning",25900.0,0471000003,+32 471 00 00 03,MOBILE,Y
+3,Noah,Martin,noah.martin3@example.com,France,Vienna,small business,2019-06-06,"b2b,returning",25900.0,0471000003,+32 471 00 00 03,MOBILE,Y
+3,Noah,Martin,noah.martin3@example.com,France,Vienna,small business,2019-06-06,"b2b,returning",25900.0,0471000003,+32 471 00 00 03,MOBILE,Y
+30,Hugo,De Smet,hugo.desmet30@example.com,Ireland,Madrid,small business,2018-11-11,vip,41300.0,0471000030,+32 471 00 00 30,MOBILE,Y
+30,Hugo,De Smet,hugo.desmet30@example.com,Ireland,Madrid,small business,2018-11-11,vip,41300.0,0471000030,+32 471 00 00 30,MOBILE,Y
+30,Hugo,De Smet,hugo.desmet30@example.com,Ireland,Madrid,small business,2018-11-11,vip,41300.0,0471000030,+32 471 00 00 30,MOBILE,Y
+30,Hugo,De Smet,hugo.desmet30@example.com,Ireland,Madrid,small business,2018-11-11,vip,41300.0,0471000030,+32 471 00 00 30,MOBILE,Y
+31,Daan,Claes,daan.claes31@example.com,Switzerland,Lisbon,enterprise,2017-06-19,loyal,2600.0,0471000031,+32 471 00 00 31,MOBILE,Y
+31,Daan,Claes,daan.claes31@example.com,Switzerland,Lisbon,enterprise,2017-06-19,loyal,2600.0,0471000031,+32 471 00 00 31,MOBILE,Y
+31,Daan,Claes,daan.claes31@example.com,Switzerland,Lisbon,enterprise,2017-06-19,loyal,2600.0,0471000031,+32 471 00 00 31,MOBILE,Y
+31,Daan,Claes,daan.claes31@example.com,Switzerland,Lisbon,enterprise,2017-06-19,loyal,2600.0,0471000031,+32 471 00 00 31,MOBILE,Y
+32,Finn,Wouters,finn.wouters32@example.com,France,Brussels,small business,2014-07-07,"churn-risk,newsletter,b2b",38600.0,0471000032,+32 471 00 00 32,MOBILE,Y
+32,Finn,Wouters,finn.wouters32@example.com,France,Brussels,small business,2014-07-07,"churn-risk,newsletter,b2b",38600.0,0471000032,+32 471 00 00 32,MOBILE,Y
+32,Finn,Wouters,finn.wouters32@example.com,France,Brussels,small business,2014-07-07,"churn-risk,newsletter,b2b",38600.0,0471000032,+32 471 00 00 32,MOBILE,Y
+32,Finn,Wouters,finn.wouters32@example.com,France,Brussels,small business,2014-07-07,"churn-risk,newsletter,b2b",38600.0,0471000032,+32 471 00 00 32,MOBILE,Y
+33,Daan,Janssens,daan.janssens33@example.com,Australia,Lisbon,enterprise,2016-01-28,"promo,b2b,loyal,vip",40400.0,0471000033,+32 471 00 00 33,MOBILE,Y
+33,Daan,Janssens,daan.janssens33@example.com,Australia,Lisbon,enterprise,2016-01-28,"promo,b2b,loyal,vip",40400.0,0471000033,+32 471 00 00 33,MOBILE,Y
+33,Daan,Janssens,daan.janssens33@example.com,Australia,Lisbon,enterprise,2016-01-28,"promo,b2b,loyal,vip",40400.0,0471000033,+32 471 00 00 33,MOBILE,Y
+33,Daan,Janssens,daan.janssens33@example.com,Australia,Lisbon,enterprise,2016-01-28,"promo,b2b,loyal,vip",40400.0,0471000033,+32 471 00 00 33,MOBILE,Y
+34,Bram,Jacobs,bram.jacobs34@example.com,Austria,Leuven,small business,2017-04-11,"newsletter,eco",25000.0,0471000034,+32 471 00 00 34,MOBILE,Y
+34,Bram,Jacobs,bram.jacobs34@example.com,Austria,Leuven,small business,2017-04-11,"newsletter,eco",25000.0,0471000034,+32 471 00 00 34,MOBILE,Y
+34,Bram,Jacobs,bram.jacobs34@example.com,Austria,Leuven,small business,2017-04-11,"newsletter,eco",25000.0,0471000034,+32 471 00 00 34,MOBILE,Y
+34,Bram,Jacobs,bram.jacobs34@example.com,Austria,Leuven,small business,2017-04-11,"newsletter,eco",25000.0,0471000034,+32 471 00 00 34,MOBILE,Y
+35,Lars,Martin,lars.martin35@example.com,United States,Toronto,small business,2015-01-07,newsletter,21200.0,0471000035,+32 471 00 00 35,MOBILE,Y
+35,Lars,Martin,lars.martin35@example.com,United States,Toronto,small business,2015-01-07,newsletter,21200.0,0471000035,+32 471 00 00 35,MOBILE,Y
+35,Lars,Martin,lars.martin35@example.com,United States,Toronto,small business,2015-01-07,newsletter,21200.0,0471000035,+32 471 00 00 35,MOBILE,Y
+35,Lars,Martin,lars.martin35@example.com,United States,Toronto,small business,2015-01-07,newsletter,21200.0,0471000035,+32 471 00 00 35,MOBILE,Y
+36,Jules,Jacobs,jules.jacobs36@example.com,Denmark,Paris,consumer,2012-11-26,"loyal,churn-risk,returning",8200.0,0471000036,+32 471 00 00 36,MOBILE,Y
+36,Jules,Jacobs,jules.jacobs36@example.com,Denmark,Paris,consumer,2012-11-26,"loyal,churn-risk,returning",8200.0,0471000036,+32 471 00 00 36,MOBILE,Y
+36,Jules,Jacobs,jules.jacobs36@example.com,Denmark,Paris,consumer,2012-11-26,"loyal,churn-risk,returning",8200.0,0471000036,+32 471 00 00 36,MOBILE,Y
+36,Jules,Jacobs,jules.jacobs36@example.com,Denmark,Paris,consumer,2012-11-26,"loyal,churn-risk,returning",8200.0,0471000036,+32 471 00 00 36,MOBILE,Y
+37,Jules,Lambert,jules.lambert37@example.com,Canada,Berlin,enterprise,2015-10-04,churn-risk,7100.0,0471000037,+32 471 00 00 37,MOBILE,Y
+37,Jules,Lambert,jules.lambert37@example.com,Canada,Berlin,enterprise,2015-10-04,churn-risk,7100.0,0471000037,+32 471 00 00 37,MOBILE,Y
+37,Jules,Lambert,jules.lambert37@example.com,Canada,Berlin,enterprise,2015-10-04,churn-risk,7100.0,0471000037,+32 471 00 00 37,MOBILE,Y
+37,Jules,Lambert,jules.lambert37@example.com,Canada,Berlin,enterprise,2015-10-04,churn-risk,7100.0,0471000037,+32 471 00 00 37,MOBILE,Y
+38,Noah,Mertens,noah.mertens38@example.com,Poland,London,consumer,2018-12-30,churn-risk,8700.0,0471000038,+32 471 00 00 38,MOBILE,Y
+38,Noah,Mertens,noah.mertens38@example.com,Poland,London,consumer,2018-12-30,churn-risk,8700.0,0471000038,+32 471 00 00 38,MOBILE,Y
+38,Noah,Mertens,noah.mertens38@example.com,Poland,London,consumer,2018-12-30,churn-risk,8700.0,0471000038,+32 471 00 00 38,MOBILE,Y
+38,Noah,Mertens,noah.mertens38@example.com,Poland,London,consumer,2018-12-30,churn-risk,8700.0,0471000038,+32 471 00 00 38,MOBILE,Y
+39,Daan,Willems,daan.willems39@example.com,Belgium,Antwerp,public sector,2013-11-16,"mobile,loyal",18200.0,0471000039,+32 471 00 00 39,MOBILE,Y
+39,Daan,Willems,daan.willems39@example.com,Belgium,Antwerp,public sector,2013-11-16,"mobile,loyal",18200.0,0471000039,+32 471 00 00 39,MOBILE,Y
+39,Daan,Willems,daan.willems39@example.com,Belgium,Antwerp,public sector,2013-11-16,"mobile,loyal",18200.0,0471000039,+32 471 00 00 39,MOBILE,Y
+39,Daan,Willems,daan.willems39@example.com,Belgium,Antwerp,public sector,2013-11-16,"mobile,loyal",18200.0,0471000039,+32 471 00 00 39,MOBILE,Y
+4,Daan,Goossens,daan.goossens4@example.com,Switzerland,Rome,small business,2015-09-08,mobile,21400.0,0471000004,+32 471 00 00 04,MOBILE,Y
+4,Daan,Goossens,daan.goossens4@example.com,Switzerland,Rome,small business,2015-09-08,mobile,21400.0,0471000004,+32 471 00 00 04,MOBILE,Y
+4,Daan,Goossens,daan.goossens4@example.com,Switzerland,Rome,small business,2015-09-08,mobile,21400.0,0471000004,+32 471 00 00 04,MOBILE,Y
+4,Daan,Goossens,daan.goossens4@example.com,Switzerland,Rome,small business,2015-09-08,mobile,21400.0,0471000004,+32 471 00 00 04,MOBILE,Y
+40,Mila,Jacobs,mila.jacobs40@example.com,Spain,Leuven,public sector,2016-05-04,"returning,premium,promo",43200.0,0471000040,+32 471 00 00 40,MOBILE,Y
+40,Mila,Jacobs,mila.jacobs40@example.com,Spain,Leuven,public sector,2016-05-04,"returning,premium,promo",43200.0,0471000040,+32 471 00 00 40,MOBILE,Y
+40,Mila,Jacobs,mila.jacobs40@example.com,Spain,Leuven,public sector,2016-05-04,"returning,premium,promo",43200.0,0471000040,+32 471 00 00 40,MOBILE,Y
+40,Mila,Jacobs,mila.jacobs40@example.com,Spain,Leuven,public sector,2016-05-04,"returning,premium,promo",43200.0,0471000040,+32 471 00 00 40,MOBILE,Y
+41,Iris,Garcia,iris.garcia41@example.com,Canada,Zurich,enterprise,2012-11-12,"premium,b2b,newsletter,churn-risk,eco",37200.0,0471000041,+32 471 00 00 41,MOBILE,Y
+41,Iris,Garcia,iris.garcia41@example.com,Canada,Zurich,enterprise,2012-11-12,"premium,b2b,newsletter,churn-risk,eco",37200.0,0471000041,+32 471 00 00 41,MOBILE,Y
+41,Iris,Garcia,iris.garcia41@example.com,Canada,Zurich,enterprise,2012-11-12,"premium,b2b,newsletter,churn-risk,eco",37200.0,0471000041,+32 471 00 00 41,MOBILE,Y
+41,Iris,Garcia,iris.garcia41@example.com,Canada,Zurich,enterprise,2012-11-12,"premium,b2b,newsletter,churn-risk,eco",37200.0,0471000041,+32 471 00 00 41,MOBILE,Y
+42,Sam,Jacobs,sam.jacobs42@example.com,Spain,Vienna,public sector,2015-09-12,"promo,premium",28800.0,0471000042,+32 471 00 00 42,MOBILE,Y
+42,Sam,Jacobs,sam.jacobs42@example.com,Spain,Vienna,public sector,2015-09-12,"promo,premium",28800.0,0471000042,+32 471 00 00 42,MOBILE,Y
+42,Sam,Jacobs,sam.jacobs42@example.com,Spain,Vienna,public sector,2015-09-12,"promo,premium",28800.0,0471000042,+32 471 00 00 42,MOBILE,Y
+42,Sam,Jacobs,sam.jacobs42@example.com,Spain,Vienna,public sector,2015-09-12,"promo,premium",28800.0,0471000042,+32 471 00 00 42,MOBILE,Y
+43,Quinn,Dubois,quinn.dubois43@example.com,Ireland,Oslo,consumer,2017-09-09,"returning,loyal,mobile,newsletter",20900.0,0471000043,+32 471 00 00 43,MOBILE,Y
+43,Quinn,Dubois,quinn.dubois43@example.com,Ireland,Oslo,consumer,2017-09-09,"returning,loyal,mobile,newsletter",20900.0,0471000043,+32 471 00 00 43,MOBILE,Y
+43,Quinn,Dubois,quinn.dubois43@example.com,Ireland,Oslo,consumer,2017-09-09,"returning,loyal,mobile,newsletter",20900.0,0471000043,+32 471 00 00 43,MOBILE,Y
+43,Quinn,Dubois,quinn.dubois43@example.com,Ireland,Oslo,consumer,2017-09-09,"returning,loyal,mobile,newsletter",20900.0,0471000043,+32 471 00 00 43,MOBILE,Y
+44,Noah,Jacobs,noah.jacobs44@example.com,Netherlands,Rome,public sector,2014-06-30,"eco,premium,newsletter,promo",46800.0,0471000044,+32 471 00 00 44,MOBILE,Y
+44,Noah,Jacobs,noah.jacobs44@example.com,Netherlands,Rome,public sector,2014-06-30,"eco,premium,newsletter,promo",46800.0,0471000044,+32 471 00 00 44,MOBILE,Y
+44,Noah,Jacobs,noah.jacobs44@example.com,Netherlands,Rome,public sector,2014-06-30,"eco,premium,newsletter,promo",46800.0,0471000044,+32 471 00 00 44,MOBILE,Y
+44,Noah,Jacobs,noah.jacobs44@example.com,Netherlands,Rome,public sector,2014-06-30,"eco,premium,newsletter,promo",46800.0,0471000044,+32 471 00 00 44,MOBILE,Y
+45,Pieter,Muller,pieter.muller45@example.com,Denmark,Dublin,small business,2019-06-26,"vip,returning",4600.0,0471000045,+32 471 00 00 45,MOBILE,Y
+45,Pieter,Muller,pieter.muller45@example.com,Denmark,Dublin,small business,2019-06-26,"vip,returning",4600.0,0471000045,+32 471 00 00 45,MOBILE,Y
+45,Pieter,Muller,pieter.muller45@example.com,Denmark,Dublin,small business,2019-06-26,"vip,returning",4600.0,0471000045,+32 471 00 00 45,MOBILE,Y
+45,Pieter,Muller,pieter.muller45@example.com,Denmark,Dublin,small business,2019-06-26,"vip,returning",4600.0,0471000045,+32 471 00 00 45,MOBILE,Y
+46,Olga,Jacobs,olga.jacobs46@example.com,United States,Lisbon,public sector,2019-05-30,churn-risk,14300.0,0471000046,+32 471 00 00 46,MOBILE,Y
+46,Olga,Jacobs,olga.jacobs46@example.com,United States,Lisbon,public sector,2019-05-30,churn-risk,14300.0,0471000046,+32 471 00 00 46,MOBILE,Y
+46,Olga,Jacobs,olga.jacobs46@example.com,United States,Lisbon,public sector,2019-05-30,churn-risk,14300.0,0471000046,+32 471 00 00 46,MOBILE,Y
+46,Olga,Jacobs,olga.jacobs46@example.com,United States,Lisbon,public sector,2019-05-30,churn-risk,14300.0,0471000046,+32 471 00 00 46,MOBILE,Y
+47,Kato,Smith,kato.smith47@example.com,Poland,Paris,consumer,2016-10-17,"vip,newsletter,mobile,premium",13800.0,0471000047,+32 471 00 00 47,MOBILE,Y
+47,Kato,Smith,kato.smith47@example.com,Poland,Paris,consumer,2016-10-17,"vip,newsletter,mobile,premium",13800.0,0471000047,+32 471 00 00 47,MOBILE,Y
+47,Kato,Smith,kato.smith47@example.com,Poland,Paris,consumer,2016-10-17,"vip,newsletter,mobile,premium",13800.0,0471000047,+32 471 00 00 47,MOBILE,Y
+47,Kato,Smith,kato.smith47@example.com,Poland,Paris,consumer,2016-10-17,"vip,newsletter,mobile,premium",13800.0,0471000047,+32 471 00 00 47,MOBILE,Y
+48,Jules,Peeters,jules.peeters48@example.com,Switzerland,Berlin,enterprise,2015-10-31,"b2b,eco,promo,churn-risk,premium",45900.0,0471000048,+32 471 00 00 48,MOBILE,Y
+48,Jules,Peeters,jules.peeters48@example.com,Switzerland,Berlin,enterprise,2015-10-31,"b2b,eco,promo,churn-risk,premium",45900.0,0471000048,+32 471 00 00 48,MOBILE,Y
+48,Jules,Peeters,jules.peeters48@example.com,Switzerland,Berlin,enterprise,2015-10-31,"b2b,eco,promo,churn-risk,premium",45900.0,0471000048,+32 471 00 00 48,MOBILE,Y
+48,Jules,Peeters,jules.peeters48@example.com,Switzerland,Berlin,enterprise,2015-10-31,"b2b,eco,promo,churn-risk,premium",45900.0,0471000048,+32 471 00 00 48,MOBILE,Y
+49,Quinn,Garcia,quinn.garcia49@example.com,Sweden,Leuven,public sector,2012-11-13,vip,41900.0,0471000049,+32 471 00 00 49,MOBILE,Y
+49,Quinn,Garcia,quinn.garcia49@example.com,Sweden,Leuven,public sector,2012-11-13,vip,41900.0,0471000049,+32 471 00 00 49,MOBILE,Y
+49,Quinn,Garcia,quinn.garcia49@example.com,Sweden,Leuven,public sector,2012-11-13,vip,41900.0,0471000049,+32 471 00 00 49,MOBILE,Y
+49,Quinn,Garcia,quinn.garcia49@example.com,Sweden,Leuven,public sector,2012-11-13,vip,41900.0,0471000049,+32 471 00 00 49,MOBILE,Y
+5,Noah,Goossens,noah.goossens5@example.com,Australia,Lisbon,small business,2017-05-21,"returning,b2b,eco,mobile",9800.0,0471000005,+32 471 00 00 05,MOBILE,Y
+5,Noah,Goossens,noah.goossens5@example.com,Australia,Lisbon,small business,2017-05-21,"returning,b2b,eco,mobile",9800.0,0471000005,+32 471 00 00 05,MOBILE,Y
+5,Noah,Goossens,noah.goossens5@example.com,Australia,Lisbon,small business,2017-05-21,"returning,b2b,eco,mobile",9800.0,0471000005,+32 471 00 00 05,MOBILE,Y
+5,Noah,Goossens,noah.goossens5@example.com,Australia,Lisbon,small business,2017-05-21,"returning,b2b,eco,mobile",9800.0,0471000005,+32 471 00 00 05,MOBILE,Y
+50,Iris,Maes,iris.maes50@example.com,Switzerland,Antwerp,enterprise,2012-02-21,"b2b,mobile,vip,churn-risk",22800.0,0471000050,+32 471 00 00 50,MOBILE,Y
+50,Iris,Maes,iris.maes50@example.com,Switzerland,Antwerp,enterprise,2012-02-21,"b2b,mobile,vip,churn-risk",22800.0,0471000050,+32 471 00 00 50,MOBILE,Y
+50,Iris,Maes,iris.maes50@example.com,Switzerland,Antwerp,enterprise,2012-02-21,"b2b,mobile,vip,churn-risk",22800.0,0471000050,+32 471 00 00 50,MOBILE,Y
+50,Iris,Maes,iris.maes50@example.com,Switzerland,Antwerp,enterprise,2012-02-21,"b2b,mobile,vip,churn-risk",22800.0,0471000050,+32 471 00 00 50,MOBILE,Y
+51,Finn,Peeters,finn.peeters51@example.com,Netherlands,Madrid,consumer,2015-03-02,"promo,premium,vip",14100.0,0471000051,+32 471 00 00 51,MOBILE,Y
+51,Finn,Peeters,finn.peeters51@example.com,Netherlands,Madrid,consumer,2015-03-02,"promo,premium,vip",14100.0,0471000051,+32 471 00 00 51,MOBILE,Y
+51,Finn,Peeters,finn.peeters51@example.com,Netherlands,Madrid,consumer,2015-03-02,"promo,premium,vip",14100.0,0471000051,+32 471 00 00 51,MOBILE,Y
+51,Finn,Peeters,finn.peeters51@example.com,Netherlands,Madrid,consumer,2015-03-02,"promo,premium,vip",14100.0,0471000051,+32 471 00 00 51,MOBILE,Y
+52,Pieter,Wouters,pieter.wouters52@example.com,Netherlands,Rome,small business,2015-02-18,"mobile,newsletter,returning",34100.0,0471000052,+32 471 00 00 52,MOBILE,Y
+52,Pieter,Wouters,pieter.wouters52@example.com,Netherlands,Rome,small business,2015-02-18,"mobile,newsletter,returning",34100.0,0471000052,+32 471 00 00 52,MOBILE,Y
+52,Pieter,Wouters,pieter.wouters52@example.com,Netherlands,Rome,small business,2015-02-18,"mobile,newsletter,returning",34100.0,0471000052,+32 471 00 00 52,MOBILE,Y
+52,Pieter,Wouters,pieter.wouters52@example.com,Netherlands,Rome,small business,2015-02-18,"mobile,newsletter,returning",34100.0,0471000052,+32 471 00 00 52,MOBILE,Y
+53,Finn,Dubois,finn.dubois53@example.com,France,Madrid,public sector,2014-06-07,"b2b,newsletter,loyal,vip,mobile",27200.0,0471000053,+32 471 00 00 53,MOBILE,Y
+53,Finn,Dubois,finn.dubois53@example.com,France,Madrid,public sector,2014-06-07,"b2b,newsletter,loyal,vip,mobile",27200.0,0471000053,+32 471 00 00 53,MOBILE,Y
+53,Finn,Dubois,finn.dubois53@example.com,France,Madrid,public sector,2014-06-07,"b2b,newsletter,loyal,vip,mobile",27200.0,0471000053,+32 471 00 00 53,MOBILE,Y
+53,Finn,Dubois,finn.dubois53@example.com,France,Madrid,public sector,2014-06-07,"b2b,newsletter,loyal,vip,mobile",27200.0,0471000053,+32 471 00 00 53,MOBILE,Y
+54,Olga,Martin,olga.martin54@example.com,Belgium,Rome,public sector,2015-01-06,"newsletter,returning,premium,vip,promo",45800.0,0471000054,+32 471 00 00 54,MOBILE,Y
+54,Olga,Martin,olga.martin54@example.com,Belgium,Rome,public sector,2015-01-06,"newsletter,returning,premium,vip,promo",45800.0,0471000054,+32 471 00 00 54,MOBILE,Y
+54,Olga,Martin,olga.martin54@example.com,Belgium,Rome,public sector,2015-01-06,"newsletter,returning,premium,vip,promo",45800.0,0471000054,+32 471 00 00 54,MOBILE,Y
+54,Olga,Martin,olga.martin54@example.com,Belgium,Rome,public sector,2015-01-06,"newsletter,returning,premium,vip,promo",45800.0,0471000054,+32 471 00 00 54,MOBILE,Y
+55,Greta,Goossens,greta.goossens55@example.com,Brazil,Dublin,enterprise,2016-03-17,"premium,churn-risk,vip",38900.0,0471000055,+32 471 00 00 55,MOBILE,Y
+55,Greta,Goossens,greta.goossens55@example.com,Brazil,Dublin,enterprise,2016-03-17,"premium,churn-risk,vip",38900.0,0471000055,+32 471 00 00 55,MOBILE,Y
+55,Greta,Goossens,greta.goossens55@example.com,Brazil,Dublin,enterprise,2016-03-17,"premium,churn-risk,vip",38900.0,0471000055,+32 471 00 00 55,MOBILE,Y
+55,Greta,Goossens,greta.goossens55@example.com,Brazil,Dublin,enterprise,2016-03-17,"premium,churn-risk,vip",38900.0,0471000055,+32 471 00 00 55,MOBILE,Y
+56,Anna,Jacobs,anna.jacobs56@example.com,Switzerland,Amsterdam,consumer,2018-10-02,"newsletter,returning,mobile,premium",18600.0,0471000056,+32 471 00 00 56,MOBILE,Y
+56,Anna,Jacobs,anna.jacobs56@example.com,Switzerland,Amsterdam,consumer,2018-10-02,"newsletter,returning,mobile,premium",18600.0,0471000056,+32 471 00 00 56,MOBILE,Y
+56,Anna,Jacobs,anna.jacobs56@example.com,Switzerland,Amsterdam,consumer,2018-10-02,"newsletter,returning,mobile,premium",18600.0,0471000056,+32 471 00 00 56,MOBILE,Y
+56,Anna,Jacobs,anna.jacobs56@example.com,Switzerland,Amsterdam,consumer,2018-10-02,"newsletter,returning,mobile,premium",18600.0,0471000056,+32 471 00 00 56,MOBILE,Y
+57,Finn,Maes,finn.maes57@example.com,Italy,Paris,small business,2017-04-02,"returning,loyal,eco,promo",45100.0,0471000057,+32 471 00 00 57,MOBILE,Y
+57,Finn,Maes,finn.maes57@example.com,Italy,Paris,small business,2017-04-02,"returning,loyal,eco,promo",45100.0,0471000057,+32 471 00 00 57,MOBILE,Y
+57,Finn,Maes,finn.maes57@example.com,Italy,Paris,small business,2017-04-02,"returning,loyal,eco,promo",45100.0,0471000057,+32 471 00 00 57,MOBILE,Y
+57,Finn,Maes,finn.maes57@example.com,Italy,Paris,small business,2017-04-02,"returning,loyal,eco,promo",45100.0,0471000057,+32 471 00 00 57,MOBILE,Y
+58,Finn,Dubois,finn.dubois58@example.com,Ireland,Amsterdam,public sector,2015-05-01,"eco,churn-risk",44700.0,0471000058,+32 471 00 00 58,MOBILE,Y
+58,Finn,Dubois,finn.dubois58@example.com,Ireland,Amsterdam,public sector,2015-05-01,"eco,churn-risk",44700.0,0471000058,+32 471 00 00 58,MOBILE,Y
+58,Finn,Dubois,finn.dubois58@example.com,Ireland,Amsterdam,public sector,2015-05-01,"eco,churn-risk",44700.0,0471000058,+32 471 00 00 58,MOBILE,Y
+58,Finn,Dubois,finn.dubois58@example.com,Ireland,Amsterdam,public sector,2015-05-01,"eco,churn-risk",44700.0,0471000058,+32 471 00 00 58,MOBILE,Y
+59,Pieter,Jacobs,pieter.jacobs59@example.com,United States,Leuven,consumer,2013-06-18,"newsletter,eco,churn-risk",50000.0,0471000059,+32 471 00 00 59,MOBILE,Y
+59,Pieter,Jacobs,pieter.jacobs59@example.com,United States,Leuven,consumer,2013-06-18,"newsletter,eco,churn-risk",50000.0,0471000059,+32 471 00 00 59,MOBILE,Y
+59,Pieter,Jacobs,pieter.jacobs59@example.com,United States,Leuven,consumer,2013-06-18,"newsletter,eco,churn-risk",50000.0,0471000059,+32 471 00 00 59,MOBILE,Y
+59,Pieter,Jacobs,pieter.jacobs59@example.com,United States,Leuven,consumer,2013-06-18,"newsletter,eco,churn-risk",50000.0,0471000059,+32 471 00 00 59,MOBILE,Y
+6,Noah,Garcia,noah.garcia6@example.com,Italy,Lisbon,enterprise,2016-03-24,premium,1400.0,0471000006,+32 471 00 00 06,MOBILE,Y
+6,Noah,Garcia,noah.garcia6@example.com,Italy,Lisbon,enterprise,2016-03-24,premium,1400.0,0471000006,+32 471 00 00 06,MOBILE,Y
+6,Noah,Garcia,noah.garcia6@example.com,Italy,Lisbon,enterprise,2016-03-24,premium,1400.0,0471000006,+32 471 00 00 06,MOBILE,Y
+6,Noah,Garcia,noah.garcia6@example.com,Italy,Lisbon,enterprise,2016-03-24,premium,1400.0,0471000006,+32 471 00 00 06,MOBILE,Y
+60,Emma,Janssens,emma.janssens60@example.com,Norway,Oslo,enterprise,2018-12-24,"mobile,churn-risk,newsletter,eco",17900.0,0471000060,+32 471 00 00 60,MOBILE,Y
+60,Emma,Janssens,emma.janssens60@example.com,Norway,Oslo,enterprise,2018-12-24,"mobile,churn-risk,newsletter,eco",17900.0,0471000060,+32 471 00 00 60,MOBILE,Y
+60,Emma,Janssens,emma.janssens60@example.com,Norway,Oslo,enterprise,2018-12-24,"mobile,churn-risk,newsletter,eco",17900.0,0471000060,+32 471 00 00 60,MOBILE,Y
+60,Emma,Janssens,emma.janssens60@example.com,Norway,Oslo,enterprise,2018-12-24,"mobile,churn-risk,newsletter,eco",17900.0,0471000060,+32 471 00 00 60,MOBILE,Y
+61,Iris,Willems,iris.willems61@example.com,Austria,Dublin,enterprise,2014-08-01,"newsletter,b2b",46400.0,0471000061,+32 471 00 00 61,MOBILE,Y
+61,Iris,Willems,iris.willems61@example.com,Austria,Dublin,enterprise,2014-08-01,"newsletter,b2b",46400.0,0471000061,+32 471 00 00 61,MOBILE,Y
+61,Iris,Willems,iris.willems61@example.com,Austria,Dublin,enterprise,2014-08-01,"newsletter,b2b",46400.0,0471000061,+32 471 00 00 61,MOBILE,Y
+61,Iris,Willems,iris.willems61@example.com,Austria,Dublin,enterprise,2014-08-01,"newsletter,b2b",46400.0,0471000061,+32 471 00 00 61,MOBILE,Y
+62,Finn,Mertens,finn.mertens62@example.com,Japan,Lisbon,consumer,2018-11-20,"returning,churn-risk,premium,loyal",35800.0,0471000062,+32 471 00 00 62,MOBILE,Y
+62,Finn,Mertens,finn.mertens62@example.com,Japan,Lisbon,consumer,2018-11-20,"returning,churn-risk,premium,loyal",35800.0,0471000062,+32 471 00 00 62,MOBILE,Y
+62,Finn,Mertens,finn.mertens62@example.com,Japan,Lisbon,consumer,2018-11-20,"returning,churn-risk,premium,loyal",35800.0,0471000062,+32 471 00 00 62,MOBILE,Y
+62,Finn,Mertens,finn.mertens62@example.com,Japan,Lisbon,consumer,2018-11-20,"returning,churn-risk,premium,loyal",35800.0,0471000062,+32 471 00 00 62,MOBILE,Y
+63,Jules,Garcia,jules.garcia63@example.com,Norway,Madrid,consumer,2018-07-19,"newsletter,loyal,vip",1000.0,0471000063,+32 471 00 00 63,MOBILE,Y
+63,Jules,Garcia,jules.garcia63@example.com,Norway,Madrid,consumer,2018-07-19,"newsletter,loyal,vip",1000.0,0471000063,+32 471 00 00 63,MOBILE,Y
+63,Jules,Garcia,jules.garcia63@example.com,Norway,Madrid,consumer,2018-07-19,"newsletter,loyal,vip",1000.0,0471000063,+32 471 00 00 63,MOBILE,Y
+63,Jules,Garcia,jules.garcia63@example.com,Norway,Madrid,consumer,2018-07-19,"newsletter,loyal,vip",1000.0,0471000063,+32 471 00 00 63,MOBILE,Y
+64,Hugo,De Smet,hugo.desmet64@example.com,France,Antwerp,small business,2014-08-25,loyal,26700.0,0471000064,+32 471 00 00 64,MOBILE,Y
+64,Hugo,De Smet,hugo.desmet64@example.com,France,Antwerp,small business,2014-08-25,loyal,26700.0,0471000064,+32 471 00 00 64,MOBILE,Y
+64,Hugo,De Smet,hugo.desmet64@example.com,France,Antwerp,small business,2014-08-25,loyal,26700.0,0471000064,+32 471 00 00 64,MOBILE,Y
+64,Hugo,De Smet,hugo.desmet64@example.com,France,Antwerp,small business,2014-08-25,loyal,26700.0,0471000064,+32 471 00 00 64,MOBILE,Y
+65,Rosa,Garcia,rosa.garcia65@example.com,Germany,London,enterprise,2015-07-27,mobile,36900.0,0471000065,+32 471 00 00 65,MOBILE,Y
+65,Rosa,Garcia,rosa.garcia65@example.com,Germany,London,enterprise,2015-07-27,mobile,36900.0,0471000065,+32 471 00 00 65,MOBILE,Y
+65,Rosa,Garcia,rosa.garcia65@example.com,Germany,London,enterprise,2015-07-27,mobile,36900.0,0471000065,+32 471 00 00 65,MOBILE,Y
+65,Rosa,Garcia,rosa.garcia65@example.com,Germany,London,enterprise,2015-07-27,mobile,36900.0,0471000065,+32 471 00 00 65,MOBILE,Y
+66,Quinn,Wouters,quinn.wouters66@example.com,France,Paris,enterprise,2013-01-18,"promo,loyal,mobile",30900.0,0471000066,+32 471 00 00 66,MOBILE,Y
+66,Quinn,Wouters,quinn.wouters66@example.com,France,Paris,enterprise,2013-01-18,"promo,loyal,mobile",30900.0,0471000066,+32 471 00 00 66,MOBILE,Y
+66,Quinn,Wouters,quinn.wouters66@example.com,France,Paris,enterprise,2013-01-18,"promo,loyal,mobile",30900.0,0471000066,+32 471 00 00 66,MOBILE,Y
+66,Quinn,Wouters,quinn.wouters66@example.com,France,Paris,enterprise,2013-01-18,"promo,loyal,mobile",30900.0,0471000066,+32 471 00 00 66,MOBILE,Y
+67,Hugo,Mertens,hugo.mertens67@example.com,Brazil,Lisbon,consumer,2014-02-21,mobile,34200.0,0471000067,+32 471 00 00 67,MOBILE,Y
+67,Hugo,Mertens,hugo.mertens67@example.com,Brazil,Lisbon,consumer,2014-02-21,mobile,34200.0,0471000067,+32 471 00 00 67,MOBILE,Y
+67,Hugo,Mertens,hugo.mertens67@example.com,Brazil,Lisbon,consumer,2014-02-21,mobile,34200.0,0471000067,+32 471 00 00 67,MOBILE,Y
+67,Hugo,Mertens,hugo.mertens67@example.com,Brazil,Lisbon,consumer,2014-02-21,mobile,34200.0,0471000067,+32 471 00 00 67,MOBILE,Y
+68,Bram,Peeters,bram.peeters68@example.com,United Kingdom,Oslo,enterprise,2018-04-22,"b2b,returning,promo,newsletter",47300.0,0471000068,+32 471 00 00 68,MOBILE,Y
+68,Bram,Peeters,bram.peeters68@example.com,United Kingdom,Oslo,enterprise,2018-04-22,"b2b,returning,promo,newsletter",47300.0,0471000068,+32 471 00 00 68,MOBILE,Y
+68,Bram,Peeters,bram.peeters68@example.com,United Kingdom,Oslo,enterprise,2018-04-22,"b2b,returning,promo,newsletter",47300.0,0471000068,+32 471 00 00 68,MOBILE,Y
+68,Bram,Peeters,bram.peeters68@example.com,United Kingdom,Oslo,enterprise,2018-04-22,"b2b,returning,promo,newsletter",47300.0,0471000068,+32 471 00 00 68,MOBILE,Y
+69,Bram,Goossens,bram.goossens69@example.com,Sweden,Zurich,consumer,2012-04-02,"returning,premium,loyal,vip",31800.0,0471000069,+32 471 00 00 69,MOBILE,Y
+69,Bram,Goossens,bram.goossens69@example.com,Sweden,Zurich,consumer,2012-04-02,"returning,premium,loyal,vip",31800.0,0471000069,+32 471 00 00 69,MOBILE,Y
+69,Bram,Goossens,bram.goossens69@example.com,Sweden,Zurich,consumer,2012-04-02,"returning,premium,loyal,vip",31800.0,0471000069,+32 471 00 00 69,MOBILE,Y
+69,Bram,Goossens,bram.goossens69@example.com,Sweden,Zurich,consumer,2012-04-02,"returning,premium,loyal,vip",31800.0,0471000069,+32 471 00 00 69,MOBILE,Y
+7,Iris,De Smet,iris.desmet7@example.com,Switzerland,Rome,enterprise,2019-11-24,"eco,newsletter,promo",21800.0,0471000007,+32 471 00 00 07,MOBILE,Y
+7,Iris,De Smet,iris.desmet7@example.com,Switzerland,Rome,enterprise,2019-11-24,"eco,newsletter,promo",21800.0,0471000007,+32 471 00 00 07,MOBILE,Y
+7,Iris,De Smet,iris.desmet7@example.com,Switzerland,Rome,enterprise,2019-11-24,"eco,newsletter,promo",21800.0,0471000007,+32 471 00 00 07,MOBILE,Y
+7,Iris,De Smet,iris.desmet7@example.com,Switzerland,Rome,enterprise,2019-11-24,"eco,newsletter,promo",21800.0,0471000007,+32 471 00 00 07,MOBILE,Y
+70,Greta,Garcia,greta.garcia70@example.com,Ireland,Dublin,public sector,2016-04-25,"premium,vip,loyal,promo",36200.0,0471000070,+32 471 00 00 70,MOBILE,Y
+70,Greta,Garcia,greta.garcia70@example.com,Ireland,Dublin,public sector,2016-04-25,"premium,vip,loyal,promo",36200.0,0471000070,+32 471 00 00 70,MOBILE,Y
+70,Greta,Garcia,greta.garcia70@example.com,Ireland,Dublin,public sector,2016-04-25,"premium,vip,loyal,promo",36200.0,0471000070,+32 471 00 00 70,MOBILE,Y
+70,Greta,Garcia,greta.garcia70@example.com,Ireland,Dublin,public sector,2016-04-25,"premium,vip,loyal,promo",36200.0,0471000070,+32 471 00 00 70,MOBILE,Y
+71,Daan,Goossens,daan.goossens71@example.com,Spain,Brussels,small business,2014-03-15,"vip,churn-risk,returning",39600.0,0471000071,+32 471 00 00 71,MOBILE,Y
+71,Daan,Goossens,daan.goossens71@example.com,Spain,Brussels,small business,2014-03-15,"vip,churn-risk,returning",39600.0,0471000071,+32 471 00 00 71,MOBILE,Y
+71,Daan,Goossens,daan.goossens71@example.com,Spain,Brussels,small business,2014-03-15,"vip,churn-risk,returning",39600.0,0471000071,+32 471 00 00 71,MOBILE,Y
+71,Daan,Goossens,daan.goossens71@example.com,Spain,Brussels,small business,2014-03-15,"vip,churn-risk,returning",39600.0,0471000071,+32 471 00 00 71,MOBILE,Y
+72,Chloe,Claes,chloe.claes72@example.com,France,Dublin,enterprise,2013-03-09,"eco,newsletter,loyal,promo",32800.0,0471000072,+32 471 00 00 72,MOBILE,Y
+72,Chloe,Claes,chloe.claes72@example.com,France,Dublin,enterprise,2013-03-09,"eco,newsletter,loyal,promo",32800.0,0471000072,+32 471 00 00 72,MOBILE,Y
+72,Chloe,Claes,chloe.claes72@example.com,France,Dublin,enterprise,2013-03-09,"eco,newsletter,loyal,promo",32800.0,0471000072,+32 471 00 00 72,MOBILE,Y
+72,Chloe,Claes,chloe.claes72@example.com,France,Dublin,enterprise,2013-03-09,"eco,newsletter,loyal,promo",32800.0,0471000072,+32 471 00 00 72,MOBILE,Y
+73,Bram,Dubois,bram.dubois73@example.com,Spain,Madrid,small business,2012-04-05,"promo,churn-risk,premium,eco",24600.0,0471000073,+32 471 00 00 73,MOBILE,Y
+73,Bram,Dubois,bram.dubois73@example.com,Spain,Madrid,small business,2012-04-05,"promo,churn-risk,premium,eco",24600.0,0471000073,+32 471 00 00 73,MOBILE,Y
+73,Bram,Dubois,bram.dubois73@example.com,Spain,Madrid,small business,2012-04-05,"promo,churn-risk,premium,eco",24600.0,0471000073,+32 471 00 00 73,MOBILE,Y
+73,Bram,Dubois,bram.dubois73@example.com,Spain,Madrid,small business,2012-04-05,"promo,churn-risk,premium,eco",24600.0,0471000073,+32 471 00 00 73,MOBILE,Y
+74,Tess,Willems,tess.willems74@example.com,Portugal,Lisbon,public sector,2014-07-24,b2b,27200.0,0471000074,+32 471 00 00 74,MOBILE,Y
+74,Tess,Willems,tess.willems74@example.com,Portugal,Lisbon,public sector,2014-07-24,b2b,27200.0,0471000074,+32 471 00 00 74,MOBILE,Y
+74,Tess,Willems,tess.willems74@example.com,Portugal,Lisbon,public sector,2014-07-24,b2b,27200.0,0471000074,+32 471 00 00 74,MOBILE,Y
+74,Tess,Willems,tess.willems74@example.com,Portugal,Lisbon,public sector,2014-07-24,b2b,27200.0,0471000074,+32 471 00 00 74,MOBILE,Y
+75,Kato,Peeters,kato.peeters75@example.com,United States,Berlin,public sector,2017-05-27,promo,13600.0,0471000075,+32 471 00 00 75,MOBILE,Y
+75,Kato,Peeters,kato.peeters75@example.com,United States,Berlin,public sector,2017-05-27,promo,13600.0,0471000075,+32 471 00 00 75,MOBILE,Y
+75,Kato,Peeters,kato.peeters75@example.com,United States,Berlin,public sector,2017-05-27,promo,13600.0,0471000075,+32 471 00 00 75,MOBILE,Y
+75,Kato,Peeters,kato.peeters75@example.com,United States,Berlin,public sector,2017-05-27,promo,13600.0,0471000075,+32 471 00 00 75,MOBILE,Y
+76,Olga,Wouters,olga.wouters76@example.com,Switzerland,Lisbon,consumer,2019-03-21,promo,9900.0,0471000076,+32 471 00 00 76,MOBILE,Y
+76,Olga,Wouters,olga.wouters76@example.com,Switzerland,Lisbon,consumer,2019-03-21,promo,9900.0,0471000076,+32 471 00 00 76,MOBILE,Y
+76,Olga,Wouters,olga.wouters76@example.com,Switzerland,Lisbon,consumer,2019-03-21,promo,9900.0,0471000076,+32 471 00 00 76,MOBILE,Y
+76,Olga,Wouters,olga.wouters76@example.com,Switzerland,Lisbon,consumer,2019-03-21,promo,9900.0,0471000076,+32 471 00 00 76,MOBILE,Y
+77,Rosa,Maes,rosa.maes77@example.com,Austria,Amsterdam,consumer,2019-10-26,premium,30800.0,0471000077,+32 471 00 00 77,MOBILE,Y
+77,Rosa,Maes,rosa.maes77@example.com,Austria,Amsterdam,consumer,2019-10-26,premium,30800.0,0471000077,+32 471 00 00 77,MOBILE,Y
+77,Rosa,Maes,rosa.maes77@example.com,Austria,Amsterdam,consumer,2019-10-26,premium,30800.0,0471000077,+32 471 00 00 77,MOBILE,Y
+77,Rosa,Maes,rosa.maes77@example.com,Austria,Amsterdam,consumer,2019-10-26,premium,30800.0,0471000077,+32 471 00 00 77,MOBILE,Y
+78,Emma,Martin,emma.martin78@example.com,Japan,Vienna,enterprise,2016-04-06,b2b,37100.0,0471000078,+32 471 00 00 78,MOBILE,Y
+78,Emma,Martin,emma.martin78@example.com,Japan,Vienna,enterprise,2016-04-06,b2b,37100.0,0471000078,+32 471 00 00 78,MOBILE,Y
+78,Emma,Martin,emma.martin78@example.com,Japan,Vienna,enterprise,2016-04-06,b2b,37100.0,0471000078,+32 471 00 00 78,MOBILE,Y
+78,Emma,Martin,emma.martin78@example.com,Japan,Vienna,enterprise,2016-04-06,b2b,37100.0,0471000078,+32 471 00 00 78,MOBILE,Y
+79,Jules,Dubois,jules.dubois79@example.com,Netherlands,Lisbon,consumer,2017-08-07,"promo,mobile",34700.0,0471000079,+32 471 00 00 79,MOBILE,Y
+79,Jules,Dubois,jules.dubois79@example.com,Netherlands,Lisbon,consumer,2017-08-07,"promo,mobile",34700.0,0471000079,+32 471 00 00 79,MOBILE,Y
+79,Jules,Dubois,jules.dubois79@example.com,Netherlands,Lisbon,consumer,2017-08-07,"promo,mobile",34700.0,0471000079,+32 471 00 00 79,MOBILE,Y
+79,Jules,Dubois,jules.dubois79@example.com,Netherlands,Lisbon,consumer,2017-08-07,"promo,mobile",34700.0,0471000079,+32 471 00 00 79,MOBILE,Y
+8,Lars,Wouters,lars.wouters8@example.com,United Kingdom,Ghent,small business,2014-05-12,"returning,promo,loyal,eco,vip",26200.0,0471000008,+32 471 00 00 08,MOBILE,Y
+8,Lars,Wouters,lars.wouters8@example.com,United Kingdom,Ghent,small business,2014-05-12,"returning,promo,loyal,eco,vip",26200.0,0471000008,+32 471 00 00 08,MOBILE,Y
+8,Lars,Wouters,lars.wouters8@example.com,United Kingdom,Ghent,small business,2014-05-12,"returning,promo,loyal,eco,vip",26200.0,0471000008,+32 471 00 00 08,MOBILE,Y
+8,Lars,Wouters,lars.wouters8@example.com,United Kingdom,Ghent,small business,2014-05-12,"returning,promo,loyal,eco,vip",26200.0,0471000008,+32 471 00 00 08,MOBILE,Y
+80,Tess,De Smet,tess.desmet80@example.com,Spain,Lisbon,consumer,2016-04-10,"promo,vip,returning",43100.0,0471000080,+32 471 00 00 80,MOBILE,Y
+80,Tess,De Smet,tess.desmet80@example.com,Spain,Lisbon,consumer,2016-04-10,"promo,vip,returning",43100.0,0471000080,+32 471 00 00 80,MOBILE,Y
+80,Tess,De Smet,tess.desmet80@example.com,Spain,Lisbon,consumer,2016-04-10,"promo,vip,returning",43100.0,0471000080,+32 471 00 00 80,MOBILE,Y
+80,Tess,De Smet,tess.desmet80@example.com,Spain,Lisbon,consumer,2016-04-10,"promo,vip,returning",43100.0,0471000080,+32 471 00 00 80,MOBILE,Y
+81,Rosa,Claes,rosa.claes81@example.com,Austria,Paris,enterprise,2018-05-04,"loyal,vip",49300.0,0471000081,+32 471 00 00 81,MOBILE,Y
+81,Rosa,Claes,rosa.claes81@example.com,Austria,Paris,enterprise,2018-05-04,"loyal,vip",49300.0,0471000081,+32 471 00 00 81,MOBILE,Y
+81,Rosa,Claes,rosa.claes81@example.com,Austria,Paris,enterprise,2018-05-04,"loyal,vip",49300.0,0471000081,+32 471 00 00 81,MOBILE,Y
+81,Rosa,Claes,rosa.claes81@example.com,Austria,Paris,enterprise,2018-05-04,"loyal,vip",49300.0,0471000081,+32 471 00 00 81,MOBILE,Y
+82,Lars,Peeters,lars.peeters82@example.com,Austria,Rome,small business,2017-01-09,"loyal,eco,b2b",25700.0,0471000082,+32 471 00 00 82,MOBILE,Y
+82,Lars,Peeters,lars.peeters82@example.com,Austria,Rome,small business,2017-01-09,"loyal,eco,b2b",25700.0,0471000082,+32 471 00 00 82,MOBILE,Y
+82,Lars,Peeters,lars.peeters82@example.com,Austria,Rome,small business,2017-01-09,"loyal,eco,b2b",25700.0,0471000082,+32 471 00 00 82,MOBILE,Y
+82,Lars,Peeters,lars.peeters82@example.com,Austria,Rome,small business,2017-01-09,"loyal,eco,b2b",25700.0,0471000082,+32 471 00 00 82,MOBILE,Y
+83,Jules,Lambert,jules.lambert83@example.com,Netherlands,Amsterdam,enterprise,2017-09-12,loyal,30600.0,0471000083,+32 471 00 00 83,MOBILE,Y
+83,Jules,Lambert,jules.lambert83@example.com,Netherlands,Amsterdam,enterprise,2017-09-12,loyal,30600.0,0471000083,+32 471 00 00 83,MOBILE,Y
+83,Jules,Lambert,jules.lambert83@example.com,Netherlands,Amsterdam,enterprise,2017-09-12,loyal,30600.0,0471000083,+32 471 00 00 83,MOBILE,Y
+83,Jules,Lambert,jules.lambert83@example.com,Netherlands,Amsterdam,enterprise,2017-09-12,loyal,30600.0,0471000083,+32 471 00 00 83,MOBILE,Y
+84,Sam,Janssens,sam.janssens84@example.com,Germany,Rome,enterprise,2016-01-04,"mobile,newsletter",43500.0,0471000084,+32 471 00 00 84,MOBILE,Y
+84,Sam,Janssens,sam.janssens84@example.com,Germany,Rome,enterprise,2016-01-04,"mobile,newsletter",43500.0,0471000084,+32 471 00 00 84,MOBILE,Y
+84,Sam,Janssens,sam.janssens84@example.com,Germany,Rome,enterprise,2016-01-04,"mobile,newsletter",43500.0,0471000084,+32 471 00 00 84,MOBILE,Y
+84,Sam,Janssens,sam.janssens84@example.com,Germany,Rome,enterprise,2016-01-04,"mobile,newsletter",43500.0,0471000084,+32 471 00 00 84,MOBILE,Y
+85,Anna,Maes,anna.maes85@example.com,France,Dublin,small business,2015-10-20,"loyal,newsletter,promo,b2b",39500.0,0471000085,+32 471 00 00 85,MOBILE,Y
+85,Anna,Maes,anna.maes85@example.com,France,Dublin,small business,2015-10-20,"loyal,newsletter,promo,b2b",39500.0,0471000085,+32 471 00 00 85,MOBILE,Y
+85,Anna,Maes,anna.maes85@example.com,France,Dublin,small business,2015-10-20,"loyal,newsletter,promo,b2b",39500.0,0471000085,+32 471 00 00 85,MOBILE,Y
+85,Anna,Maes,anna.maes85@example.com,France,Dublin,small business,2015-10-20,"loyal,newsletter,promo,b2b",39500.0,0471000085,+32 471 00 00 85,MOBILE,Y
+86,Greta,Jacobs,greta.jacobs86@example.com,France,Madrid,enterprise,2016-12-13,"b2b,eco,vip",49000.0,0471000086,+32 471 00 00 86,MOBILE,Y
+86,Greta,Jacobs,greta.jacobs86@example.com,France,Madrid,enterprise,2016-12-13,"b2b,eco,vip",49000.0,0471000086,+32 471 00 00 86,MOBILE,Y
+86,Greta,Jacobs,greta.jacobs86@example.com,France,Madrid,enterprise,2016-12-13,"b2b,eco,vip",49000.0,0471000086,+32 471 00 00 86,MOBILE,Y
+86,Greta,Jacobs,greta.jacobs86@example.com,France,Madrid,enterprise,2016-12-13,"b2b,eco,vip",49000.0,0471000086,+32 471 00 00 86,MOBILE,Y
+87,Tess,Martin,tess.martin87@example.com,Norway,Vienna,consumer,2015-07-15,"loyal,eco,newsletter",31700.0,0471000087,+32 471 00 00 87,MOBILE,Y
+87,Tess,Martin,tess.martin87@example.com,Norway,Vienna,consumer,2015-07-15,"loyal,eco,newsletter",31700.0,0471000087,+32 471 00 00 87,MOBILE,Y
+87,Tess,Martin,tess.martin87@example.com,Norway,Vienna,consumer,2015-07-15,"loyal,eco,newsletter",31700.0,0471000087,+32 471 00 00 87,MOBILE,Y
+87,Tess,Martin,tess.martin87@example.com,Norway,Vienna,consumer,2015-07-15,"loyal,eco,newsletter",31700.0,0471000087,+32 471 00 00 87,MOBILE,Y
+88,Jules,Lambert,jules.lambert88@example.com,Ireland,Amsterdam,consumer,2018-05-01,"newsletter,returning,promo,premium,vip",33900.0,0471000088,+32 471 00 00 88,MOBILE,Y
+88,Jules,Lambert,jules.lambert88@example.com,Ireland,Amsterdam,consumer,2018-05-01,"newsletter,returning,promo,premium,vip",33900.0,0471000088,+32 471 00 00 88,MOBILE,Y
+88,Jules,Lambert,jules.lambert88@example.com,Ireland,Amsterdam,consumer,2018-05-01,"newsletter,returning,promo,premium,vip",33900.0,0471000088,+32 471 00 00 88,MOBILE,Y
+88,Jules,Lambert,jules.lambert88@example.com,Ireland,Amsterdam,consumer,2018-05-01,"newsletter,returning,promo,premium,vip",33900.0,0471000088,+32 471 00 00 88,MOBILE,Y
+89,Rosa,Dubois,rosa.dubois89@example.com,France,Berlin,consumer,2016-10-31,"vip,newsletter,eco,promo",1400.0,0471000089,+32 471 00 00 89,MOBILE,Y
+89,Rosa,Dubois,rosa.dubois89@example.com,France,Berlin,consumer,2016-10-31,"vip,newsletter,eco,promo",1400.0,0471000089,+32 471 00 00 89,MOBILE,Y
+89,Rosa,Dubois,rosa.dubois89@example.com,France,Berlin,consumer,2016-10-31,"vip,newsletter,eco,promo",1400.0,0471000089,+32 471 00 00 89,MOBILE,Y
+89,Rosa,Dubois,rosa.dubois89@example.com,France,Berlin,consumer,2016-10-31,"vip,newsletter,eco,promo",1400.0,0471000089,+32 471 00 00 89,MOBILE,Y
+9,Olga,De Smet,olga.desmet9@example.com,Germany,Zurich,public sector,2013-02-06,newsletter,3400.0,0471000009,+32 471 00 00 09,MOBILE,Y
+9,Olga,De Smet,olga.desmet9@example.com,Germany,Zurich,public sector,2013-02-06,newsletter,3400.0,0471000009,+32 471 00 00 09,MOBILE,Y
+9,Olga,De Smet,olga.desmet9@example.com,Germany,Zurich,public sector,2013-02-06,newsletter,3400.0,0471000009,+32 471 00 00 09,MOBILE,Y
+9,Olga,De Smet,olga.desmet9@example.com,Germany,Zurich,public sector,2013-02-06,newsletter,3400.0,0471000009,+32 471 00 00 09,MOBILE,Y
+90,Rosa,Muller,rosa.muller90@example.com,France,Dublin,small business,2012-09-30,"mobile,premium,churn-risk,newsletter,loyal",20400.0,0471000090,+32 471 00 00 90,MOBILE,Y
+90,Rosa,Muller,rosa.muller90@example.com,France,Dublin,small business,2012-09-30,"mobile,premium,churn-risk,newsletter,loyal",20400.0,0471000090,+32 471 00 00 90,MOBILE,Y
+90,Rosa,Muller,rosa.muller90@example.com,France,Dublin,small business,2012-09-30,"mobile,premium,churn-risk,newsletter,loyal",20400.0,0471000090,+32 471 00 00 90,MOBILE,Y
+90,Rosa,Muller,rosa.muller90@example.com,France,Dublin,small business,2012-09-30,"mobile,premium,churn-risk,newsletter,loyal",20400.0,0471000090,+32 471 00 00 90,MOBILE,Y
+91,Anna,Lambert,anna.lambert91@example.com,Denmark,Zurich,small business,2015-06-19,"returning,newsletter",12300.0,0471000091,+32 471 00 00 91,MOBILE,Y
+91,Anna,Lambert,anna.lambert91@example.com,Denmark,Zurich,small business,2015-06-19,"returning,newsletter",12300.0,0471000091,+32 471 00 00 91,MOBILE,Y
+91,Anna,Lambert,anna.lambert91@example.com,Denmark,Zurich,small business,2015-06-19,"returning,newsletter",12300.0,0471000091,+32 471 00 00 91,MOBILE,Y
+91,Anna,Lambert,anna.lambert91@example.com,Denmark,Zurich,small business,2015-06-19,"returning,newsletter",12300.0,0471000091,+32 471 00 00 91,MOBILE,Y
+92,Rosa,Smith,rosa.smith92@example.com,Switzerland,Rome,small business,2019-09-12,"newsletter,returning,loyal,b2b,churn-risk",10900.0,0471000092,+32 471 00 00 92,MOBILE,Y
+92,Rosa,Smith,rosa.smith92@example.com,Switzerland,Rome,small business,2019-09-12,"newsletter,returning,loyal,b2b,churn-risk",10900.0,0471000092,+32 471 00 00 92,MOBILE,Y
+92,Rosa,Smith,rosa.smith92@example.com,Switzerland,Rome,small business,2019-09-12,"newsletter,returning,loyal,b2b,churn-risk",10900.0,0471000092,+32 471 00 00 92,MOBILE,Y
+92,Rosa,Smith,rosa.smith92@example.com,Switzerland,Rome,small business,2019-09-12,"newsletter,returning,loyal,b2b,churn-risk",10900.0,0471000092,+32 471 00 00 92,MOBILE,Y
+93,Pieter,Claes,pieter.claes93@example.com,Brazil,Amsterdam,consumer,2015-03-01,returning,35600.0,0471000093,+32 471 00 00 93,MOBILE,Y
+93,Pieter,Claes,pieter.claes93@example.com,Brazil,Amsterdam,consumer,2015-03-01,returning,35600.0,0471000093,+32 471 00 00 93,MOBILE,Y
+93,Pieter,Claes,pieter.claes93@example.com,Brazil,Amsterdam,consumer,2015-03-01,returning,35600.0,0471000093,+32 471 00 00 93,MOBILE,Y
+93,Pieter,Claes,pieter.claes93@example.com,Brazil,Amsterdam,consumer,2015-03-01,returning,35600.0,0471000093,+32 471 00 00 93,MOBILE,Y
+94,Tess,Claes,tess.claes94@example.com,Japan,Berlin,enterprise,2017-12-02,"loyal,b2b,promo,newsletter",23100.0,0471000094,+32 471 00 00 94,MOBILE,Y
+94,Tess,Claes,tess.claes94@example.com,Japan,Berlin,enterprise,2017-12-02,"loyal,b2b,promo,newsletter",23100.0,0471000094,+32 471 00 00 94,MOBILE,Y
+94,Tess,Claes,tess.claes94@example.com,Japan,Berlin,enterprise,2017-12-02,"loyal,b2b,promo,newsletter",23100.0,0471000094,+32 471 00 00 94,MOBILE,Y
+94,Tess,Claes,tess.claes94@example.com,Japan,Berlin,enterprise,2017-12-02,"loyal,b2b,promo,newsletter",23100.0,0471000094,+32 471 00 00 94,MOBILE,Y
+95,Bram,Martin,bram.martin95@example.com,Spain,Dublin,consumer,2019-10-22,"mobile,churn-risk,newsletter,premium,b2b",23000.0,0471000095,+32 471 00 00 95,MOBILE,Y
+95,Bram,Martin,bram.martin95@example.com,Spain,Dublin,consumer,2019-10-22,"mobile,churn-risk,newsletter,premium,b2b",23000.0,0471000095,+32 471 00 00 95,MOBILE,Y
+95,Bram,Martin,bram.martin95@example.com,Spain,Dublin,consumer,2019-10-22,"mobile,churn-risk,newsletter,premium,b2b",23000.0,0471000095,+32 471 00 00 95,MOBILE,Y
+95,Bram,Martin,bram.martin95@example.com,Spain,Dublin,consumer,2019-10-22,"mobile,churn-risk,newsletter,premium,b2b",23000.0,0471000095,+32 471 00 00 95,MOBILE,Y
+96,Bram,Mertens,bram.mertens96@example.com,Italy,Lisbon,public sector,2018-04-20,"mobile,loyal",21700.0,0471000096,+32 471 00 00 96,MOBILE,Y
+96,Bram,Mertens,bram.mertens96@example.com,Italy,Lisbon,public sector,2018-04-20,"mobile,loyal",21700.0,0471000096,+32 471 00 00 96,MOBILE,Y
+96,Bram,Mertens,bram.mertens96@example.com,Italy,Lisbon,public sector,2018-04-20,"mobile,loyal",21700.0,0471000096,+32 471 00 00 96,MOBILE,Y
+96,Bram,Mertens,bram.mertens96@example.com,Italy,Lisbon,public sector,2018-04-20,"mobile,loyal",21700.0,0471000096,+32 471 00 00 96,MOBILE,Y
+97,Hugo,Muller,hugo.muller97@example.com,Portugal,Zurich,enterprise,2017-04-21,"returning,mobile",23100.0,0471000097,+32 471 00 00 97,MOBILE,Y
+97,Hugo,Muller,hugo.muller97@example.com,Portugal,Zurich,enterprise,2017-04-21,"returning,mobile",23100.0,0471000097,+32 471 00 00 97,MOBILE,Y
+97,Hugo,Muller,hugo.muller97@example.com,Portugal,Zurich,enterprise,2017-04-21,"returning,mobile",23100.0,0471000097,+32 471 00 00 97,MOBILE,Y
+97,Hugo,Muller,hugo.muller97@example.com,Portugal,Zurich,enterprise,2017-04-21,"returning,mobile",23100.0,0471000097,+32 471 00 00 97,MOBILE,Y
+98,Bram,Peeters,bram.peeters98@example.com,Brazil,Berlin,enterprise,2016-07-25,premium,500.0,0471000098,+32 471 00 00 98,MOBILE,Y
+98,Bram,Peeters,bram.peeters98@example.com,Brazil,Berlin,enterprise,2016-07-25,premium,500.0,0471000098,+32 471 00 00 98,MOBILE,Y
+98,Bram,Peeters,bram.peeters98@example.com,Brazil,Berlin,enterprise,2016-07-25,premium,500.0,0471000098,+32 471 00 00 98,MOBILE,Y
+98,Bram,Peeters,bram.peeters98@example.com,Brazil,Berlin,enterprise,2016-07-25,premium,500.0,0471000098,+32 471 00 00 98,MOBILE,Y
+99,Sam,Smith,sam.smith99@example.com,Spain,London,consumer,2017-02-25,"vip,premium,loyal,returning",14800.0,0471000099,+32 471 00 00 99,MOBILE,Y
+99,Sam,Smith,sam.smith99@example.com,Spain,London,consumer,2017-02-25,"vip,premium,loyal,returning",14800.0,0471000099,+32 471 00 00 99,MOBILE,Y
+99,Sam,Smith,sam.smith99@example.com,Spain,London,consumer,2017-02-25,"vip,premium,loyal,returning",14800.0,0471000099,+32 471 00 00 99,MOBILE,Y
+99,Sam,Smith,sam.smith99@example.com,Spain,London,consumer,2017-02-25,"vip,premium,loyal,returning",14800.0,0471000099,+32 471 00 00 99,MOBILE,Y

@@ -1,0 +1,143 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "sum_qty",
+          "data_set_field": "sum_qty"
+        },
+        {
+          "transform_field": "avg_price",
+          "data_set_field": "avg_price"
+        },
+        {
+          "transform_field": "avg_qty",
+          "data_set_field": "avg_qty"
+        },
+        {
+          "transform_field": "median_price",
+          "data_set_field": "median_price"
+        },
+        {
+          "transform_field": "p90_price",
+          "data_set_field": "p90_price"
+        },
+        {
+          "transform_field": "min_country",
+          "data_set_field": "min_country"
+        },
+        {
+          "transform_field": "max_qty",
+          "data_set_field": "max_qty"
+        },
+        {
+          "transform_field": "count_discount",
+          "data_set_field": "count_discount"
+        },
+        {
+          "transform_field": "countries",
+          "data_set_field": "countries"
+        },
+        {
+          "transform_field": "first_country",
+          "data_set_field": "first_country"
+        },
+        {
+          "transform_field": "last_country",
+          "data_set_field": "last_country"
+        },
+        {
+          "transform_field": "first_comment",
+          "data_set_field": "first_comment"
+        },
+        {
+          "transform_field": "last_comment",
+          "data_set_field": "last_comment"
+        },
+        {
+          "transform_field": "cum_qty",
+          "data_set_field": "cum_qty"
+        },
+        {
+          "transform_field": "cum_price",
+          "data_set_field": "cum_price"
+        },
+        {
+          "transform_field": "stddev_price",
+          "data_set_field": "stddev_price"
+        },
+        {
+          "transform_field": "channels",
+          "data_set_field": "channels"
+        },
+        {
+          "transform_field": "distinct_countries",
+          "data_set_field": "distinct_countries"
+        },
+        {
+          "transform_field": "rows",
+          "data_set_field": "rows"
+        },
+        {
+          "transform_field": "stddev_s_price",
+          "data_set_field": "stddev_s_price"
+        },
+        {
+          "transform_field": "p75_rank_price",
+          "data_set_field": "p75_rank_price"
+        },
+        {
+          "transform_field": "channels_crlf",
+          "data_set_field": "channels_crlf"
+        },
+        {
+          "transform_field": "distinct_channels",
+          "data_set_field": "distinct_channels"
+        },
+        {
+          "transform_field": "moving_price",
+          "data_set_field": "moving_price"
+        }
+      ],
+      "field_order": [
+        "sum_qty",
+        "avg_price",
+        "avg_qty",
+        "median_price",
+        "p90_price",
+        "min_country",
+        "max_qty",
+        "count_discount",
+        "countries",
+        "first_country",
+        "last_country",
+        "first_comment",
+        "last_comment",
+        "cum_qty",
+        "cum_price",
+        "stddev_price",
+        "channels",
+        "distinct_countries",
+        "rows",
+        "stddev_s_price",
+        "p75_rank_price",
+        "channels_crlf",
+        "distinct_channels",
+        "moving_price"
+      ],
+      "data_set_name": "1003-group-by-empty-one-row-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "1003-group-by-empty-one-row-validation UNIT",
+  "description": "Group By without grouping fields on an empty input that still gives back one row",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./1003-group-by-empty-one-row-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

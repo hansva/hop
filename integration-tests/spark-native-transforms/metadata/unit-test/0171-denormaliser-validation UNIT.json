@@ -1,0 +1,53 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "qty_new",
+          "data_set_field": "qty_new"
+        },
+        {
+          "transform_field": "qty_shipped",
+          "data_set_field": "qty_shipped"
+        },
+        {
+          "transform_field": "qty_delivered",
+          "data_set_field": "qty_delivered"
+        },
+        {
+          "transform_field": "qty_returned",
+          "data_set_field": "qty_returned"
+        },
+        {
+          "transform_field": "max_cancelled_price",
+          "data_set_field": "max_cancelled_price"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "qty_new",
+        "qty_shipped",
+        "qty_delivered",
+        "qty_returned",
+        "max_cancelled_price"
+      ],
+      "data_set_name": "0171-denormaliser-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0171-denormaliser-validation UNIT",
+  "description": "Row denormaliser: quantity per status, one row per customer (sorted) (benchmark B171): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0171-denormaliser-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

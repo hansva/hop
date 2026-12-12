@@ -1,0 +1,70 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [],
+      "field_order": [],
+      "data_set_name": "0501-sales-summary-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    },
+    {
+      "field_mappings": [],
+      "field_order": [],
+      "data_set_name": "0501-sales-summary-leaf-1-golden",
+      "transform_name": "verify leaf 1"
+    },
+    {
+      "field_mappings": [
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "order_year",
+          "data_set_field": "order_year"
+        },
+        {
+          "transform_field": "status_lower",
+          "data_set_field": "status_lower"
+        },
+        {
+          "transform_field": "orders",
+          "data_set_field": "orders"
+        },
+        {
+          "transform_field": "revenue_sum",
+          "data_set_field": "revenue_sum"
+        },
+        {
+          "transform_field": "avg_price",
+          "data_set_field": "avg_price"
+        },
+        {
+          "transform_field": "avg_order",
+          "data_set_field": "avg_order"
+        }
+      ],
+      "field_order": [
+        "country",
+        "order_year",
+        "status_lower",
+        "orders",
+        "revenue_sum",
+        "avg_price",
+        "avg_order"
+      ],
+      "data_set_name": "0501-sales-summary-leaf-2-golden",
+      "transform_name": "verify leaf 2"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0501-sales-summary-validation UNIT",
+  "description": "Sales summary: keep delivered and shipped orders, compute the amounts (Calculator x4) and KPIs (Formula x5), band the revenue, aggregate per country, year and status, rank the markets and split them by size and status (benchmark B501): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0501-sales-summary-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

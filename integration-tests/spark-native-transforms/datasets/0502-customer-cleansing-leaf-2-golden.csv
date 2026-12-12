@@ -1,0 +1,89 @@
+customer_id,first_name,last_name,email,country,city,segment,signup_date,tags,credit_limit,country_code,full_name,email_valid,mail_first,mail_last,mail_domain,segment_code,credit_band
+17,Iris,Peeters,iris.peeters17@example.com,Brazil,Ghent,small business,2013-01-08,"premium,mobile,churn-risk,newsletter,b2b",24400.0,BRAZIL,Iris Peeters,Y,iris,peeters,example.com,S,medium
+17,Iris,Peeters,iris.peeters17@example.com,Brazil,Ghent,small business,2013-01-08,"premium,mobile,churn-risk,newsletter,b2b",24400.0,BRAZIL,Iris Peeters,Y,iris,peeters,example.com,S,medium
+17,Iris,Peeters,iris.peeters17@example.com,Brazil,Ghent,small business,2013-01-08,"premium,mobile,churn-risk,newsletter,b2b",24400.0,BRAZIL,Iris Peeters,Y,iris,peeters,example.com,S,medium
+17,Iris,Peeters,iris.peeters17@example.com,Brazil,Ghent,small business,2013-01-08,"premium,mobile,churn-risk,newsletter,b2b",24400.0,BRAZIL,Iris Peeters,Y,iris,peeters,example.com,S,medium
+19,Greta,Mertens,greta.mertens19@example.com,United Kingdom,Leuven,small business,2015-09-03,"loyal,newsletter,b2b,churn-risk",22500.0,UNITED KINGDOM,Greta Mertens,Y,greta,mertens,example.com,S,medium
+19,Greta,Mertens,greta.mertens19@example.com,United Kingdom,Leuven,small business,2015-09-03,"loyal,newsletter,b2b,churn-risk",22500.0,UNITED KINGDOM,Greta Mertens,Y,greta,mertens,example.com,S,medium
+19,Greta,Mertens,greta.mertens19@example.com,United Kingdom,Leuven,small business,2015-09-03,"loyal,newsletter,b2b,churn-risk",22500.0,UNITED KINGDOM,Greta Mertens,Y,greta,mertens,example.com,S,medium
+19,Greta,Mertens,greta.mertens19@example.com,United Kingdom,Leuven,small business,2015-09-03,"loyal,newsletter,b2b,churn-risk",22500.0,UNITED KINGDOM,Greta Mertens,Y,greta,mertens,example.com,S,medium
+26,Tess,Wouters,tess.wouters26@example.com,Ireland,Vienna,small business,2012-12-29,"loyal,churn-risk",5200.0,IRELAND,Tess Wouters,Y,tess,wouters,example.com,S,low
+26,Tess,Wouters,tess.wouters26@example.com,Ireland,Vienna,small business,2012-12-29,"loyal,churn-risk",5200.0,IRELAND,Tess Wouters,Y,tess,wouters,example.com,S,low
+26,Tess,Wouters,tess.wouters26@example.com,Ireland,Vienna,small business,2012-12-29,"loyal,churn-risk",5200.0,IRELAND,Tess Wouters,Y,tess,wouters,example.com,S,low
+26,Tess,Wouters,tess.wouters26@example.com,Ireland,Vienna,small business,2012-12-29,"loyal,churn-risk",5200.0,IRELAND,Tess Wouters,Y,tess,wouters,example.com,S,low
+28,Daan,Peeters,daan.peeters28@example.com,Australia,Brussels,small business,2016-06-03,"loyal,eco,mobile,premium,newsletter",22400.0,AUSTRALIA,Daan Peeters,Y,daan,peeters,example.com,S,medium
+28,Daan,Peeters,daan.peeters28@example.com,Australia,Brussels,small business,2016-06-03,"loyal,eco,mobile,premium,newsletter",22400.0,AUSTRALIA,Daan Peeters,Y,daan,peeters,example.com,S,medium
+28,Daan,Peeters,daan.peeters28@example.com,Australia,Brussels,small business,2016-06-03,"loyal,eco,mobile,premium,newsletter",22400.0,AUSTRALIA,Daan Peeters,Y,daan,peeters,example.com,S,medium
+28,Daan,Peeters,daan.peeters28@example.com,Australia,Brussels,small business,2016-06-03,"loyal,eco,mobile,premium,newsletter",22400.0,AUSTRALIA,Daan Peeters,Y,daan,peeters,example.com,S,medium
+3,Noah,Martin,noah.martin3@example.com,France,Vienna,small business,2019-06-06,"b2b,returning",25900.0,FRANCE,Noah Martin,Y,noah,martin,example.com,S,medium
+3,Noah,Martin,noah.martin3@example.com,France,Vienna,small business,2019-06-06,"b2b,returning",25900.0,FRANCE,Noah Martin,Y,noah,martin,example.com,S,medium
+3,Noah,Martin,noah.martin3@example.com,France,Vienna,small business,2019-06-06,"b2b,returning",25900.0,FRANCE,Noah Martin,Y,noah,martin,example.com,S,medium
+3,Noah,Martin,noah.martin3@example.com,France,Vienna,small business,2019-06-06,"b2b,returning",25900.0,FRANCE,Noah Martin,Y,noah,martin,example.com,S,medium
+30,Hugo,De Smet,hugo.desmet30@example.com,Ireland,Madrid,small business,2018-11-11,vip,41300.0,IRELAND,Hugo De Smet,Y,hugo,desmet,example.com,S,medium
+30,Hugo,De Smet,hugo.desmet30@example.com,Ireland,Madrid,small business,2018-11-11,vip,41300.0,IRELAND,Hugo De Smet,Y,hugo,desmet,example.com,S,medium
+30,Hugo,De Smet,hugo.desmet30@example.com,Ireland,Madrid,small business,2018-11-11,vip,41300.0,IRELAND,Hugo De Smet,Y,hugo,desmet,example.com,S,medium
+30,Hugo,De Smet,hugo.desmet30@example.com,Ireland,Madrid,small business,2018-11-11,vip,41300.0,IRELAND,Hugo De Smet,Y,hugo,desmet,example.com,S,medium
+32,Finn,Wouters,finn.wouters32@example.com,France,Brussels,small business,2014-07-07,"churn-risk,newsletter,b2b",38600.0,FRANCE,Finn Wouters,Y,finn,wouters,example.com,S,medium
+32,Finn,Wouters,finn.wouters32@example.com,France,Brussels,small business,2014-07-07,"churn-risk,newsletter,b2b",38600.0,FRANCE,Finn Wouters,Y,finn,wouters,example.com,S,medium
+32,Finn,Wouters,finn.wouters32@example.com,France,Brussels,small business,2014-07-07,"churn-risk,newsletter,b2b",38600.0,FRANCE,Finn Wouters,Y,finn,wouters,example.com,S,medium
+32,Finn,Wouters,finn.wouters32@example.com,France,Brussels,small business,2014-07-07,"churn-risk,newsletter,b2b",38600.0,FRANCE,Finn Wouters,Y,finn,wouters,example.com,S,medium
+34,Bram,Jacobs,bram.jacobs34@example.com,Austria,Leuven,small business,2017-04-11,"newsletter,eco",25000.0,AUSTRIA,Bram Jacobs,Y,bram,jacobs,example.com,S,medium
+34,Bram,Jacobs,bram.jacobs34@example.com,Austria,Leuven,small business,2017-04-11,"newsletter,eco",25000.0,AUSTRIA,Bram Jacobs,Y,bram,jacobs,example.com,S,medium
+34,Bram,Jacobs,bram.jacobs34@example.com,Austria,Leuven,small business,2017-04-11,"newsletter,eco",25000.0,AUSTRIA,Bram Jacobs,Y,bram,jacobs,example.com,S,medium
+34,Bram,Jacobs,bram.jacobs34@example.com,Austria,Leuven,small business,2017-04-11,"newsletter,eco",25000.0,AUSTRIA,Bram Jacobs,Y,bram,jacobs,example.com,S,medium
+35,Lars,Martin,lars.martin35@example.com,United States,Toronto,small business,2015-01-07,newsletter,21200.0,UNITED STATES,Lars Martin,Y,lars,martin,example.com,S,medium
+35,Lars,Martin,lars.martin35@example.com,United States,Toronto,small business,2015-01-07,newsletter,21200.0,UNITED STATES,Lars Martin,Y,lars,martin,example.com,S,medium
+35,Lars,Martin,lars.martin35@example.com,United States,Toronto,small business,2015-01-07,newsletter,21200.0,UNITED STATES,Lars Martin,Y,lars,martin,example.com,S,medium
+35,Lars,Martin,lars.martin35@example.com,United States,Toronto,small business,2015-01-07,newsletter,21200.0,UNITED STATES,Lars Martin,Y,lars,martin,example.com,S,medium
+4,Daan,Goossens,daan.goossens4@example.com,Switzerland,Rome,small business,2015-09-08,mobile,21400.0,SWITZERLAND,Daan Goossens,Y,daan,goossens,example.com,S,medium
+4,Daan,Goossens,daan.goossens4@example.com,Switzerland,Rome,small business,2015-09-08,mobile,21400.0,SWITZERLAND,Daan Goossens,Y,daan,goossens,example.com,S,medium
+4,Daan,Goossens,daan.goossens4@example.com,Switzerland,Rome,small business,2015-09-08,mobile,21400.0,SWITZERLAND,Daan Goossens,Y,daan,goossens,example.com,S,medium
+4,Daan,Goossens,daan.goossens4@example.com,Switzerland,Rome,small business,2015-09-08,mobile,21400.0,SWITZERLAND,Daan Goossens,Y,daan,goossens,example.com,S,medium
+5,Noah,Goossens,noah.goossens5@example.com,Australia,Lisbon,small business,2017-05-21,"returning,b2b,eco,mobile",9800.0,AUSTRALIA,Noah Goossens,Y,noah,goossens,example.com,S,low
+5,Noah,Goossens,noah.goossens5@example.com,Australia,Lisbon,small business,2017-05-21,"returning,b2b,eco,mobile",9800.0,AUSTRALIA,Noah Goossens,Y,noah,goossens,example.com,S,low
+5,Noah,Goossens,noah.goossens5@example.com,Australia,Lisbon,small business,2017-05-21,"returning,b2b,eco,mobile",9800.0,AUSTRALIA,Noah Goossens,Y,noah,goossens,example.com,S,low
+5,Noah,Goossens,noah.goossens5@example.com,Australia,Lisbon,small business,2017-05-21,"returning,b2b,eco,mobile",9800.0,AUSTRALIA,Noah Goossens,Y,noah,goossens,example.com,S,low
+52,Pieter,Wouters,pieter.wouters52@example.com,Netherlands,Rome,small business,2015-02-18,"mobile,newsletter,returning",34100.0,NETHERLANDS,Pieter Wouters,Y,pieter,wouters,example.com,S,medium
+52,Pieter,Wouters,pieter.wouters52@example.com,Netherlands,Rome,small business,2015-02-18,"mobile,newsletter,returning",34100.0,NETHERLANDS,Pieter Wouters,Y,pieter,wouters,example.com,S,medium
+52,Pieter,Wouters,pieter.wouters52@example.com,Netherlands,Rome,small business,2015-02-18,"mobile,newsletter,returning",34100.0,NETHERLANDS,Pieter Wouters,Y,pieter,wouters,example.com,S,medium
+52,Pieter,Wouters,pieter.wouters52@example.com,Netherlands,Rome,small business,2015-02-18,"mobile,newsletter,returning",34100.0,NETHERLANDS,Pieter Wouters,Y,pieter,wouters,example.com,S,medium
+57,Finn,Maes,finn.maes57@example.com,Italy,Paris,small business,2017-04-02,"returning,loyal,eco,promo",45100.0,ITALY,Finn Maes,Y,finn,maes,example.com,S,medium
+57,Finn,Maes,finn.maes57@example.com,Italy,Paris,small business,2017-04-02,"returning,loyal,eco,promo",45100.0,ITALY,Finn Maes,Y,finn,maes,example.com,S,medium
+57,Finn,Maes,finn.maes57@example.com,Italy,Paris,small business,2017-04-02,"returning,loyal,eco,promo",45100.0,ITALY,Finn Maes,Y,finn,maes,example.com,S,medium
+57,Finn,Maes,finn.maes57@example.com,Italy,Paris,small business,2017-04-02,"returning,loyal,eco,promo",45100.0,ITALY,Finn Maes,Y,finn,maes,example.com,S,medium
+64,Hugo,De Smet,hugo.desmet64@example.com,France,Antwerp,small business,2014-08-25,loyal,26700.0,FRANCE,Hugo De Smet,Y,hugo,desmet,example.com,S,medium
+64,Hugo,De Smet,hugo.desmet64@example.com,France,Antwerp,small business,2014-08-25,loyal,26700.0,FRANCE,Hugo De Smet,Y,hugo,desmet,example.com,S,medium
+64,Hugo,De Smet,hugo.desmet64@example.com,France,Antwerp,small business,2014-08-25,loyal,26700.0,FRANCE,Hugo De Smet,Y,hugo,desmet,example.com,S,medium
+64,Hugo,De Smet,hugo.desmet64@example.com,France,Antwerp,small business,2014-08-25,loyal,26700.0,FRANCE,Hugo De Smet,Y,hugo,desmet,example.com,S,medium
+71,Daan,Goossens,daan.goossens71@example.com,Spain,Brussels,small business,2014-03-15,"vip,churn-risk,returning",39600.0,SPAIN,Daan Goossens,Y,daan,goossens,example.com,S,medium
+71,Daan,Goossens,daan.goossens71@example.com,Spain,Brussels,small business,2014-03-15,"vip,churn-risk,returning",39600.0,SPAIN,Daan Goossens,Y,daan,goossens,example.com,S,medium
+71,Daan,Goossens,daan.goossens71@example.com,Spain,Brussels,small business,2014-03-15,"vip,churn-risk,returning",39600.0,SPAIN,Daan Goossens,Y,daan,goossens,example.com,S,medium
+71,Daan,Goossens,daan.goossens71@example.com,Spain,Brussels,small business,2014-03-15,"vip,churn-risk,returning",39600.0,SPAIN,Daan Goossens,Y,daan,goossens,example.com,S,medium
+73,Bram,Dubois,bram.dubois73@example.com,Spain,Madrid,small business,2012-04-05,"promo,churn-risk,premium,eco",24600.0,SPAIN,Bram Dubois,Y,bram,dubois,example.com,S,medium
+73,Bram,Dubois,bram.dubois73@example.com,Spain,Madrid,small business,2012-04-05,"promo,churn-risk,premium,eco",24600.0,SPAIN,Bram Dubois,Y,bram,dubois,example.com,S,medium
+73,Bram,Dubois,bram.dubois73@example.com,Spain,Madrid,small business,2012-04-05,"promo,churn-risk,premium,eco",24600.0,SPAIN,Bram Dubois,Y,bram,dubois,example.com,S,medium
+73,Bram,Dubois,bram.dubois73@example.com,Spain,Madrid,small business,2012-04-05,"promo,churn-risk,premium,eco",24600.0,SPAIN,Bram Dubois,Y,bram,dubois,example.com,S,medium
+8,Lars,Wouters,lars.wouters8@example.com,United Kingdom,Ghent,small business,2014-05-12,"returning,promo,loyal,eco,vip",26200.0,UNITED KINGDOM,Lars Wouters,Y,lars,wouters,example.com,S,medium
+8,Lars,Wouters,lars.wouters8@example.com,United Kingdom,Ghent,small business,2014-05-12,"returning,promo,loyal,eco,vip",26200.0,UNITED KINGDOM,Lars Wouters,Y,lars,wouters,example.com,S,medium
+8,Lars,Wouters,lars.wouters8@example.com,United Kingdom,Ghent,small business,2014-05-12,"returning,promo,loyal,eco,vip",26200.0,UNITED KINGDOM,Lars Wouters,Y,lars,wouters,example.com,S,medium
+8,Lars,Wouters,lars.wouters8@example.com,United Kingdom,Ghent,small business,2014-05-12,"returning,promo,loyal,eco,vip",26200.0,UNITED KINGDOM,Lars Wouters,Y,lars,wouters,example.com,S,medium
+82,Lars,Peeters,lars.peeters82@example.com,Austria,Rome,small business,2017-01-09,"loyal,eco,b2b",25700.0,AUSTRIA,Lars Peeters,Y,lars,peeters,example.com,S,medium
+82,Lars,Peeters,lars.peeters82@example.com,Austria,Rome,small business,2017-01-09,"loyal,eco,b2b",25700.0,AUSTRIA,Lars Peeters,Y,lars,peeters,example.com,S,medium
+82,Lars,Peeters,lars.peeters82@example.com,Austria,Rome,small business,2017-01-09,"loyal,eco,b2b",25700.0,AUSTRIA,Lars Peeters,Y,lars,peeters,example.com,S,medium
+82,Lars,Peeters,lars.peeters82@example.com,Austria,Rome,small business,2017-01-09,"loyal,eco,b2b",25700.0,AUSTRIA,Lars Peeters,Y,lars,peeters,example.com,S,medium
+85,Anna,Maes,anna.maes85@example.com,France,Dublin,small business,2015-10-20,"loyal,newsletter,promo,b2b",39500.0,FRANCE,Anna Maes,Y,anna,maes,example.com,S,medium
+85,Anna,Maes,anna.maes85@example.com,France,Dublin,small business,2015-10-20,"loyal,newsletter,promo,b2b",39500.0,FRANCE,Anna Maes,Y,anna,maes,example.com,S,medium
+85,Anna,Maes,anna.maes85@example.com,France,Dublin,small business,2015-10-20,"loyal,newsletter,promo,b2b",39500.0,FRANCE,Anna Maes,Y,anna,maes,example.com,S,medium
+85,Anna,Maes,anna.maes85@example.com,France,Dublin,small business,2015-10-20,"loyal,newsletter,promo,b2b",39500.0,FRANCE,Anna Maes,Y,anna,maes,example.com,S,medium
+90,Rosa,Muller,rosa.muller90@example.com,France,Dublin,small business,2012-09-30,"mobile,premium,churn-risk,newsletter,loyal",20400.0,FRANCE,Rosa Muller,Y,rosa,muller,example.com,S,medium
+90,Rosa,Muller,rosa.muller90@example.com,France,Dublin,small business,2012-09-30,"mobile,premium,churn-risk,newsletter,loyal",20400.0,FRANCE,Rosa Muller,Y,rosa,muller,example.com,S,medium
+90,Rosa,Muller,rosa.muller90@example.com,France,Dublin,small business,2012-09-30,"mobile,premium,churn-risk,newsletter,loyal",20400.0,FRANCE,Rosa Muller,Y,rosa,muller,example.com,S,medium
+90,Rosa,Muller,rosa.muller90@example.com,France,Dublin,small business,2012-09-30,"mobile,premium,churn-risk,newsletter,loyal",20400.0,FRANCE,Rosa Muller,Y,rosa,muller,example.com,S,medium
+91,Anna,Lambert,anna.lambert91@example.com,Denmark,Zurich,small business,2015-06-19,"returning,newsletter",12300.0,DENMARK,Anna Lambert,Y,anna,lambert,example.com,S,medium
+91,Anna,Lambert,anna.lambert91@example.com,Denmark,Zurich,small business,2015-06-19,"returning,newsletter",12300.0,DENMARK,Anna Lambert,Y,anna,lambert,example.com,S,medium
+91,Anna,Lambert,anna.lambert91@example.com,Denmark,Zurich,small business,2015-06-19,"returning,newsletter",12300.0,DENMARK,Anna Lambert,Y,anna,lambert,example.com,S,medium
+91,Anna,Lambert,anna.lambert91@example.com,Denmark,Zurich,small business,2015-06-19,"returning,newsletter",12300.0,DENMARK,Anna Lambert,Y,anna,lambert,example.com,S,medium
+92,Rosa,Smith,rosa.smith92@example.com,Switzerland,Rome,small business,2019-09-12,"newsletter,returning,loyal,b2b,churn-risk",10900.0,SWITZERLAND,Rosa Smith,Y,rosa,smith,example.com,S,medium
+92,Rosa,Smith,rosa.smith92@example.com,Switzerland,Rome,small business,2019-09-12,"newsletter,returning,loyal,b2b,churn-risk",10900.0,SWITZERLAND,Rosa Smith,Y,rosa,smith,example.com,S,medium
+92,Rosa,Smith,rosa.smith92@example.com,Switzerland,Rome,small business,2019-09-12,"newsletter,returning,loyal,b2b,churn-risk",10900.0,SWITZERLAND,Rosa Smith,Y,rosa,smith,example.com,S,medium
+92,Rosa,Smith,rosa.smith92@example.com,Switzerland,Rome,small business,2019-09-12,"newsletter,returning,loyal,b2b,churn-risk",10900.0,SWITZERLAND,Rosa Smith,Y,rosa,smith,example.com,S,medium

@@ -1,0 +1,98 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "order_id",
+          "data_set_field": "order_id"
+        },
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "product_id",
+          "data_set_field": "product_id"
+        },
+        {
+          "transform_field": "order_date",
+          "data_set_field": "order_date"
+        },
+        {
+          "transform_field": "status",
+          "data_set_field": "status"
+        },
+        {
+          "transform_field": "quantity",
+          "data_set_field": "quantity"
+        },
+        {
+          "transform_field": "unit_price",
+          "data_set_field": "unit_price"
+        },
+        {
+          "transform_field": "discount",
+          "data_set_field": "discount"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "channel",
+          "data_set_field": "channel"
+        },
+        {
+          "transform_field": "comment",
+          "data_set_field": "comment"
+        },
+        {
+          "transform_field": "script",
+          "data_set_field": "script"
+        },
+        {
+          "transform_field": "output",
+          "data_set_field": "output"
+        },
+        {
+          "transform_field": "error_output",
+          "data_set_field": "error_output"
+        },
+        {
+          "transform_field": "exit_value",
+          "data_set_field": "exit_value"
+        }
+      ],
+      "field_order": [
+        "order_id",
+        "customer_id",
+        "product_id",
+        "order_date",
+        "status",
+        "quantity",
+        "unit_price",
+        "discount",
+        "country",
+        "channel",
+        "comment",
+        "script",
+        "output",
+        "error_output",
+        "exit_value"
+      ],
+      "data_set_name": "0616-exec-process-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0616-exec-process-validation UNIT",
+  "description": "Execute a process: run echo with two arguments per row (2,000 orders) (benchmark B616): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0616-exec-process-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

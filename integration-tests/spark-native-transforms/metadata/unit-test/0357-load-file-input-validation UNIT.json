@@ -1,0 +1,38 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "content",
+          "data_set_field": "content"
+        },
+        {
+          "transform_field": "size",
+          "data_set_field": "size"
+        },
+        {
+          "transform_field": "short_filename",
+          "data_set_field": "short_filename"
+        }
+      ],
+      "field_order": [
+        "content",
+        "size",
+        "short_filename"
+      ],
+      "data_set_name": "0357-load-file-input-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0357-load-file-input-validation UNIT",
+  "description": "Load file content in memory: 100,000 small CSV files (content + size) (benchmark B357): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0357-load-file-input-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

@@ -1,0 +1,58 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "last_name_1",
+          "data_set_field": "last_name_1"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "last_name",
+        "last_name_1",
+        "first_name",
+        "email",
+        "segment",
+        "city"
+      ],
+      "data_set_name": "0317-vcard-read-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0317-vcard-read-validation UNIT",
+  "description": "vCard input: read 500k vCards (7 properties) (benchmark B317): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0317-vcard-read-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

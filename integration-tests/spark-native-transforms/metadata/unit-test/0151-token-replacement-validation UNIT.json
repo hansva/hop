@@ -1,0 +1,78 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "customer_id",
+          "data_set_field": "customer_id"
+        },
+        {
+          "transform_field": "first_name",
+          "data_set_field": "first_name"
+        },
+        {
+          "transform_field": "last_name",
+          "data_set_field": "last_name"
+        },
+        {
+          "transform_field": "email",
+          "data_set_field": "email"
+        },
+        {
+          "transform_field": "country",
+          "data_set_field": "country"
+        },
+        {
+          "transform_field": "city",
+          "data_set_field": "city"
+        },
+        {
+          "transform_field": "segment",
+          "data_set_field": "segment"
+        },
+        {
+          "transform_field": "signup_date",
+          "data_set_field": "signup_date"
+        },
+        {
+          "transform_field": "tags",
+          "data_set_field": "tags"
+        },
+        {
+          "transform_field": "credit_limit",
+          "data_set_field": "credit_limit"
+        },
+        {
+          "transform_field": "letter",
+          "data_set_field": "letter"
+        }
+      ],
+      "field_order": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "country",
+        "city",
+        "segment",
+        "signup_date",
+        "tags",
+        "credit_limit",
+        "letter"
+      ],
+      "data_set_name": "0151-token-replacement-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0151-token-replacement-validation UNIT",
+  "description": "Token replacement: fill a 4-token letter template per customer (customers.csv read 4 times: 2M rows) (benchmark B151): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0151-token-replacement-validation.hpl",
+  "test_type": "UNIT_TEST"
+}

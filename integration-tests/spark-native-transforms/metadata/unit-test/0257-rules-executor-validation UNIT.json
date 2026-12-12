@@ -1,0 +1,53 @@
+{
+  "variableValues": [],
+  "database_replacements": [],
+  "autoOpening": true,
+  "basePath": "",
+  "golden_data_sets": [
+    {
+      "field_mappings": [
+        {
+          "transform_field": "product_id",
+          "data_set_field": "product_id"
+        },
+        {
+          "transform_field": "product_name",
+          "data_set_field": "product_name"
+        },
+        {
+          "transform_field": "category",
+          "data_set_field": "category"
+        },
+        {
+          "transform_field": "list_price",
+          "data_set_field": "list_price"
+        },
+        {
+          "transform_field": "supplier",
+          "data_set_field": "supplier"
+        },
+        {
+          "transform_field": "price_class",
+          "data_set_field": "price_class"
+        }
+      ],
+      "field_order": [
+        "product_id",
+        "product_name",
+        "category",
+        "list_price",
+        "supplier",
+        "price_class"
+      ],
+      "data_set_name": "0257-rules-executor-leaf-0-golden",
+      "transform_name": "verify leaf 0"
+    }
+  ],
+  "input_data_sets": [],
+  "name": "0257-rules-executor-validation UNIT",
+  "description": "Rules executor (Drools): classify 400 products by price (a new Drools session per row) (benchmark B257): Spark rows equal the local engine's",
+  "persist_filename": "",
+  "trans_test_tweaks": [],
+  "pipeline_filename": "./0257-rules-executor-validation.hpl",
+  "test_type": "UNIT_TEST"
+}
